@@ -1,0 +1,91 @@
+{
+  "clock_1440": {
+    "cx": 682.8,
+    "cy": 420.0,
+    "r": 215.3,
+    "rms": 4.74,
+    "n": 733
+  },
+  "pulse_1440": {
+    "cx": 682.6,
+    "cy": 419.6,
+    "r": 419.5,
+    "rms": 0.38,
+    "n": 1772,
+    "color": "0,255,194",
+    "pulse#": "6",
+    "band": {
+      "peak_r": 417.5,
+      "band_n": 1772,
+      "total_n": 2133
+    }
+  },
+  "offset_1440": {
+    "dx": -0.2,
+    "dy": -0.4,
+    "dist": 0.43,
+    "ratio": 1.95
+  },
+  "clock_1142": {
+    "cx": 533.8,
+    "cy": 337.3,
+    "r": 162.4,
+    "rms": 3.85,
+    "n": 353
+  },
+  "pulse_1142": {
+    "cx": 533.5,
+    "cy": 336.4,
+    "r": 418.5,
+    "rms": 0.45,
+    "n": 1998,
+    "color": "0,255,194",
+    "pulse#": "1",
+    "band": {
+      "peak_r": 417.5,
+      "band_n": 1998,
+      "total_n": 2356
+    }
+  },
+  "offset_1142": {
+    "dx": -0.3,
+    "dy": -0.9,
+    "dist": 0.95,
+    "ratio": 2.58
+  },
+  "pulse_1142_scrolled": {
+    "cx": 533.5,
+    "cy": 236.4,
+    "r": 418.6,
+    "rms": 0.53,
+    "n": 2005,
+    "band": {
+      "peak_r": 417.5,
+      "band_n": 2005,
+      "total_n": 2354
+    }
+  },
+  "offset_1142_scrolled_vs_dom": {
+    "dx": -0.5,
+    "dy": -0.5,
+    "dist": 0.67
+  },
+  "nopulse_ring_check": {
+    "max_bin_px": 100,
+    "peak_radius": 368
+  },
+  "glow": {
+    "mean_bright": 157.16,
+    "mean_dim": 154.38,
+    "mean_delta_pct": 1.8,
+    "nodigit_bright": 83.83,
+    "nodigit_dim": 79.09,
+    "nodigit_delta_pct": 5.99,
+    "nodigit_px": 653
+  },
+  "rm_diff_pct": 0.0701,
+  "b4_shot_mean": {
+    "n": 0,
+    "mean": null
+  }
+}

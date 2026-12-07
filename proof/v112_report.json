@@ -1,0 +1,447 @@
+{
+ "version": "v11.2",
+ "fixes": [
+  "FIX 1: ADD row gap \u2014 .rail-add now gap:12px + padding:0 10px 0 0 (matches .rail-link)",
+  "FIX 2: active tasks delete \u2014 .task-del button (cbtn cbtn-del, Icon x 12, aria-label Delete task) outside the <label>, sibling inside <li>; immediate delete, persists to hud_tasks"
+ ],
+ "harness": {
+  "base": "http://localhost:8321",
+  "sizes": {
+   "1440x900": {
+    "gap": {
+     "addGap": 12,
+     "linkGaps": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "addText": "ADD"
+    },
+    "digits": [
+     {
+      "t": "3",
+      "sw": 59,
+      "cw": 59,
+      "sh": 94,
+      "ch": 94,
+      "clipped": false
+     },
+     {
+      "t": "3",
+      "sw": 59,
+      "cw": 59,
+      "sh": 94,
+      "ch": 94,
+      "clipped": false
+     },
+     {
+      "t": "0",
+      "sw": 59,
+      "cw": 59,
+      "sh": 94,
+      "ch": 94,
+      "clipped": false
+     }
+    ],
+    "ringbox": {
+     "w": 480,
+     "h": 480,
+     "cx": 683,
+     "cy": 420
+    },
+    "overflow": {
+     "docW": 1440,
+     "winW": 1440,
+     "hOverflow": false
+    },
+    "tasks": {
+     "afterAddA": 0,
+     "listAfterAddA": [
+      {
+       "text": "v112 delete-me A",
+       "done": false
+      }
+     ],
+     "afterDeleteA": {
+      "dom": 1,
+      "stored": 1
+     },
+     "listAfterDeleteA": [],
+     "storedAfterDeleteA": [],
+     "toggleB": true,
+     "listAfterToggleB": [
+      {
+       "text": "v112 done task B",
+       "done": true
+      }
+     ],
+     "deleteDoneB": {
+      "dom": [
+       "v112 done task B"
+      ],
+      "stored": [
+       "v112 done task B"
+      ]
+     },
+     "noToggle": {
+      "dStillDone": true,
+      "remaining": [
+       "v112 keep C",
+       "v112 keep D"
+      ]
+     },
+     "deleteLast": {
+      "tasksLeft": 1,
+      "emptyVisible": false,
+      "emptyText": null,
+      "stored": 1
+     },
+     "toggleWorks": {
+      "doneAfterFirstClick": true,
+      "doneAfterSecondClick": false
+     },
+     "delPlacement": {
+      "inLabel": false,
+      "siblingOfLabel": true,
+      "ariaLabel": "Delete task",
+      "classes": "cbtn cbtn-del task-del",
+      "hasXIcon": true,
+      "visible": true
+     }
+    },
+    "shot": "/tmp/v112/shots/fit_1440x900.png",
+    "pulse": {
+     "bgPulseAfter": "1",
+     "pulseSeen": true,
+     "ringboxAtCapture": {
+      "w": 480,
+      "h": 480,
+      "cx": 683,
+      "cy": 420
+     },
+     "shot": "/tmp/v112/shots/pulse_t700.png"
+    }
+   },
+   "1142x576": {
+    "gap": {
+     "addGap": 12,
+     "linkGaps": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "addText": "ADD"
+    },
+    "digits": [
+     {
+      "t": "3",
+      "sw": 45,
+      "cw": 45,
+      "sh": 71,
+      "ch": 71,
+      "clipped": false
+     },
+     {
+      "t": "3",
+      "sw": 45,
+      "cw": 45,
+      "sh": 71,
+      "ch": 71,
+      "clipped": false
+     },
+     {
+      "t": "1",
+      "sw": 45,
+      "cw": 45,
+      "sh": 71,
+      "ch": 71,
+      "clipped": false
+     }
+    ],
+    "ringbox": {
+     "w": 363,
+     "h": 363,
+     "cx": 534,
+     "cy": 336.9
+    },
+    "overflow": {
+     "docW": 1142,
+     "winW": 1142,
+     "hOverflow": false
+    },
+    "shot": "/tmp/v112/shots/fit_1142x576.png"
+   },
+   "1440x700": {
+    "gap": {
+     "addGap": 12,
+     "linkGaps": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "addText": "ADD"
+    },
+    "digits": [
+     {
+      "t": "3",
+      "sw": 59,
+      "cw": 59,
+      "sh": 94,
+      "ch": 94,
+      "clipped": false
+     },
+     {
+      "t": "3",
+      "sw": 59,
+      "cw": 59,
+      "sh": 94,
+      "ch": 94,
+      "clipped": false
+     },
+     {
+      "t": "1",
+      "sw": 59,
+      "cw": 59,
+      "sh": 94,
+      "ch": 94,
+      "clipped": false
+     }
+    ],
+    "ringbox": {
+     "w": 480,
+     "h": 480,
+     "cx": 683,
+     "cy": 336.9
+    },
+    "overflow": {
+     "docW": 1440,
+     "winW": 1440,
+     "hOverflow": false
+    },
+    "shot": "/tmp/v112/shots/fit_1440x700.png"
+   },
+   "390x844": {
+    "gap": {
+     "addGap": 12,
+     "linkGaps": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "addText": "ADD"
+    },
+    "digits": [
+     {
+      "t": "3",
+      "sw": 42,
+      "cw": 42,
+      "sh": 67,
+      "ch": 67,
+      "clipped": false
+     },
+     {
+      "t": "3",
+      "sw": 42,
+      "cw": 42,
+      "sh": 67,
+      "ch": 67,
+      "clipped": false
+     },
+     {
+      "t": "1",
+      "sw": 42,
+      "cw": 42,
+      "sh": 67,
+      "ch": 67,
+      "clipped": false
+     }
+    ],
+    "ringbox": {
+     "w": 340.4,
+     "h": 340.4,
+     "cx": 195,
+     "cy": 236.2
+    },
+    "overflow": {
+     "docW": 390,
+     "winW": 390,
+     "hOverflow": false
+    },
+    "delButtonPresent": null,
+    "shot": "/tmp/v112/shots/fit_390x844.png"
+   }
+  },
+  "jsErrors": [],
+  "failedReqs": [
+   "net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ "pulse_fit_1440": {
+  "method": "robust circle fit on local-excess faint-teal pixels in annulus r 280-450 around ringbox center, iterative 3px rejection",
+  "center": [
+   682.5,
+   419.5
+  ],
+  "radius": 414.7,
+  "rms": 0.58,
+  "kept": "4275/6414",
+  "ringbox_center_at_capture": [
+   683.0,
+   420.0
+  ],
+  "offset_px": 0.71,
+  "requirement": "<=3px PASS",
+  "radius_ratio_pulse_over_clock": 1.73,
+  "requirement_ratio": ">=1.0 PASS"
+ },
+ "retest_postflush": {
+  "afterAddA": {
+   "dom": [
+    {
+     "text": "retest A",
+     "done": false
+    }
+   ],
+   "stored": [
+    {
+     "text": "retest A",
+     "done": false
+    }
+   ],
+   "emptyVisible": false
+  },
+  "afterDeleteA": {
+   "dom": [],
+   "stored": [],
+   "emptyVisible": true
+  },
+  "afterCheckB": {
+   "dom": [
+    {
+     "text": "retest B done",
+     "done": true
+    }
+   ],
+   "stored": [
+    {
+     "text": "retest B done",
+     "done": true
+    }
+   ],
+   "emptyVisible": false
+  },
+  "afterDeleteDoneB": {
+   "dom": [],
+   "stored": [],
+   "emptyVisible": true
+  },
+  "afterAddC": {
+   "dom": [
+    {
+     "text": "retest C",
+     "done": false
+    }
+   ],
+   "stored": [
+    {
+     "text": "retest C",
+     "done": false
+    }
+   ],
+   "emptyVisible": false
+  },
+  "afterCheckC": {
+   "dom": [
+    {
+     "text": "retest C",
+     "done": true
+    }
+   ],
+   "stored": [
+    {
+     "text": "retest C",
+     "done": true
+    }
+   ],
+   "emptyVisible": false
+  },
+  "afterUncheckC": {
+   "dom": [
+    {
+     "text": "retest C",
+     "done": false
+    }
+   ],
+   "stored": [
+    {
+     "text": "retest C",
+     "done": false
+    }
+   ],
+   "emptyVisible": false
+  },
+  "delColors": {
+   "restColor": "rgba(138, 154, 146, 0.62)",
+   "restOpacity": "1"
+  },
+  "jsErrors": []
+ },
+ "hardened": {
+  "file": "dist/index.hardened.html",
+  "bytes": 271010,
+  "md5": "774e9542fc96bb91640e5eafb547e3fd",
+  "constructions_agree_byte_for_byte": true,
+  "markers": {
+   "HUD_STARTING": 2,
+   "hudBooted": 5,
+   "hudTryBoot": 6,
+   "hudFail": 2,
+   "12000": 1,
+   "30000": 1,
+   "FAILED_TO_START": 2,
+   "RELOAD": 2,
+   "serviceWorker": 2,
+   "type_module": 0
+  },
+  "node_check": {
+   "main_script": "OK",
+   "watchdog_script": "OK"
+  },
+  "fidelity_vs_v11.1_hardened": "only lines 19/21/26/27/35 differ; 19/21/26 = minifier identifier renames (same lengths); 27 = renames + remove() filter fn; 35 = the two CSS edits; boot lines 28-34, root div, watchdog byte-identical",
+  "live_check": {
+   "booted": true,
+   "root_children": 2,
+   "addGap": 12,
+   "digits_clipped": 0,
+   "ringbox": "480x480",
+   "chips_overflow": [
+    0,
+    0,
+    0
+   ],
+   "delete_live": {
+    "dom_after": 0,
+    "stored_after": 0,
+    "empty_visible": true
+   },
+   "jsErrors": []
+  }
+ },
+ "notes": [
+  "Main-harness task reads were synchronous post-click (pre-React-flush); retest.mjs re-verified every delete flow with 500ms waits.",
+  "First pulse fit attempt used a raw color band and caught the teal canvas background (953k candidates, bogus center); fixed with local-excess (blur-subtracted) + annulus restriction.",
+  "v11.1 residual: 14-char NET value 4G x 1.35 MBPS fits (overflow 0) in the hardened screenshot at 1440x900."
+ ]
+}

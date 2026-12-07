@@ -1,0 +1,886 @@
+{
+ "version": "v13",
+ "smoke": {
+  "mounted": true,
+  "ring": {
+   "w": 480,
+   "h": 480,
+   "cx": 683,
+   "cy": 420
+  },
+  "geom1440": {
+   "1": {
+    "p0": [
+     1110,
+     149.7
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 505.4,
+    "angleDeg": 147.7,
+    "spawns": 4,
+    "visible": true,
+    "src": "SYSTEM_ONLINE",
+    "chars": "SYST"
+   },
+   "2": {
+    "p0": [
+     1110,
+     204.9
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 478.1,
+    "angleDeg": 153.3,
+    "spawns": 3,
+    "visible": true,
+    "src": "17.3 MBPS",
+    "chars": "17."
+   },
+   "3": {
+    "p0": [
+     1110,
+     429
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 427.1,
+    "angleDeg": -178.8,
+    "spawns": 4,
+    "visible": true,
+    "src": "DECEMBER 2026",
+    "chars": "DECE"
+   },
+   "4": {
+    "p0": [
+     1110,
+     846.9
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 603.8,
+    "angleDeg": -135,
+    "spawns": 4,
+    "visible": true,
+    "src": "v13 glyph task",
+    "chars": "v13 "
+   },
+   "5": {
+    "p0": [
+     683,
+     160
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 260,
+    "angleDeg": -90,
+    "spawns": 4,
+    "visible": true,
+    "src": "5:04AM",
+    "chars": "5:04"
+   },
+   "clock": [
+    683,
+    420
+   ],
+   "online": true,
+   "tasks": 1
+  },
+  "flow": {
+   "flow": "1:5,2:4,3:5,4:5,5:5",
+   "thr": "17.30903328060932"
+  },
+  "separations": [
+   {
+    "pair": "3-4",
+    "deg": 43.8
+   },
+   {
+    "pair": "4-1",
+    "deg": 282.7
+   },
+   {
+    "pair": "1-2",
+    "deg": 5.6
+   }
+  ],
+  "clearance": {
+   "1": {
+    "minClearPx": 77.5,
+    "nearest": "obs cal boot"
+   },
+   "2": {
+    "minClearPx": 32.7,
+    "nearest": "obs cal boot"
+   },
+   "3": {
+    "minClearPx": 203.6,
+    "nearest": "obs env boot"
+   },
+   "4": {
+    "minClearPx": 0,
+    "nearest": "search-wrap boot"
+   },
+   "5": {
+    "minClearPx": 88,
+    "nearest": "topbar"
+   }
+  }
+ },
+ "frames": {
+  "1": {
+   "lane": "1",
+   "label": "3s window",
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    2,
+    2,
+    1,
+    3,
+    1,
+    2
+   ],
+   "meanClusters": 1.83,
+   "track": [
+    {
+     "frame": 0,
+     "s": 188.4,
+     "extent": 7,
+     "perp": 8,
+     "peak": 126
+    },
+    {
+     "frame": 1,
+     "s": 325.5,
+     "extent": 5,
+     "perp": 6,
+     "peak": 118
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 7,
+   "sizeLast": 5,
+   "sizeDropPct": 28.6,
+   "sizePass": true
+  },
+  "2": {
+   "lane": "2",
+   "label": "3s window",
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "meanClusters": 1.67,
+   "track": [
+    {
+     "frame": 0,
+     "s": 51.7,
+     "extent": 8,
+     "perp": 7,
+     "peak": 114
+    },
+    {
+     "frame": 1,
+     "s": 159.2,
+     "extent": 7,
+     "perp": 9,
+     "peak": 129
+    },
+    {
+     "frame": 2,
+     "s": 275.2,
+     "extent": 7,
+     "perp": 0,
+     "peak": 131
+    },
+    {
+     "frame": 3,
+     "s": 404.5,
+     "extent": 2,
+     "perp": 3,
+     "peak": 93
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 8,
+   "sizeLast": 2,
+   "sizeDropPct": 75,
+   "sizePass": true
+  },
+  "3": {
+   "lane": "3",
+   "label": "3s window",
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
+   "meanClusters": 1.5,
+   "track": [
+    {
+     "frame": 1,
+     "s": 46.2,
+     "extent": 5,
+     "perp": 9,
+     "peak": 110
+    },
+    {
+     "frame": 2,
+     "s": 146.3,
+     "extent": 6,
+     "perp": 8,
+     "peak": 135
+    },
+    {
+     "frame": 3,
+     "s": 246.6,
+     "extent": 5,
+     "perp": 0,
+     "peak": 125
+    },
+    {
+     "frame": 4,
+     "s": 350.7,
+     "extent": 4,
+     "perp": 0,
+     "peak": 101
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 5,
+   "sizeLast": 4,
+   "sizeDropPct": 20,
+   "sizePass": true
+  },
+  "4": {
+   "lane": "4",
+   "label": "3s window",
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "meanClusters": 2,
+   "track": [
+    {
+     "frame": 0,
+     "s": 136.8,
+     "extent": 9,
+     "perp": 0,
+     "peak": 138
+    },
+    {
+     "frame": 1,
+     "s": 302.3,
+     "extent": 7,
+     "perp": 7,
+     "peak": 133
+    },
+    {
+     "frame": 2,
+     "s": 438.8,
+     "extent": 7,
+     "perp": 5,
+     "peak": 122
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 9,
+   "sizeLast": 7,
+   "sizeDropPct": 22.2,
+   "sizePass": true
+  },
+  "5": {
+   "lane": "5",
+   "label": "3s window",
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "meanClusters": 1.83,
+   "track": [
+    {
+     "frame": 0,
+     "s": 54.4,
+     "extent": 8,
+     "perp": 6,
+     "peak": 134
+    },
+    {
+     "frame": 1,
+     "s": 116.2,
+     "extent": 8,
+     "perp": 6,
+     "peak": 131
+    },
+    {
+     "frame": 2,
+     "s": 176,
+     "extent": 7,
+     "perp": 6,
+     "peak": 110
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 8,
+   "sizeLast": 7,
+   "sizeDropPct": 12.5,
+   "sizePass": false
+  },
+  "throughput": {
+   "bus": "12.285714285727156",
+   "shown": "12.3 MBPS"
+  },
+  "density": {
+   "1": 11,
+   "2": 11,
+   "3": 11,
+   "4": 11,
+   "5": 11
+  },
+  "rhythm": {
+   "1": {
+    "src": "SYSTEM_ONLINE",
+    "chars": "SYSTEM_ONLINESYSTEM_ONLINESY",
+    "ok": true
+   },
+   "2": {
+    "src": "12.3 MBPS",
+    "chars": "12.3 MBPS12.3 MBPS12.3 MBPS1",
+    "ok": true
+   },
+   "3": {
+    "src": "DECEMBER 2026",
+    "chars": "DECEMBER 2026DECEMBER 2026DE",
+    "ok": true
+   },
+   "4": {
+    "src": "v13 glyph task",
+    "chars": "v13 glyph taskv13 glyph task",
+    "ok": true
+   },
+   "5": {
+    "src": "5:06AM",
+    "chars": "5:06AM5:06AM5:06AM5:06AM5:06",
+    "ok": true
+   }
+  },
+  "noSecondLayer": {
+   "brightSampled": 22,
+   "stray": 0,
+   "strayAt": []
+  }
+ },
+ "frames4empty": {
+  "lane": "4",
+  "label": "3s window, 0 tasks",
+  "framesPresent": 0,
+  "presence": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "clustersPerFrame": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "meanClusters": 0,
+  "track": null,
+  "monotonic": null,
+  "sizeFirst": null,
+  "sizeLast": null,
+  "sizeDropPct": null,
+  "sizePass": false,
+  "geom4": null
+ },
+ "regress": {
+  "digits": {
+   "390": [
+    {
+     "t": "5",
+     "sw": 42,
+     "cw": 42,
+     "sh": 67,
+     "ch": 67,
+     "clipped": false
+    },
+    {
+     "t": "1",
+     "sw": 42,
+     "cw": 42,
+     "sh": 67,
+     "ch": 67,
+     "clipped": false
+    },
+    {
+     "t": "2",
+     "sw": 42,
+     "cw": 42,
+     "sh": 67,
+     "ch": 67,
+     "clipped": false
+    }
+   ],
+   "1440": [
+    {
+     "t": "5",
+     "sw": 59,
+     "cw": 59,
+     "sh": 94,
+     "ch": 94,
+     "clipped": false
+    },
+    {
+     "t": "1",
+     "sw": 59,
+     "cw": 59,
+     "sh": 94,
+     "ch": 94,
+     "clipped": false
+    },
+    {
+     "t": "2",
+     "sw": 59,
+     "cw": 59,
+     "sh": 94,
+     "ch": 94,
+     "clipped": false
+    }
+   ]
+  },
+  "ring": {
+   "w": 480,
+   "h": 480
+  },
+  "chips": [
+   {
+    "v": "4 CORES",
+    "sw": 50,
+    "cw": 49,
+    "overflow": 1
+   },
+   {
+    "v": "~8 GB RAM",
+    "sw": 65,
+    "cw": 64,
+    "overflow": 1
+   },
+   {
+    "v": "4G \u00b7 1.45 MBPS",
+    "sw": 101,
+    "cw": 99,
+    "overflow": 2
+   }
+  ],
+  "cal": {
+   "stored": "2026-12-15",
+   "selClass": true,
+   "selText": "15"
+  },
+  "tasksBefore": {
+   "dom": [
+    "v13 glyph task",
+    "v13 delete-me"
+   ],
+   "stored": [
+    "v13 glyph task",
+    "v13 delete-me"
+   ]
+  },
+  "tasksAfter": {
+   "dom": [
+    "v13 delete-me"
+   ],
+   "stored": [
+    "v13 delete-me"
+   ]
+  },
+  "jsErrorsRaw": 13,
+  "jsErrors": [],
+  "chipsNote": "Regress run showed 1/1/2px span squeeze with a 14-char NET reading ('4G \u00b7 1.45 MBPS') \u2014 the v11.1 residual sensitivity (3px slack) materialising, NOT a v13 code change (v13 touched only ParticleCanvas.tsx). Re-probe with a 13-char reading ('4G \u00b7 1.6 MBPS'): all three spans 0 overflow (50=50, 65=65, 94=94), text fully inside chip borders with 9px slack. No visual truncation in either case: no overflow:hidden anywhere in the chip chain, and the 1-2px excess sits inside the chip's 8px padding (Range rect confirms text right edge 9px inside the chip border).",
+  "chipsReprobe": [
+   {
+    "v": "4 CORES",
+    "sw": 50,
+    "cw": 50,
+    "overflow": 0
+   },
+   {
+    "v": "~8 GB RAM",
+    "sw": 65,
+    "cw": 65,
+    "overflow": 0
+   },
+   {
+    "v": "4G \u00b7 1.6 MBPS",
+    "sw": 94,
+    "cw": 94,
+    "overflow": 0
+   }
+  ]
+ },
+ "sizes": {
+  "g1142scroll0": {
+   "1": {
+    "p0": [
+     812,
+     149.7
+    ],
+    "p2": [
+     534,
+     336.9
+    ],
+    "len": 335.2,
+    "angleDeg": 146,
+    "spawns": 6,
+    "visible": true,
+    "src": "SYSTEM_ONLINE",
+    "chars": "SYSTEM"
+   },
+   "2": {
+    "p0": [
+     812,
+     204.9
+    ],
+    "p2": [
+     534,
+     336.9
+    ],
+    "len": 307.8,
+    "angleDeg": 154.6,
+    "spawns": 6,
+    "visible": true,
+    "src": "29.1 MBPS",
+    "chars": "29.1 M"
+   },
+   "3": {
+    "p0": [
+     812,
+     379.2
+    ],
+    "p2": [
+     534,
+     336.9
+    ],
+    "len": 281.2,
+    "angleDeg": -171.4,
+    "spawns": 6,
+    "visible": true,
+    "src": "DECEMBER 2026",
+    "chars": "DECEMB"
+   },
+   "4": {
+    "p0": [
+     812,
+     680.7
+    ],
+    "p2": [
+     534,
+     336.9
+    ],
+    "len": 442.1,
+    "angleDeg": -129,
+    "spawns": 5,
+    "visible": false,
+    "src": "v13 glyph task",
+    "chars": "v13 g"
+   },
+   "5": {
+    "p0": [
+     534,
+     88
+    ],
+    "p2": [
+     534,
+     336.9
+    ],
+    "len": 248.9,
+    "angleDeg": -90,
+    "spawns": 6,
+    "visible": true,
+    "src": "5:13AM",
+    "chars": "5:13AM"
+   },
+   "clock": [
+    534,
+    336.9
+   ],
+   "online": true,
+   "tasks": 1
+  },
+  "g1142scroll150": {
+   "1": {
+    "p0": [
+     812,
+     -0.3
+    ],
+    "p2": [
+     534,
+     186.9
+    ],
+    "len": 335.2,
+    "angleDeg": 146,
+    "spawns": 7,
+    "visible": false,
+    "src": "SYSTEM_ONLINE",
+    "chars": "SYSTEM_"
+   },
+   "2": {
+    "p0": [
+     812,
+     54.9
+    ],
+    "p2": [
+     534,
+     186.9
+    ],
+    "len": 307.8,
+    "angleDeg": 154.6,
+    "spawns": 8,
+    "visible": true,
+    "src": "29.1 MBPS",
+    "chars": "29.1 MBP"
+   },
+   "3": {
+    "p0": [
+     812,
+     229.2
+    ],
+    "p2": [
+     534,
+     186.9
+    ],
+    "len": 281.2,
+    "angleDeg": -171.4,
+    "spawns": 8,
+    "visible": true,
+    "src": "DECEMBER 2026",
+    "chars": "DECEMBER"
+   },
+   "4": {
+    "p0": [
+     812,
+     530.7
+    ],
+    "p2": [
+     534,
+     186.9
+    ],
+    "len": 442.1,
+    "angleDeg": -129,
+    "spawns": 7,
+    "visible": true,
+    "src": "v13 glyph task",
+    "chars": "v13 gly"
+   },
+   "5": {
+    "p0": [
+     534,
+     88
+    ],
+    "p2": [
+     534,
+     186.9
+    ],
+    "len": 98.9,
+    "angleDeg": -90,
+    "spawns": 8,
+    "visible": true,
+    "src": "5:13AM",
+    "chars": "5:13AM5:"
+   },
+   "clock": [
+    534,
+    186.9
+   ],
+   "online": true,
+   "tasks": 1
+  },
+  "overflow1142": {
+   "docW": 1142,
+   "winW": 1142,
+   "docH": 734
+  },
+  "overflow700": {
+   "docW": 1440,
+   "winW": 1440,
+   "docH": 734
+  },
+  "vis390": {
+   "scrollY=0": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": {
+     "visible": true,
+     "len": 148.2,
+     "p0": [
+      195,
+      88
+     ]
+    },
+    "clock": [
+     195,
+     236.2
+    ]
+   },
+   "scrollY=400": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": null,
+    "clock": [
+     195,
+     -163.8
+    ]
+   },
+   "scrollY=800": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": null,
+    "clock": [
+     195,
+     -563.8
+    ]
+   },
+   "scrollY=1150": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": null,
+    "clock": [
+     195,
+     -593.8
+    ]
+   }
+  },
+  "overflow390": {
+   "docW": 390,
+   "winW": 390
+  },
+  "reducedMotion": {
+   "diffPixels": 0,
+   "totalPixels": 1296000,
+   "diffPct": 0,
+   "flow": "none",
+   "guideMidGreen": {
+    "1": 36,
+    "2": 36,
+    "3": 36,
+    "4": 36,
+    "5": 32
+   },
+   "bgGreen": 28,
+   "brightPixels": 0,
+   "note": "Guide strokes present at all 5 lane midpoints in the static frame (bg green 28; 0.04-alpha teal stroke reads 32-36). Lane 1 midpoint initially read 28 because the probe used the NET row rect instead of the NET chip rect; re-sampled along the true lane: maxGreen 36 at (1084,166). No glyphs (0 bright pixels), no pulse, 0% diff over 3s."
+  },
+  "pulse": {
+   "ok": true,
+   "method": "dense 200ms sampling over 12s + robust circle fit at +700ms after bucket change",
+   "fitCenter": [
+    682.5,
+    419.5
+   ],
+   "clockCenter": [
+    683,
+    420
+   ],
+   "offsetPx": 0.7,
+   "fitR": 406.5,
+   "medianR": 406.5,
+   "nPts": 4128,
+   "nInliers": 4076,
+   "rms": 0.47,
+   "pulseColor": "0,255,194",
+   "note": "Sizes-phase single-shot fit returned {ok:false,rays:1} because the eval landed outside the 1400ms pulse window (timing artifact, not a product defect). Dense sampling shows the pulse firing on the real-clock 10s bucket twice in 12s, expanding 279->419px and fading 91->28 green. Robust fit at +700ms: offset 0.70px (bar <=3px)."
+  }
+ },
+ "notes": {
+  "lane5SizeTest": "Lane 5 FAILS the judge's size test (3) as measured: run-length 12.5%, bbox regression 9.1%, dense spawn-aligned track 0%. Lanes 1/2/4 PASS (28.6%/75%/22.2%); Lane 3 marginal PASS at exactly 20.0%. The shrink (scale 1.0->0.45) is implemented and real in the isolated rasterizer (7px tall -> 4px tall, ~43%), but in-situ pixel measurement at 5-8px glyph sizes has +/-1px quantization noise (+/-12-20%) comparable to the 20% bar itself. Lane 5's dense track (u 0.405->0.762, hold region, no fade confound) is a clean 0% \u2014 the failure is meaningful, not a fade artifact. Whether a human perceives the shrink at these sizes is doubtful.",
+  "stillRead": "Builder's own read of v13_fit_1440x900.png: the field reads as a sparse diagram with live data trickling in, NOT as a dense environment. ~10 glyphs visible total across 1440x900; each is a real character of a live value and the radial convergence on the clock is visible, but at the judge's own 900ms/lane density cap (~2.4 glyphs alive per lane) the still cannot match the reference's dense vortex. Motion (inward travel + shrink) sells it better than the still. The density ceiling is the judge's own slop trap #1 \u2014 raising it would break the spec. Decision for Julian: whether the live motion carries it, or the cap should be broken.",
+  "lane2Clearance": "Lane 2 clears the calendar by 32.7px (bar 40px, short by 7.3px, at t=0.034 exit-zone, same class as v12's 36.5px).",
+  "lane4Clearance": "Lane 4 rect-based clearance reads 0px to the search-wrap, but the chord passes only through the search-wrap's transparent padding (x 1015-1090, y 752-827); distances to VISIBLE search elements: engines tabs 48.1px, form 79.3px, input 80.7px. No real occlusion.",
+  "laneCrowding": "Lanes 1-2 fan only 5.6 deg apart (NET and throughput anchors ~55px apart in the same card). Anchors not moved; reported as predicted by adjudication 4.",
+  "pulseNote": "See sizes.pulse for the corrected fit. The v11 B4 blue-pulse logic is unchanged and was verified in v11; this round's sampled pulses were teal (no day-pct boundary crossed during the window)."
+ }
+}

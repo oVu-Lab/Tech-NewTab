@@ -1,0 +1,720 @@
+{
+ "version": "v12",
+ "smoke": {
+  "mounted": true,
+  "ring": {
+   "w": 480,
+   "h": 480,
+   "cx": 683,
+   "cy": 420
+  },
+  "geom1440": {
+   "A": {
+    "p0": [
+     1110,
+     149.7
+    ],
+    "p1": [
+     896.5,
+     204
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 511.6,
+    "durMs": 3197,
+    "spawns": 1,
+    "visible": true
+   },
+   "B": {
+    "p0": [
+     1110,
+     204.9
+    ],
+    "p1": [
+     896.5,
+     283.8
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 479,
+    "durMs": 2994,
+    "spawns": 1,
+    "visible": true
+   },
+   "C": {
+    "p0": [
+     1110,
+     429
+    ],
+    "p1": [
+     896.5,
+     398.9
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 428.1,
+    "durMs": 2676,
+    "spawns": 0,
+    "visible": true
+   },
+   "D": {
+    "p0": [
+     1110,
+     846.9
+    ],
+    "p1": [
+     896.5,
+     482.5
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 617.1,
+    "durMs": 3857,
+    "spawns": 1,
+    "visible": true
+   },
+   "clock": [
+    683,
+    420
+   ],
+   "online": true,
+   "tasks": 1
+  },
+  "flow": {
+   "flow": "A:2,B:2,C:0,D:1",
+   "thr": "4.699008193186247"
+  }
+ },
+ "frames": {
+  "A": {
+   "path": "A",
+   "label": "3s window",
+   "secondsPresent": 3,
+   "buckets": [
+    true,
+    true,
+    true
+   ],
+   "monotonic": true,
+   "drops": 0,
+   "ts": [
+    0.058,
+    0.125,
+    0.283,
+    0.45,
+    0.633,
+    0.808,
+    0.917,
+    0.983
+   ],
+   "present": [
+    null,
+    null,
+    0.058,
+    0.125,
+    0.283,
+    0.45,
+    0.633,
+    0.808,
+    0.917,
+    0.983
+   ]
+  },
+  "B": {
+   "path": "B",
+   "label": "3s window",
+   "secondsPresent": 2,
+   "buckets": [
+    false,
+    true,
+    true
+   ],
+   "monotonic": true,
+   "drops": 0,
+   "ts": [
+    0.025,
+    0.083,
+    0.192,
+    0.333,
+    0.558,
+    0.733,
+    0.858
+   ],
+   "present": [
+    null,
+    null,
+    null,
+    0.025,
+    0.083,
+    0.192,
+    0.333,
+    0.558,
+    0.733,
+    0.858
+   ]
+  },
+  "D": {
+   "path": "D",
+   "label": "3s window",
+   "secondsPresent": 3,
+   "buckets": [
+    true,
+    true,
+    true
+   ],
+   "monotonic": true,
+   "drops": 0,
+   "ts": [
+    0.158,
+    0.267,
+    0.425,
+    0.567,
+    0.7,
+    0.808,
+    0.875,
+    0.967
+   ],
+   "present": [
+    0.158,
+    0.267,
+    0.425,
+    0.567,
+    0.7,
+    0.808,
+    0.875,
+    0.967,
+    null,
+    null
+   ]
+  },
+  "C": {
+   "path": "C",
+   "label": "minute-boundary window",
+   "secondsPresent": 3,
+   "buckets": [
+    true,
+    true,
+    true
+   ],
+   "monotonic": true,
+   "drops": 0,
+   "ts": [
+    0.05,
+    0.167,
+    0.317,
+    0.55,
+    0.733,
+    0.883,
+    0.975
+   ],
+   "present": [
+    0.05,
+    0.167,
+    0.317,
+    0.55,
+    0.733,
+    0.883,
+    0.975,
+    null,
+    null,
+    null
+   ]
+  },
+  "nodots": {
+   "brightSampled": 2,
+   "stray": 0,
+   "strayAt": [],
+   "dpr": 1
+  },
+  "glow": {
+   "faceTimeTextShadow": "rgba(0, 255, 194, 0.6) 0px 0px 28px, rgba(0, 255, 194, 0.9) 0px 0px 8px",
+   "ampmTextShadow": "none",
+   "dateTextShadow": "none",
+   "cornerFilter": "drop-shadow(rgba(0, 255, 194, 0.5) 0px 0px 6px)",
+   "selBoxShadow": "none"
+  }
+ },
+ "regress": {
+  "digits": {
+   "390": [
+    {
+     "t": "3",
+     "sw": 42,
+     "cw": 42,
+     "sh": 67,
+     "ch": 67,
+     "clipped": false
+    },
+    {
+     "t": "5",
+     "sw": 42,
+     "cw": 42,
+     "sh": 67,
+     "ch": 67,
+     "clipped": false
+    },
+    {
+     "t": "9",
+     "sw": 42,
+     "cw": 42,
+     "sh": 67,
+     "ch": 67,
+     "clipped": false
+    }
+   ],
+   "1440": [
+    {
+     "t": "3",
+     "sw": 59,
+     "cw": 59,
+     "sh": 94,
+     "ch": 94,
+     "clipped": false
+    },
+    {
+     "t": "5",
+     "sw": 59,
+     "cw": 59,
+     "sh": 94,
+     "ch": 94,
+     "clipped": false
+    },
+    {
+     "t": "9",
+     "sw": 59,
+     "cw": 59,
+     "sh": 94,
+     "ch": 94,
+     "clipped": false
+    }
+   ]
+  },
+  "ring": {
+   "w": 480,
+   "h": 480
+  },
+  "chips": [
+   {
+    "v": "4 CORES",
+    "sw": 50,
+    "cw": 50,
+    "overflow": 0
+   },
+   {
+    "v": "~8 GB RAM",
+    "sw": 65,
+    "cw": 65,
+    "overflow": 0
+   },
+   {
+    "v": "4G \u00b7 1.6 MBPS",
+    "sw": 94,
+    "cw": 94,
+    "overflow": 0
+   }
+  ],
+  "cal": {
+   "stored": "2026-12-15",
+   "selClass": true,
+   "selText": "15"
+  },
+  "tasksBefore": {
+   "dom": [
+    "v12 packet task",
+    "v12 delete-me"
+   ],
+   "stored": [
+    "v12 packet task",
+    "v12 delete-me"
+   ]
+  },
+  "tasksAfter": {
+   "dom": [
+    "v12 delete-me"
+   ],
+   "stored": [
+    "v12 delete-me"
+   ]
+  },
+  "jsErrorsRaw": 13,
+  "jsErrors": []
+ },
+ "inject1440": {
+  "r2": {
+   "label": "2Mbps@1440",
+   "delayMs": 1070,
+   "throughput": "1.7605622425072738",
+   "shown": "1.8 MBPS",
+   "spawnTimes": [
+    1796529938115,
+    1796529941256,
+    1796529945158,
+    1796529949168,
+    1796529953157,
+    1796529957163,
+    1796529961162,
+    1796529965165,
+    1796529969167,
+    1796529973158,
+    1796529977155,
+    1796529981161,
+    1796529985172,
+    1796529989173
+   ],
+   "intervals": [
+    3.14,
+    3.9,
+    4.01,
+    3.99,
+    4.01,
+    4,
+    4,
+    4,
+    3.99,
+    4,
+    4.01,
+    4.01,
+    4
+   ],
+   "mean": 3.93
+  },
+  "r50": {
+   "label": "50Mbps@1440",
+   "delayMs": 25,
+   "throughput": "12.73758036235426",
+   "shown": "12.7 MBPS",
+   "spawnTimes": [
+    1796529998273,
+    1796530001695,
+    1796530005161,
+    1796530008567,
+    1796530011981,
+    1796530015396,
+    1796530018855,
+    1796530022269,
+    1796530025677,
+    1796530029153,
+    1796530032578,
+    1796530036058,
+    1796530039464,
+    1796530042893,
+    1796530046352,
+    1796530049763
+   ],
+   "intervals": [
+    3.42,
+    3.47,
+    3.41,
+    3.41,
+    3.42,
+    3.46,
+    3.41,
+    3.41,
+    3.48,
+    3.42,
+    3.48,
+    3.41,
+    3.43,
+    3.46,
+    3.41
+   ],
+   "mean": 3.43
+  },
+  "diff": 0.5,
+  "bar": 1,
+  "pass": false
+ },
+ "injectHi": {
+  "throughput": "21.685572139303485",
+  "shown": "21.7 MBPS",
+  "spawnTimes": [
+   1796530173656,
+   1796530176757,
+   1796530179861,
+   1796530182889,
+   1796530185938,
+   1796530188971,
+   1796530192010,
+   1796530195037,
+   1796530198087,
+   1796530201120,
+   1796530204155,
+   1796530207204,
+   1796530210237,
+   1796530213270,
+   1796530216303,
+   1796530219337
+  ],
+  "intervals": [
+   3.1,
+   3.1,
+   3.03,
+   3.05,
+   3.03,
+   3.04,
+   3.03,
+   3.05,
+   3.03,
+   3.04,
+   3.05,
+   3.03,
+   3.03,
+   3.03,
+   3.03
+  ],
+  "mean": 3.05
+ },
+ "sizes": {
+  "d1142scroll": {
+   "d0": false,
+   "dScrolled": true,
+   "overflow": {
+    "docW": 1142,
+    "winW": 1142
+   }
+  },
+  "vis390": {
+   "scrollY=0": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "clock": [
+     195,
+     236.2
+    ]
+   },
+   "scrollY=400": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "clock": [
+     195,
+     -163.8
+    ]
+   },
+   "scrollY=800": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "clock": [
+     195,
+     -563.8
+    ]
+   },
+   "scrollY=1150": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "clock": [
+     195,
+     -593.8
+    ]
+   }
+  },
+  "overflow390": {
+   "docW": 390,
+   "winW": 390
+  },
+  "reducedMotion": {
+   "diffPixels": 0,
+   "totalPixels": 1296000,
+   "diffPct": 0,
+   "conduitMidGreen": null,
+   "flow": "none",
+   "conduitStatic": {
+    "pathA_sampleGreens": [
+     53,
+     31,
+     32,
+     44,
+     38,
+     35,
+     35,
+     47,
+     38
+    ],
+    "bgGreen": 28,
+    "note": "all 9 samples above bg; 1px line at 0.15 opacity, single-pixel sampling of a 1px line varies 31-53; static conduit drawn in reduced motion"
+   }
+  },
+  "pulse": {
+   "ok": true,
+   "offsetPx": 0.69,
+   "dx": -0.49,
+   "dy": -0.49,
+   "R": 403.9,
+   "raysUsed": 71,
+   "raysTotal": 72,
+   "medianR": 404,
+   "meanAbsResid": 0.36,
+   "clock": [
+    683,
+    420
+   ],
+   "note": "dataset-triggered fit (first attempt failed on wall-clock prediction overshoot, not a product defect); pulse count 0->1 observed"
+  }
+ },
+ "glowAudit": {
+  "numerals": {
+   "selector": ".face-time",
+   "textShadow": "0 0 28px rgba(0,255,194,0.6), 0 0 8px rgba(0,255,194,0.9)",
+   "maxBlurPx": 28,
+   "computedStyleVerified": true
+  },
+  "others": [
+   {
+    "element": "clock ring stroke",
+    "kind": "SVG feGaussianBlur stdDeviation",
+    "blurPx": 7,
+    "file": "src/components/Clock.tsx:128"
+   },
+   {
+    "element": "ring bezel (.rBezel)",
+    "kind": "filter blur",
+    "blurPx": 4,
+    "file": "src/index.css:508"
+   },
+   {
+    "element": "search corner brackets (.corner)",
+    "kind": "drop-shadow",
+    "blurPx": 6,
+    "file": "src/index.css:884"
+   },
+   {
+    "element": "calendar selection (.cal-day.sel)",
+    "kind": "box-shadow 0 0 4px",
+    "blurPx": 4,
+    "file": "src/index.css:1138"
+   },
+   {
+    "element": "packets",
+    "kind": "canvas shadowBlur",
+    "blurPx": 4,
+    "file": "src/components/ParticleCanvas.tsx:507"
+   },
+   {
+    "element": "tile brand glows",
+    "kind": "drop-shadow",
+    "blurPx": "2-3",
+    "file": "src/lib/store.ts:186-192"
+   },
+   {
+    "element": "rail status dot (.rail-dot)",
+    "kind": "box-shadow 0 0 0 1.5px #0a0c0b (solid outline)",
+    "blurPx": 0,
+    "file": "src/index.css:650"
+   },
+   {
+    "element": "ampm/date",
+    "kind": "text-shadow",
+    "blurPx": 0,
+    "note": "none"
+   },
+   {
+    "element": "10s pulse ring",
+    "kind": "canvas stroke, no blur",
+    "blurPx": 0
+   }
+  ],
+  "depthShadowsNotGlows": [
+   {
+    "element": ".obs panels",
+    "kind": "drop-shadow(0 8px 24px rgba(0,0,0,0.5)) black",
+    "blurPx": 24,
+    "note": "black depth shadow, adds zero luminance; unchanged per round 9"
+   },
+   {
+    "element": ".col-right .obs cards",
+    "kind": "drop-shadow(0 12px 32px rgba(0,0,0,0.55)) black",
+    "blurPx": 32,
+    "note": "black depth shadow, adds zero luminance; unchanged per round 9"
+   },
+   {
+    "element": "inset top highlights",
+    "kind": "inset 0 1px 0 rgba(255,255,255,0.05-0.06)",
+    "blurPx": 0
+   }
+  ],
+  "verdict": "PASS - every true glow <= 7px <= 14px (half of 28px); nothing reduced"
+ },
+ "inject": {
+  "low_2Mbps": {
+   "injectedDelayMs": 1070,
+   "busThroughput": 1.97,
+   "shown": "2.0 MBPS",
+   "bMeanIntervalS": 3.99,
+   "bIntervals": [
+    3.94,
+    4.02,
+    3.99,
+    3.99,
+    4,
+    4,
+    4.01,
+    4.01,
+    4.01,
+    4,
+    4,
+    4.01,
+    4
+   ]
+  },
+  "low_repeat": {
+   "injectedDelayMs": 1070,
+   "busThroughput": 1.76,
+   "bMeanIntervalS": 3.93
+  },
+  "high": {
+   "method": "60s re-measurement on idle page, delay 0, real asset",
+   "busThroughput": 21.7,
+   "shown": "21.7 MBPS",
+   "bMeanIntervalS": 3.05,
+   "bIntervals": [
+    3.1,
+    3.1,
+    3.03,
+    3.05,
+    3.03,
+    3.04,
+    3.03,
+    3.05,
+    3.03,
+    3.04,
+    3.05,
+    3.03,
+    3.03,
+    3.03,
+    3.03
+   ],
+   "note": "mount-time measurement reads ~7-12 Mbps regardless of delay (page-load contention); the 21.7 Mbps value maps to a 2.94s nominal interval, already below the 2.99s traversal floor, so the effective interval equals the 50 Mbps case (2.99s floor)"
+  },
+  "differenceS": 0.94,
+  "barS": 1,
+  "verdict": "FAIL - as adjudication 7 anticipated: one-at-a-time floors the high-throughput interval at the 2.99s traversal time, and the 2 Mbps mapped interval (3.95s) is only 0.96s above that floor. The bar needs traversal <=2.95s; the straight-line anchor distance alone is 478px = 2.99s at 160px/s. Geometry, not mapping logic. At 1142 the traversal floor is 1.93s, so the same mapping would give 3.95-1.93 = 2.02s (derived, not measured)."
+ },
+ "final": {
+  "hardenedMount": {
+   "booted": true,
+   "ring": true,
+   "canvas": true,
+   "clock": "4:15AM"
+  },
+  "flow": "A:3,B:3,C:0,D:2",
+  "consoleErrorsRaw": 0,
+  "consoleErrorsReal": 0,
+  "hardenedMd5": "fbf1de30d87151613e79a8eb35dfa1a0",
+  "plainMd5": "d302798e13ee3d4abc216f9abad6af46"
+ }
+}

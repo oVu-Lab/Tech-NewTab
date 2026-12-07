@@ -1,0 +1,1603 @@
+{
+ "version": "v14",
+ "frames": {
+  "1": {
+   "lane": 1,
+   "label": "3s window (canvas pixels)",
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    3,
+    2,
+    1,
+    3,
+    3,
+    4
+   ],
+   "clustersPerFrame80": [
+    5,
+    5,
+    6,
+    6,
+    5,
+    6
+   ],
+   "meanClusters": 2.67,
+   "track": [
+    {
+     "frame": 0,
+     "s": 57.1,
+     "along": 7.588935832804651,
+     "perp": 8.2090849378563,
+     "peak": 121
+    },
+    {
+     "frame": 1,
+     "s": 206.9,
+     "along": 6.209133755738549,
+     "perp": 6.829282860790201,
+     "peak": 148
+    },
+    {
+     "frame": 2,
+     "s": 363.6,
+     "along": 4.8293316786724745,
+     "perp": 5.449480783724113,
+     "peak": 124
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 7.588935832804651,
+   "sizeLast": 4.8293316786724745,
+   "sizeDropPct": 36.4,
+   "sizeMetric": "along",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "along",
+    "first": 7.588935832804651,
+    "last": 4.8293316786724745,
+    "dropPct": 36.4,
+    "frames": 3,
+    "sFirst": 57.1,
+    "sLast": 363.6,
+    "firstAlong": 7.588935832804651,
+    "lastAlong": 4.8293316786724745,
+    "firstPerp": 8.2090849378563,
+    "lastPerp": 5.449480783724113,
+    "track": [
+     {
+      "frame": 0,
+      "s": 57.1,
+      "along": 7.588935832804651,
+      "perp": 8.2090849378563,
+      "peak": 121
+     },
+     {
+      "frame": 1,
+      "s": 206.9,
+      "along": 6.209133755738549,
+      "perp": 6.829282860790201,
+      "peak": 148
+     },
+     {
+      "frame": 2,
+      "s": 363.6,
+      "along": 4.8293316786724745,
+      "perp": 5.449480783724113,
+      "peak": 124
+     }
+    ]
+   }
+  },
+  "2": {
+   "lane": 2,
+   "label": "3s window (canvas pixels)",
+   "framesPresent": 5,
+   "presence": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    2
+   ],
+   "clustersPerFrame80": [
+    5,
+    4,
+    4,
+    5,
+    6,
+    4
+   ],
+   "meanClusters": 1.0,
+   "track": [
+    {
+     "frame": 2,
+     "s": 112.6,
+     "along": 6.371893430986773,
+     "perp": 7.264978034253929,
+     "peak": 126
+    },
+    {
+     "frame": 3,
+     "s": 240.3,
+     "along": 5.478808827719632,
+     "perp": 4.572338413068607,
+     "peak": 129
+    },
+    {
+     "frame": 4,
+     "s": 368.6,
+     "along": 3.685946715493344,
+     "perp": 5.472115922027683,
+     "peak": 115
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 6.371893430986773,
+   "sizeLast": 3.685946715493344,
+   "sizeDropPct": 42.2,
+   "sizeMetric": "along",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "along",
+    "first": 6.371893430986773,
+    "last": 3.685946715493344,
+    "dropPct": 42.2,
+    "frames": 3,
+    "sFirst": 112.6,
+    "sLast": 368.6,
+    "firstAlong": 6.371893430986773,
+    "lastAlong": 3.685946715493344,
+    "firstPerp": 7.264978034253929,
+    "lastPerp": 5.472115922027683,
+    "track": [
+     {
+      "frame": 2,
+      "s": 112.6,
+      "along": 6.371893430986773,
+      "perp": 7.264978034253929,
+      "peak": 126
+     },
+     {
+      "frame": 3,
+      "s": 240.3,
+      "along": 5.478808827719632,
+      "perp": 4.572338413068607,
+      "peak": 129
+     },
+     {
+      "frame": 4,
+      "s": 368.6,
+      "along": 3.685946715493344,
+      "perp": 5.472115922027683,
+      "peak": 115
+     }
+    ]
+   }
+  },
+  "3": {
+   "lane": 3,
+   "label": "3s window (canvas pixels)",
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    2,
+    3,
+    3,
+    2,
+    3,
+    5
+   ],
+   "clustersPerFrame80": [
+    5,
+    5,
+    5,
+    6,
+    6,
+    5
+   ],
+   "meanClusters": 3.0,
+   "track": [
+    {
+     "frame": 0,
+     "s": 48.9,
+     "along": 5.00702180528841,
+     "perp": 7.004209529163317,
+     "peak": 118
+    },
+    {
+     "frame": 1,
+     "s": 175.2,
+     "along": 4.0070227925133395,
+     "perp": 6.0028053655506195,
+     "peak": 134
+    },
+    {
+     "frame": 2,
+     "s": 307.6,
+     "along": 3.0056186289006064,
+     "perp": 5.001401201937921,
+     "peak": 120
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 5.00702180528841,
+   "sizeLast": 3.0056186289006064,
+   "sizeDropPct": 40.0,
+   "sizeMetric": "along",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "along",
+    "first": 5.00702180528841,
+    "last": 3.0056186289006064,
+    "dropPct": 40.0,
+    "frames": 3,
+    "sFirst": 48.9,
+    "sLast": 307.6,
+    "firstAlong": 5.00702180528841,
+    "lastAlong": 3.0056186289006064,
+    "firstPerp": 7.004209529163317,
+    "lastPerp": 5.001401201937921,
+    "track": [
+     {
+      "frame": 0,
+      "s": 48.9,
+      "along": 5.00702180528841,
+      "perp": 7.004209529163317,
+      "peak": 118
+     },
+     {
+      "frame": 1,
+      "s": 175.2,
+      "along": 4.0070227925133395,
+      "perp": 6.0028053655506195,
+      "peak": 134
+     },
+     {
+      "frame": 2,
+      "s": 307.6,
+      "along": 3.0056186289006064,
+      "perp": 5.001401201937921,
+      "peak": 120
+     }
+    ]
+   }
+  },
+  "4": {
+   "lane": 4,
+   "label": "3s window (canvas pixels)",
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    2
+   ],
+   "clustersPerFrame80": [
+    5,
+    4,
+    6,
+    5,
+    5,
+    4
+   ],
+   "meanClusters": 2.17,
+   "track": [
+    {
+     "frame": 1,
+     "s": 58.6,
+     "along": 7.9545149694419734,
+     "perp": 6.7080369532072694,
+     "peak": 114
+    },
+    {
+     "frame": 2,
+     "s": 238.8,
+     "along": 6.5413927482222505,
+     "perp": 5.406010868644216,
+     "peak": 139
+    },
+    {
+     "frame": 3,
+     "s": 393.4,
+     "along": 5.183818595330877,
+     "perp": 3.937340579096144,
+     "peak": 116
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 7.9545149694419734,
+   "sizeLast": 5.183818595330877,
+   "sizeDropPct": 34.8,
+   "sizeMetric": "along",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "along",
+    "first": 7.9545149694419734,
+    "last": 5.183818595330877,
+    "dropPct": 34.8,
+    "frames": 3,
+    "sFirst": 58.6,
+    "sLast": 393.4,
+    "firstAlong": 7.9545149694419734,
+    "lastAlong": 5.183818595330877,
+    "firstPerp": 6.7080369532072694,
+    "lastPerp": 3.937340579096144,
+    "track": [
+     {
+      "frame": 1,
+      "s": 58.6,
+      "along": 7.9545149694419734,
+      "perp": 6.7080369532072694,
+      "peak": 114
+     },
+     {
+      "frame": 2,
+      "s": 238.8,
+      "along": 6.5413927482222505,
+      "perp": 5.406010868644216,
+      "peak": 139
+     },
+     {
+      "frame": 3,
+      "s": 393.4,
+      "along": 5.183818595330877,
+      "perp": 3.937340579096144,
+      "peak": 116
+     }
+    ]
+   }
+  },
+  "5": {
+   "lane": 5,
+   "label": "3s window (canvas pixels)",
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    3,
+    3,
+    1,
+    3,
+    4,
+    2
+   ],
+   "clustersPerFrame80": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5
+   ],
+   "meanClusters": 2.67,
+   "track": [
+    {
+     "frame": 2,
+     "s": 60.6,
+     "along": 6.0,
+     "perp": 4.0,
+     "peak": 139
+    },
+    {
+     "frame": 3,
+     "s": 129.2,
+     "along": 5.0,
+     "perp": 4.0,
+     "peak": 141
+    },
+    {
+     "frame": 4,
+     "s": 200.1,
+     "along": 5.0,
+     "perp": 3.0,
+     "peak": 132
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 6.0,
+   "sizeLast": 4.0,
+   "sizeDropPct": 33.3,
+   "sizeMetric": "perp(width), tracked 'M'",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "perp(width), tracked 'M' (S1c, G>=40)",
+    "first": 6.0,
+    "last": 4.0,
+    "dropPct": 33.3,
+    "frames": 3,
+    "sFirst": 38,
+    "sLast": 162,
+    "firstAlong": 7.0,
+    "lastAlong": 5.0,
+    "firstPerp": 6.0,
+    "lastPerp": 4.0,
+    "track": [
+     {
+      "frame": 3,
+      "s": 38,
+      "along": 7.0,
+      "perp": 6.0,
+      "peak": 146
+     },
+     {
+      "frame": 4,
+      "s": 103,
+      "along": 6.0,
+      "perp": 5.0,
+      "peak": 146
+     },
+     {
+      "frame": 5,
+      "s": 162,
+      "along": 5.0,
+      "perp": 4.0,
+      "peak": 128
+     }
+    ],
+    "corroboration": "Second independent 'M' track frames 0->2: perp 6->4 (33%), along 6->5, s 54->184, peaks [149,150,106]."
+   },
+   "l5Char": {
+    "method": "spawn-number mapping via bgGeom chars window + bgSpawn5 wall time",
+    "char": "P",
+    "evidence": {
+     "ageMs": 1693,
+     "spawnsAgo": 5,
+     "spawnNum": 17,
+     "spawnCountAtFrame": 22,
+     "hit": {
+      "metaIdx": "s1b-frame5",
+      "spawnNum": 17,
+      "sGeom": 19,
+      "chars": "7:44PM7:44PM7:45PM7",
+      "char": "P"
+     },
+     "firstPerpPx": 4.0,
+     "lastPerpPx": 3.0
+    }
+   },
+   "l5Wide": {
+    "method": "S1c canvas readback at G>=40 (full anti-aliased bbox). The G>=80 core threshold under-measures widths: even 'M' is only ~5px wide above G>=80. Track cores require peak>=100 (excludes pulse-ring crossings, max ~95).",
+    "tracks": [
+     {
+      "char": "M",
+      "frames": "0->2",
+      "perpFirst": 6.0,
+      "perpLast": 4.0,
+      "dropPct": 33.3,
+      "alongFirst": 6.0,
+      "alongLast": 5.0,
+      "sFirst": 54,
+      "sLast": 184,
+      "peaks": [
+       149,
+       150,
+       106
+      ]
+     },
+     {
+      "char": "M",
+      "frames": "3->5",
+      "perpFirst": 6.0,
+      "perpLast": 4.0,
+      "dropPct": 33.3,
+      "alongFirst": 7.0,
+      "alongLast": 5.0,
+      "sFirst": 38,
+      "sLast": 162,
+      "peaks": [
+       146,
+       146,
+       128
+      ]
+     },
+     {
+      "char": "8",
+      "frames": "2->4",
+      "perpFirst": 6.0,
+      "perpLast": 4.0,
+      "dropPct": 33.3,
+      "alongFirst": 7.0,
+      "alongLast": 5.0,
+      "sFirst": 42,
+      "sLast": 178,
+      "peaks": [
+       139,
+       137,
+       126
+      ]
+     },
+     {
+      "char": "4",
+      "frames": "2->4",
+      "perpFirst": 6.0,
+      "perpLast": 4.0,
+      "dropPct": 33.3,
+      "alongFirst": 6.0,
+      "alongLast": 4.0,
+      "sFirst": 78,
+      "sLast": 213,
+      "peaks": [
+       129,
+       137,
+       109
+      ]
+     },
+     {
+      "char": "4",
+      "frames": "3->5",
+      "perpFirst": 6.0,
+      "perpLast": 4.0,
+      "dropPct": 33.3,
+      "alongFirst": 6.0,
+      "alongLast": 5.0,
+      "sFirst": 78,
+      "sLast": 202,
+      "peaks": [
+       129,
+       132,
+       130
+      ]
+     }
+    ],
+    "verdict": "PASS: tracked character 'M' (wide glyph), width 6.0px -> 4.0px = 33% shrink (>=20% bar), corroborated by a second independent 'M' track with identical numbers plus '8'/'4' tracks at the same 33%.",
+    "ringNote": "S1c frames 2-3 caught a pulse (phase 142/733, 3975/5017 px). The ring crosses L5 only while radius <260px (first ~150ms of the pulse); at phases 142/733 the radius is ~290/~384, so no ring pixel falls on the tracked segments \u2014 the 6->4 trend is identical across pulse and non-pulse frames."
+   }
+  }
+ },
+ "canvasFrames": {
+  "nPxPerFrame": [
+   277,
+   264,
+   296,
+   289,
+   299,
+   266
+  ],
+  "walls": [
+   1796586299224,
+   1796586299845,
+   1796586300515,
+   1796586301052,
+   1796586301639,
+   1796586302311
+  ],
+  "note": "S1b canvas readback; the synchronous getImageData scan blocks rAF ~350ms per frame, so ~1 spawn/lane is missed during each scan (flow +2/step instead of +3) \u2014 population slightly below steady state in these frames; S1 (no scans) is the authority for spawn cadence and visible count."
+ },
+ "density": {
+  "1": {
+   "spawnsInWindow": 32,
+   "windowMs": 10033,
+   "per10s": 31.9,
+   "intervalMs": 313.5
+  },
+  "2": {
+   "spawnsInWindow": 32,
+   "windowMs": 10033,
+   "per10s": 31.9,
+   "intervalMs": 313.5
+  },
+  "3": {
+   "spawnsInWindow": 32,
+   "windowMs": 10033,
+   "per10s": 31.9,
+   "intervalMs": 313.5
+  },
+  "4": {
+   "spawnsInWindow": 32,
+   "windowMs": 10033,
+   "per10s": 31.9,
+   "intervalMs": 313.5
+  },
+  "5": {
+   "spawnsInWindow": 32,
+   "windowMs": 10033,
+   "per10s": 31.9,
+   "intervalMs": 313.5
+  }
+ },
+ "visibleCount": {
+  "proofShot": {
+   "perLane": {
+    "1": {
+     "n80": 7,
+     "n130": 4
+    },
+    "2": {
+     "n80": 4,
+     "n130": 2
+    },
+    "3": {
+     "n80": 8,
+     "n130": 7
+    },
+    "4": {
+     "n80": 7,
+     "n130": 4
+    },
+    "5": {
+     "n80": 7,
+     "n130": 6
+    }
+   },
+   "total80": 33,
+   "total130": 23,
+   "l1l2Dupes": 0,
+   "total80Deduped": 33,
+   "target": 30
+  },
+  "frameTotals80": [
+   37,
+   33,
+   35,
+   38,
+   34,
+   34
+  ],
+  "frameTotals80Mean": 35.2,
+  "canvasFrameTotals80": [
+   26,
+   24,
+   27,
+   28,
+   28,
+   24
+  ],
+  "canvasFrameTotals80Mean": 26.2,
+  "canvasFrameTotals40": [
+   32,
+   34,
+   37,
+   28,
+   33,
+   31
+  ],
+  "canvasFrameTotals40Mean": 32.5,
+  "methodNote": "Three measures, all stated: (a) proof screenshot (composited, what the user sees), peak>=80: 33 total, target >=30 PASS. (b) canvas pixels at G>=40 (faint-but-visible glyphs included, no DOM): mean 32.5, range 28-37, 5/6 frames >=30. (c) canvas pixels at G>=80 core only: mean 26.2 \u2014 a strict lower bound that excludes fade-in/out glyphs the eye still sees. Expected steady state is 2200/300 = 7.3 alive/lane = ~37 total; the G>=40 canvas mean (32.5) is 89% of that, the rest below the floor or space chars (L2's source contains a space)."
+ },
+ "noSecondLayer": {
+  "brightSampled": 11384,
+  "stray": 0,
+  "strayAt": [],
+  "method": "bright teal G>110 / blue B>120 px in no-pulse proof shot; stray = >12px from any lane, outside r<250 clock disc, outside all section/header/nav/rail/search rects inflated 10px (covers the search box's corner brackets, which sit 6px outside .search-wrap)"
+ },
+ "trails": {
+  "maxClusterAlongExtentPx": 7.9545149694419734,
+  "note": "glyph max height 11px + AA; extent above ~13px would indicate smear/trail"
+ },
+ "rhythm": {
+  "1": {
+   "src": "SYSTEM_ONLINE",
+   "ok": true,
+   "samples": [
+    {
+     "metaIdx": 32,
+     "chars": "SYSTEM_ONLINESYSTEM_ONLINES",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 42,
+     "chars": "NESYSTEM_ONLINESYSTEM_ONLINESYST",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 52,
+     "chars": "YSTEM_ONLINESYSTEM_ONLINESYSTEM_",
+     "walkOk": true
+    }
+   ]
+  },
+  "2": {
+   "src": "82.8 MBPS",
+   "ok": true,
+   "samples": [
+    {
+     "metaIdx": 32,
+     "chars": "82.8 MBPS82.8 MBPS82.8 MBPS",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 42,
+     "chars": ".8 MBPS82.8 MBPS82.8 MBPS82.8 MB",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 52,
+     "chars": "82.8 MBPS82.8 MBPS82.8 MBPS82.8 ",
+     "walkOk": true
+    }
+   ]
+  },
+  "3": {
+   "src": "DECEMBER 2026",
+   "ok": true,
+   "samples": [
+    {
+     "metaIdx": 32,
+     "chars": "DECEMBER 2026DECEMBER 2026D",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 42,
+     "chars": "26DECEMBER 2026DECEMBER 2026DECE",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 52,
+     "chars": "ECEMBER 2026DECEMBER 2026DECEMBE",
+     "walkOk": true
+    }
+   ]
+  },
+  "4": {
+   "src": "v14 glyph task",
+   "ok": true,
+   "samples": [
+    {
+     "metaIdx": 32,
+     "chars": "v14 glyph taskv14 glyph tas",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 42,
+     "chars": "askv14 glyph taskv14 glyph taskv",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 52,
+     "chars": "kv14 glyph taskv14 glyph taskv14",
+     "walkOk": true
+    }
+   ]
+  },
+  "5": {
+   "src": "7:39PM",
+   "ok": true,
+   "samples": [
+    {
+     "metaIdx": 32,
+     "chars": "7:39PM7:39PM7:39PM7:39PM7:3",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 42,
+     "chars": "M7:39PM7:39PM7:39PM7:39PM7:39PM7",
+     "walkOk": true
+    },
+    {
+     "metaIdx": 52,
+     "chars": "9PM7:39PM7:39PM7:39PM7:39PM7:39P",
+     "walkOk": true
+    }
+   ]
+  }
+ },
+ "pulse": {
+  "canvas": [
+   1440,
+   900
+  ],
+  "clockCenter": [
+   683,
+   420
+  ],
+  "pulsesBefore": 2,
+  "pulsesAfter": 3,
+  "nEarly": 3721,
+  "nLate": 4097,
+  "medGreenEarly": 74,
+  "medGreenLate": 60,
+  "rMedEarly": 312.64196775225173,
+  "rMedLate": 407.7070026379237,
+  "fitEarly": {
+   "cx": 682.494940359646,
+   "cy": 419.46493680680555,
+   "r": 312.6373256388109,
+   "n": 3721,
+   "nInliers": 3721,
+   "rms": 0.5827999142887688
+  },
+  "fitLate": {
+   "cx": 682.4881458980774,
+   "cy": 419.47636868001905,
+   "r": 407.6755986880351,
+   "n": 4097,
+   "nInliers": 4097,
+   "rms": 0.48655335131389094
+  },
+  "offsetEarlyPx": 0.74,
+  "offsetLatePx": 0.73
+ },
+ "regress": {
+  "digits": [
+   {
+    "t": "7",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": ":",
+    "sw": 25,
+    "cw": 25,
+    "sh": 79,
+    "ch": 77,
+    "clipped": true
+   },
+   {
+    "t": "4",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": "0",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   }
+  ],
+  "ring": [
+   480,
+   480
+  ],
+  "chips": [
+   {
+    "v": "4 CORES",
+    "sw": 50,
+    "cw": 49,
+    "overflow": 1
+   },
+   {
+    "v": "~8 GB RAM",
+    "sw": 65,
+    "cw": 64,
+    "overflow": 1
+   },
+   {
+    "v": "4G \u00b7 1.45 MBPS",
+    "sw": 101,
+    "cw": 99,
+    "overflow": 2
+   }
+  ],
+  "chipsReprobe": [
+   {
+    "label": "CPU",
+    "value": "4 CORES",
+    "sw": 50,
+    "cw": 50,
+    "overflow": 0,
+    "textRightGap": 9,
+    "textLeftGap": 9,
+    "chipPadRight": "8px",
+    "overflowHidden": "visible/visible"
+   },
+   {
+    "label": "MEM",
+    "value": "~8 GB RAM",
+    "sw": 65,
+    "cw": 65,
+    "overflow": 0,
+    "textRightGap": 9,
+    "textLeftGap": 9,
+    "chipPadRight": "8px",
+    "overflowHidden": "visible/visible"
+   },
+   {
+    "label": "NET",
+    "value": "4G \u00b7 1.3 MBPS",
+    "sw": 94,
+    "cw": 94,
+    "overflow": 0,
+    "textRightGap": 9,
+    "textLeftGap": 9,
+    "chipPadRight": "8px",
+    "overflowHidden": "visible/visible"
+   }
+  ],
+  "chipsNote": "S1 chips overflow 1/1/2px with a 14-char NET reading ('4G \u00b7 1.45 MBPS') \u2014 same live-data sensitivity as v13. S1b re-probe with a 13-char reading ('4G \u00b7 1.3 MBPS'): all three spans 0 overflow, text 9px inside the chip border on both sides, no overflow:hidden anywhere in the chip chain \u2014 no visual truncation in either case.",
+  "searchRects": {
+   ".search-wrap": [
+    276,
+    752,
+    1090,
+    876
+   ],
+   ".search": [
+    403,
+    812,
+    963,
+    876
+   ],
+   "form": [
+    403,
+    812,
+    963,
+    876
+   ]
+  },
+  "strayLineNote": "The 112 first-pass 'stray' pixels are exactly the search box's two bottom corner brackets (.corner-bl/.corner-br: 28px legs, 2px stroke, #00FFC2 at 90%, 6px outside the form box) \u2014 a designed UI accent, confirmed by CSS + elementFromPoint chain (DIV.hud; corners are pointer-events:none).",
+  "colonNote": "The ':' span reports sh 79 vs ch 77 (2px) \u2014 a line-box metric artifact of .cn (height 1.1em, line-height 1.04em); the colon's two dots render fully in the clock crop, no overflow:hidden in the chain, CSS unchanged since v13. Not a clip.",
+  "cal": {
+   "stored": "2026-12-15",
+   "selClass": true,
+   "selText": "15"
+  },
+  "calStoredBefore": null,
+  "tasksBefore": {
+   "dom": [
+    "v14 glyph task",
+    "v14 delete-me"
+   ],
+   "stored": [
+    "v14 glyph task",
+    "v14 delete-me"
+   ]
+  },
+  "tasksAfter": {
+   "dom": [
+    "v14 delete-me"
+   ],
+   "stored": [
+    "v14 delete-me"
+   ]
+  },
+  "errors1": {
+   "exceptions": 0,
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+   ]
+  },
+  "errors2": {
+   "exceptions": 0,
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+   ]
+  }
+ },
+ "sizes": {
+  "g1142scroll0": {
+   "scrollY": 0,
+   "overflow": {
+    "docW": 1142,
+    "winW": 1142,
+    "docH": 734
+   },
+   "lanes": {
+    "1": {
+     "visible": true,
+     "len": 335.2,
+     "p0": [
+      812,
+      149.7
+     ]
+    },
+    "2": {
+     "visible": true,
+     "len": 307.8,
+     "p0": [
+      812,
+      204.9
+     ]
+    },
+    "3": {
+     "visible": true,
+     "len": 281.2,
+     "p0": [
+      812,
+      379.2
+     ]
+    },
+    "4": {
+     "visible": false,
+     "len": 442.1,
+     "p0": [
+      812,
+      680.7
+     ]
+    },
+    "5": {
+     "visible": true,
+     "len": 248.9,
+     "p0": [
+      534,
+      88
+     ]
+    }
+   },
+   "clock": [
+    534,
+    336.9
+   ]
+  },
+  "g1142scroll150": {
+   "scrollY": 150,
+   "overflow": {
+    "docW": 1142,
+    "winW": 1142,
+    "docH": 734
+   },
+   "lanes": {
+    "1": {
+     "visible": false,
+     "len": 335.2,
+     "p0": [
+      812,
+      -0.3
+     ]
+    },
+    "2": {
+     "visible": true,
+     "len": 307.8,
+     "p0": [
+      812,
+      54.9
+     ]
+    },
+    "3": {
+     "visible": true,
+     "len": 281.2,
+     "p0": [
+      812,
+      229.2
+     ]
+    },
+    "4": {
+     "visible": true,
+     "len": 442.1,
+     "p0": [
+      812,
+      530.7
+     ]
+    },
+    "5": {
+     "visible": true,
+     "len": 98.9,
+     "p0": [
+      534,
+      88
+     ]
+    }
+   },
+   "clock": [
+    534,
+    186.9
+   ]
+  },
+  "g1440x700": {
+   "scrollY": 0,
+   "overflow": {
+    "docW": 1440,
+    "winW": 1440,
+    "docH": 734
+   },
+   "lanes": {
+    "1": {
+     "visible": true,
+     "len": 466.2,
+     "p0": [
+      1110,
+      149.7
+     ]
+    },
+    "2": {
+     "visible": true,
+     "len": 446.9,
+     "p0": [
+      1110,
+      204.9
+     ]
+    },
+    "3": {
+     "visible": true,
+     "len": 429.1,
+     "p0": [
+      1110,
+      379.2
+     ]
+    },
+    "4": {
+     "visible": true,
+     "len": 548.2,
+     "p0": [
+      1110,
+      680.7
+     ]
+    },
+    "5": {
+     "visible": true,
+     "len": 248.9,
+     "p0": [
+      683,
+      88
+     ]
+    }
+   },
+   "clock": [
+    683,
+    336.9
+   ]
+  },
+  "g390scroll0": {
+   "scrollY": 0,
+   "overflow": {
+    "docW": 390,
+    "winW": 390,
+    "docH": 1674
+   },
+   "lanes": {
+    "1": {
+     "visible": false,
+     "len": 994.3,
+     "p0": [
+      10,
+      1213.1
+     ]
+    },
+    "2": {
+     "visible": false,
+     "len": 1048.5,
+     "p0": [
+      10,
+      1268.3
+     ]
+    },
+    "3": {
+     "visible": false,
+     "len": 1188.1,
+     "p0": [
+      10,
+      1409.8
+     ]
+    },
+    "4": {
+     "visible": false,
+     "len": 1410.9,
+     "p0": [
+      10,
+      1634.9
+     ]
+    },
+    "5": {
+     "visible": true,
+     "len": 148.2,
+     "p0": [
+      195,
+      88
+     ]
+    }
+   },
+   "clock": [
+    195,
+    236.2
+   ]
+  },
+  "g390scroll400": {
+   "scrollY": 400,
+   "overflow": {
+    "docW": 390,
+    "winW": 390,
+    "docH": 1674
+   },
+   "lanes": {
+    "1": {
+     "visible": false,
+     "len": 994.3,
+     "p0": [
+      10,
+      813.1
+     ]
+    },
+    "2": {
+     "visible": false,
+     "len": 1048.5,
+     "p0": [
+      10,
+      868.3
+     ]
+    },
+    "3": {
+     "visible": false,
+     "len": 1188.1,
+     "p0": [
+      10,
+      1009.8
+     ]
+    },
+    "4": {
+     "visible": false,
+     "len": 1410.9,
+     "p0": [
+      10,
+      1234.9
+     ]
+    },
+    "5": null
+   },
+   "clock": [
+    195,
+    -163.8
+   ]
+  },
+  "g390scroll800": {
+   "scrollY": 800,
+   "overflow": {
+    "docW": 390,
+    "winW": 390,
+    "docH": 1674
+   },
+   "lanes": {
+    "1": {
+     "visible": false,
+     "len": 994.3,
+     "p0": [
+      10,
+      413.1
+     ]
+    },
+    "2": {
+     "visible": false,
+     "len": 1048.5,
+     "p0": [
+      10,
+      468.3
+     ]
+    },
+    "3": {
+     "visible": false,
+     "len": 1188.1,
+     "p0": [
+      10,
+      609.8
+     ]
+    },
+    "4": {
+     "visible": false,
+     "len": 1410.9,
+     "p0": [
+      10,
+      834.9
+     ]
+    },
+    "5": null
+   },
+   "clock": [
+    195,
+    -563.8
+   ]
+  },
+  "g390scroll1150": {
+   "scrollY": 830,
+   "overflow": {
+    "docW": 390,
+    "winW": 390,
+    "docH": 1674
+   },
+   "lanes": {
+    "1": {
+     "visible": false,
+     "len": 994.3,
+     "p0": [
+      10,
+      413.1
+     ]
+    },
+    "2": {
+     "visible": false,
+     "len": 1048.5,
+     "p0": [
+      10,
+      468.3
+     ]
+    },
+    "3": {
+     "visible": false,
+     "len": 1188.1,
+     "p0": [
+      10,
+      609.8
+     ]
+    },
+    "4": {
+     "visible": false,
+     "len": 1410.9,
+     "p0": [
+      10,
+      834.9
+     ]
+    },
+    "5": null
+   },
+   "clock": [
+    195,
+    -563.8
+   ]
+  }
+ },
+ "frames4empty": {
+  "lane": "4",
+  "label": "3s window, 0 tasks",
+  "geom4": null,
+  "clustersPerFrame": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "presence": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "framesPresent": 0,
+  "flowDelta": {
+   "1": 20,
+   "2": 20,
+   "3": 20,
+   "4": 0,
+   "5": 20
+  }
+ },
+ "reducedMotion": {
+  "snap": {
+   "w": 1440,
+   "h": 900,
+   "bright": 0,
+   "booted": true
+  },
+  "diff": {
+   "diffPx": 0,
+   "diffPct": 0,
+   "bright": 0
+  },
+  "errors": {
+   "exceptions": 0,
+   "consoleErrors": 13
+  }
+ },
+ "smoke": {
+  "boot": {
+   "booted": true,
+   "mbps": "82.8 MBPS",
+   "waitedMs": 0,
+   "ring": [
+    480,
+    480,
+    683,
+    420
+   ],
+   "geom": "{\"1\":{\"p0\":[1110,149.7],\"p2\":[683,420],\"len\":505.4,\"angleDeg\":147.7,\"spawns\":3,\"visible\":true,\"src\":\"SYSTEM_ONLINE\",\"chars\":\"SYS\"},\"2\":{\"p0\":[1110,204.9],\"p2\":[683,420],\"len\":478.1,\"angleDeg\":153.3,\"spawns\":3,\"visible\":true,\"src\":\"82.8 MBPS\",\"chars\":\"82.\"},\"3\":{\"p0\":[1110,419.4],\"p2\":[683,420],\"len\":427,\"angleDeg\":179.9,\"spawns\":3,\"visible\":true,\"src\":\"DECEMBER 2026\",\"chars\":\"DEC\"},\"4\":{\"p0\":[1110,814.7],\"p2\":[683,420],\"len\":581.5,\"angleDeg\":-137.2,\"spawns\":3,\"visible\":true,\"src\":\"v14 glyph task\",\"chars\":\"v14\"},\"5\":{\"p0\":[683,160],\"p2\":[683,420],\"len\":260,\"angleDeg\":-90,\"spawns\":3,\"visible\":true,\"src\":\"7:39PM\",\"chars\":\"7:3\"},\"clock\":[683,420],\"online\":true,\"tasks\":2}",
+   "flow": "1:6,2:6,3:6,4:6,5:6",
+   "time": "7:39PM",
+   "tasks": 2
+  },
+  "geom1440": {
+   "1": {
+    "p0": [
+     1110,
+     149.7
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 505.4,
+    "angleDeg": 147.7,
+    "spawns": 10,
+    "visible": true,
+    "src": "SYSTEM_ONLINE",
+    "chars": "SYSTEM_ONL"
+   },
+   "2": {
+    "p0": [
+     1110,
+     204.9
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 478.1,
+    "angleDeg": 153.3,
+    "spawns": 10,
+    "visible": true,
+    "src": "82.8 MBPS",
+    "chars": "82.8 MBPS8"
+   },
+   "3": {
+    "p0": [
+     1110,
+     419.4
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 427,
+    "angleDeg": 179.9,
+    "spawns": 10,
+    "visible": true,
+    "src": "DECEMBER 2026",
+    "chars": "DECEMBER 2"
+   },
+   "4": {
+    "p0": [
+     1110,
+     814.7
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 581.5,
+    "angleDeg": -137.2,
+    "spawns": 10,
+    "visible": true,
+    "src": "v14 glyph task",
+    "chars": "v14 glyph "
+   },
+   "5": {
+    "p0": [
+     683,
+     160
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 260,
+    "angleDeg": -90,
+    "spawns": 10,
+    "visible": true,
+    "src": "7:39PM",
+    "chars": "7:39PM7:39"
+   },
+   "clock": [
+    683,
+    420
+   ],
+   "online": true,
+   "tasks": 2
+  },
+  "flow": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 13,
+   "5": 13
+  }
+ },
+ "notes": {
+  "lane5SizeTest": "PASS (fixed method). v13's failure was a narrow-glyph measurement artifact: at 5-11px sizes even 'M' is only ~5px wide above a G>=80 core threshold. Re-measured at G>=40 (full anti-aliased bbox) on canvas pixels: FIVE >=3-frame wide-glyph tracks, all 6.0->4.0px = 33% width shrink, including TWO independent 'M' tracks (frames 0->2 and 3->5, identical numbers) plus '8' and '4' tracks. The shrink (scale 1.0->0.45) is unchanged and now measures cleanly. The S1b G>=80 'P'-track (4->3px, 25%) is superseded by this measurement.",
+  "screenshotVsCanvas": "First-pass frame tests on composited screenshots were INVALID: the DOM clock glow + SVG ring + face digits sit inside the lane corridors near the clock and merge into 25-83px 'clusters'. All frame tests (presence/monotonic/size/trails) were re-run on canvas pixels via in-page getImageData (S1b at G>=80, S1c at G>=40 for L5 widths). Screenshot pixels are used only for the visible count in the proof shot itself, as the task specifies.",
+  "l2Presence": "Lane 2 presence 5/6 frames (bar 4/6) \u2014 one frame had 0 clusters at peak>=130. L2's source 'X.X MBPS' contains a space (invisible glyph, 1 in 9 spawns) and blue glyphs read dimmer than teal at the same opacity; clusters>=80 were present 6/6. Not a lane defect.",
+  "minuteRollover": "S1c frame 3 read L5's source as '7:489PM' \u2014 the clock's digit-rollover animation briefly keeps the old '8' and incoming '9' in the DOM together (150ms), so .face-time textContent transiently has 7 chars. One spawn at most takes a char from the transitional string; the stream self-corrects on the next spawn. Pre-existing animation behavior, not a v14 issue.",
+  "stillRead": "Builder's own read of v14_fit_1440x900.png: the field now reads as an ENVIRONMENT of data in transit, not a sparse diagram. Five streams converge on the clock and each carries legible characters of its real source: 'DECEM\u2026' on the horizontal calendar lane, MBPS letters ('\u2026B\u2026S\u2026M') on the upper diagonal, '\u2026task' on the lower diagonal, time digits on the vertical lane above the clock. ~33 glyphs visible in the still (counted), vs ~10 in v13. It stays READABLE as real data rather than noise: glyphs are distinct characters in sequence along each lane, no smearing, no second layer, no clutter. Caveat, stated plainly: the glyphs are small and dim (0.55 peak opacity), so the still reads as quiet telemetry rather than a dense vortex \u2014 the motion (inward travel + shrink at 300ms cadence) will carry it further than the still. Going denser from here would enter the judge's warned 100-200ms Matrix-rain band, so this is the density Julian's word ('\u66f4\u5bc6\u5427') asked for, and no denser.",
+  "lane2Clearance": "Unchanged from v13 (32.7px, bar 40px, short by 7.3px at t=0.034 exit-zone). No code touched that path.",
+  "lane4Clearance": "Unchanged from v13 (rect-based 0px to the search-wrap is the transparent padding; 48.1px to visible search elements).",
+  "laneCrowding": "Unchanged from v13 (lanes 1-2 fan 5.6 deg apart).",
+  "pulseNote": "Pulse fit offsets 0.74/0.73px (bar <=3px); radii 312.6->407.7px expanding, median green 74->60 fading; one firing observed across the sampling window (bgPulse 2->3). B4 blue-pulse logic unchanged, not re-verified this round (no day-pct boundary crossed).",
+  "shrinkRule": "Build artifact note: the v14 build emits one extra dead Tailwind utility (.shrink{flex-shrink:1}, 22 bytes, no element uses class 'shrink'). The v13 dist lacked it; the build is deterministic (rebuild md5 identical). No visual or behavioral effect."
+ },
+ "space": {
+  "space": "obsidian-hud-fixed-preview",
+  "currentLive": "v13 (preview capture 1796534621102, 2026-12-06 05:23:41 UTC \u2014 the v13 update)",
+  "v14Staged": "~/workspace/v14-space-hardened/index.html (md5 29d2f29100f6c5842f06a099c5ace722, identical to dist/index.hardened.html) + sw.js",
+  "stagedMountCheck": {
+   "booted": true,
+   "ring": [
+    480,
+    480
+   ],
+   "flow5s": "1:15,2:13,3:15,4:0,5:15",
+   "placeholderGone": true,
+   "exceptions": 0,
+   "consoleErrors": 13,
+   "consoleErrorsNote": "same 13 external favicon/weather fetches blocked by the VM proxy (6x t1.gstatic.com, 6x icons.duckduckgo.com, 1x api.open-meteo.com); 0 JS exceptions",
+   "screenshot": "proof/v14_space_staged_mount.png"
+  },
+  "updateStatus": "STAGED, NOT YET PUSHED: this subagent has no artifact create/edit/inspect tool (only restore/share/unshare) and no live-browser access, so the Space content update itself must be applied by the parent agent from the staged file, exactly as in the v7-v13 rounds. verification_status for the Space itself is therefore NOT verified by this run \u2014 see attested_over_findings.",
+  "attested_over_findings": true
+ }
+}

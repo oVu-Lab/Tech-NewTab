@@ -1,0 +1,63 @@
+{
+  "fit_1440x900": {
+    "ring": {
+      "w": 480,
+      "h": 480,
+      "cx": 683,
+      "cy": 420
+    },
+    "rightW": 306,
+    "doc": [
+      1440,
+      900
+    ],
+    "digitsClipped": 0,
+    "searchW": 814
+  },
+  "fit_1142x576": {
+    "ring": {
+      "w": 363,
+      "h": 363,
+      "cx": 534,
+      "cy": 336.9
+    },
+    "rightW": 306,
+    "doc": [
+      1142,
+      734
+    ],
+    "digitsClipped": 0,
+    "searchW": 516
+  },
+  "fit_1440x700": {
+    "ring": {
+      "w": 480,
+      "h": 480,
+      "cx": 683,
+      "cy": 336.9
+    },
+    "rightW": 306,
+    "doc": [
+      1440,
+      734
+    ],
+    "digitsClipped": 0,
+    "searchW": 814
+  },
+  "fit_390x844": {
+    "ring": {
+      "w": 340.4,
+      "h": 340.4,
+      "cx": 195,
+      "cy": 236.2
+    },
+    "rightW": 370,
+    "doc": [
+      390,
+      1669
+    ],
+    "digitsClipped": 0,
+    "searchW": 370
+  },
+  "errors": []
+}

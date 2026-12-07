@@ -1,0 +1,1705 @@
+{
+ "version": "v19",
+ "todayIs": "2026-12-07 (Monday; VM clock at run time)",
+ "scope": "Calendar card selected-date readout ONLY: headline unchanged (v18); facts row is now the selected date's WEATHER via a 5-source fallback chain (lib/forecast.ts). The v17/v18 date facts (IN x DAYS, DAY x OF 365, WEEK xx, moon phase + illumination) are DROPPED. Everything else untouched.",
+ "expected_l1": {
+  "2026-12-15": "TUESDAY, DECEMBER 15, 2026",
+  "2026-12-07": "MONDAY, DECEMBER 7, 2026",
+  "2026-12-10": "THURSDAY, DECEMBER 10, 2026",
+  "2026-12-12": "SATURDAY, DECEMBER 12, 2026",
+  "2026-12-13": "SUNDAY, DECEMBER 13, 2026",
+  "2026-12-09": "WEDNESDAY, DECEMBER 9, 2026",
+  "2026-12-11": "FRIDAY, DECEMBER 11, 2026",
+  "2026-12-23": "WEDNESDAY, DECEMBER 23, 2026",
+  "2026-12-16": "WEDNESDAY, DECEMBER 16, 2026",
+  "2027-01-06": "WEDNESDAY, JANUARY 6, 2027",
+  "2026-11-30": "MONDAY, NOVEMBER 30, 2026"
+ },
+ "expected_l2": {
+  "2026-12-15": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+  "2026-12-07": "HIGH 66\u00b0F \u00b7 LOW 44\u00b0F \u00b7 RAIN 10% \u00b7 SUNRISE 7:11 AM \u00b7 SUNSET 5:27 PM \u00b7 CLEAR \u00b7 OPEN-METEO",
+  "2026-12-10-om": "HIGH 60\u00b0F \u00b7 LOW 40\u00b0F \u00b7 RAIN 0% \u00b7 SUNRISE 7:13 AM \u00b7 SUNSET 5:28 PM \u00b7 MAINLY CLEAR \u00b7 OPEN-METEO",
+  "2026-12-10-nws": "HIGH 64\u00b0F \u00b7 LOW 45\u00b0F \u00b7 RAIN 30% \u00b7 CLOUDY \u00b7 NWS",
+  "2026-12-12": "HIGH 59\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 10% \u00b7 PARTLY CLOUDY \u00b7 MET.NO",
+  "2026-12-13": "HIGH 64\u00b0F \u00b7 LOW 46\u00b0F \u00b7 PARTLY CLOUDY \u00b7 7TIMER",
+  "2026-12-09": "HIGH 66\u00b0F \u00b7 LOW 44\u00b0F \u00b7 RAIN 40% \u00b7 SUNRISE 07:14 AM \u00b7 SUNSET 05:26 PM \u00b7 RAIN \u00b7 WTTR.IN",
+  "2026-12-11-nws": "HIGH 60\u00b0F \u00b7 LOW 42\u00b0F \u00b7 RAIN 0% \u00b7 CLEAR \u00b7 NWS"
+ },
+ "dec15_om": {
+  "eval": {
+   "present": true,
+   "l1": "TUESDAY, DECEMBER 15, 2026",
+   "l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+   "l1lines": 2,
+   "l2lines": 3,
+   "l1h": 52,
+   "l2h": 50.5,
+   "roH": 113.5,
+   "stored": "2026-12-15",
+   "selText": "15",
+   "todayText": "07",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "dec15"
+  },
+  "expected_l1": "TUESDAY, DECEMBER 15, 2026",
+  "expected_l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+  "pass": true
+ },
+ "dec23_no_forecast": {
+  "eval": {
+   "present": true,
+   "l1": "WEDNESDAY, DECEMBER 23, 2026",
+   "l2": "NO FORECAST FOR THIS DATE",
+   "l1lines": 2,
+   "l2lines": 1,
+   "l1h": 52,
+   "l2h": 17.5,
+   "roH": 80.5,
+   "stored": "2026-12-23",
+   "selText": "23",
+   "todayText": "07",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "dec23"
+  },
+  "expected_l2": "NO FORECAST FOR THIS DATE",
+  "pass": true,
+  "note": "Dec 23 is beyond every window (OM ends Dec 22); served from the fresh cache with ZERO new fetches \u2014 the cache-shortcut no-forecast path."
+ },
+ "today_dec07": {
+  "eval": {
+   "present": true,
+   "l1": "MONDAY, DECEMBER 7, 2026",
+   "l2": "HIGH 66\u00b0F \u00b7 LOW 44\u00b0F \u00b7 RAIN 10% \u00b7 SUNRISE 7:11 AM \u00b7 SUNSET 5:27 PM \u00b7 CLEAR \u00b7 OPEN-METEO",
+   "l1lines": 1,
+   "l2lines": 3,
+   "l1h": 26,
+   "l2h": 50.5,
+   "roH": 87.5,
+   "stored": "2026-12-07",
+   "selText": null,
+   "todayText": "07",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "today"
+  },
+  "expected_l1": "MONDAY, DECEMBER 7, 2026",
+  "expected_l2": "HIGH 66\u00b0F \u00b7 LOW 44\u00b0F \u00b7 RAIN 10% \u00b7 SUNRISE 7:11 AM \u00b7 SUNSET 5:27 PM \u00b7 CLEAR \u00b7 OPEN-METEO",
+  "pass": true,
+  "today_fill_wins": true,
+  "note": "selText null = no .sel border on today (v18 rule); today fill wins."
+ },
+ "toggleOff": {
+  "eval": {
+   "present": false,
+   "l1": null,
+   "l2": null,
+   "stored": null,
+   "selText": null,
+   "todayText": "07",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "toggleOff"
+  },
+  "pass": true
+ },
+ "dec15b_cache_reserve": {
+  "eval": {
+   "present": true,
+   "l1": "TUESDAY, DECEMBER 15, 2026",
+   "l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+   "l1lines": 2,
+   "l2lines": 3,
+   "l1h": 52,
+   "l2h": 50.5,
+   "roH": 113.5,
+   "stored": "2026-12-15",
+   "selText": "15",
+   "todayText": "07",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "dec15b"
+  },
+  "pass": true
+ },
+ "s1_mock_counts": {
+  "counts": {
+   "om": 1,
+   "nwsPoints": 0,
+   "nwsForecast": 0,
+   "met": 0,
+   "seven": 0,
+   "wttr": 0
+  },
+  "fail": [],
+  "failTimeout": [],
+  "delayMs": 0,
+  "delaySource": "",
+  "today": "2026-12-07"
+ },
+ "s1_cache_after_dec15": {
+  "cache": {
+   "fetchedAt": 1796612390039,
+   "ageMs": 4076,
+   "lat": 32.94,
+   "lon": -97.13,
+   "sources": [
+    "open-meteo"
+   ]
+  },
+  "nwsPoints": null
+ },
+ "s1_note": "Whole S1 (5 date selections + tasks) cost exactly ONE mock fetch (om=1, all others 0): the first Dec 15 load fetched OM; every later selection was served from hud_forecast_cache.v1.",
+ "scenarios": {
+  "b_nws": {
+   "desc": "OM 500 -> NWS serves",
+   "eval": {
+    "present": true,
+    "l1": "THURSDAY, DECEMBER 10, 2026",
+    "l2": "HIGH 64\u00b0F \u00b7 LOW 45\u00b0F \u00b7 RAIN 30% \u00b7 CLOUDY \u00b7 NWS",
+    "l1lines": 2,
+    "l2lines": 2,
+    "l1h": 52,
+    "l2h": 34,
+    "roH": 97,
+    "stored": "2026-12-10",
+    "selText": "10",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "b_nws"
+   },
+   "expected_l2": "HIGH 64\u00b0F \u00b7 LOW 45\u00b0F \u00b7 RAIN 30% \u00b7 CLOUDY \u00b7 NWS",
+   "pass": true,
+   "mock_counts": {
+    "om": 1,
+    "nwsPoints": 1,
+    "nwsForecast": 1,
+    "met": 0,
+    "seven": 0,
+    "wttr": 0
+   },
+   "cache": {
+    "cache": {
+     "fetchedAt": 1796612456020,
+     "ageMs": 2180,
+     "lat": 32.94,
+     "lon": -97.13,
+     "sources": [
+      "nws"
+     ]
+    },
+    "nwsPoints": {
+     "fetchedAt": 1796612455906,
+     "ageMs": 2294,
+     "url": "http://localhost:8911/nws/forecast/grid"
+    }
+   },
+   "exceptions": []
+  },
+  "b2_timeout": {
+   "desc": "OM hangs 30s (mock) -> 5s AbortController fires -> NWS serves",
+   "eval": {
+    "present": true,
+    "l1": "THURSDAY, DECEMBER 10, 2026",
+    "l2": "HIGH 64\u00b0F \u00b7 LOW 45\u00b0F \u00b7 RAIN 30% \u00b7 CLOUDY \u00b7 NWS",
+    "l1lines": 2,
+    "l2lines": 2,
+    "l1h": 52,
+    "l2h": 34,
+    "roH": 97,
+    "stored": "2026-12-10",
+    "selText": "10",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "b2_timeout"
+   },
+   "expected_l2": "HIGH 64\u00b0F \u00b7 LOW 45\u00b0F \u00b7 RAIN 30% \u00b7 CLOUDY \u00b7 NWS",
+   "pass": true,
+   "mock_counts": {
+    "om": 1,
+    "nwsPoints": 1,
+    "nwsForecast": 1,
+    "met": 0,
+    "seven": 0,
+    "wttr": 0
+   },
+   "cache": {
+    "cache": {
+     "fetchedAt": 1796612467601,
+     "ageMs": 3626,
+     "lat": 32.94,
+     "lon": -97.13,
+     "sources": [
+      "nws"
+     ]
+    },
+    "nwsPoints": {
+     "fetchedAt": 1796612467533,
+     "ageMs": 3694,
+     "url": "http://localhost:8911/nws/forecast/grid"
+    }
+   },
+   "exceptions": []
+  },
+  "c_met": {
+   "desc": "OM+NWS 500 -> MET.NO serves",
+   "eval": {
+    "present": true,
+    "l1": "SATURDAY, DECEMBER 12, 2026",
+    "l2": "HIGH 59\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 10% \u00b7 PARTLY CLOUDY \u00b7 MET.NO",
+    "l1lines": 2,
+    "l2lines": 2,
+    "l1h": 52,
+    "l2h": 34,
+    "roH": 97,
+    "stored": "2026-12-12",
+    "selText": "12",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "c_met"
+   },
+   "expected_l2": "HIGH 59\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 10% \u00b7 PARTLY CLOUDY \u00b7 MET.NO",
+   "pass": true,
+   "mock_counts": {
+    "om": 1,
+    "nwsPoints": 1,
+    "nwsForecast": 0,
+    "met": 1,
+    "seven": 0,
+    "wttr": 0
+   },
+   "cache": {
+    "cache": {
+     "fetchedAt": 1796612476420,
+     "ageMs": 1894,
+     "lat": 32.94,
+     "lon": -97.13,
+     "sources": [
+      "metno"
+     ]
+    },
+    "nwsPoints": null
+   },
+   "exceptions": []
+  },
+  "d_7timer": {
+   "desc": "OM+NWS+MET 500 -> 7TIMER serves",
+   "eval": {
+    "present": true,
+    "l1": "SUNDAY, DECEMBER 13, 2026",
+    "l2": "HIGH 64\u00b0F \u00b7 LOW 46\u00b0F \u00b7 PARTLY CLOUDY \u00b7 7TIMER",
+    "l1lines": 1,
+    "l2lines": 2,
+    "l1h": 26,
+    "l2h": 34,
+    "roH": 71,
+    "stored": "2026-12-13",
+    "selText": "13",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "d_7timer"
+   },
+   "expected_l2": "HIGH 64\u00b0F \u00b7 LOW 46\u00b0F \u00b7 PARTLY CLOUDY \u00b7 7TIMER",
+   "pass": true,
+   "mock_counts": {
+    "om": 1,
+    "nwsPoints": 1,
+    "nwsForecast": 0,
+    "met": 1,
+    "seven": 1,
+    "wttr": 0
+   },
+   "cache": {
+    "cache": {
+     "fetchedAt": 1796612483392,
+     "ageMs": 2424,
+     "lat": 32.94,
+     "lon": -97.13,
+     "sources": [
+      "7timer"
+     ]
+    },
+    "nwsPoints": null
+   },
+   "exceptions": []
+  },
+  "e_wttr": {
+   "desc": "all but wttr.in 500 -> WTTR.IN serves",
+   "eval": {
+    "present": true,
+    "l1": "WEDNESDAY, DECEMBER 9, 2026",
+    "l2": "HIGH 66\u00b0F \u00b7 LOW 44\u00b0F \u00b7 RAIN 40% \u00b7 SUNRISE 07:14 AM \u00b7 SUNSET 05:26 PM \u00b7 RAIN \u00b7 WTTR.IN",
+    "l1lines": 2,
+    "l2lines": 2,
+    "l1h": 52,
+    "l2h": 34,
+    "roH": 97,
+    "stored": "2026-12-09",
+    "selText": "09",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "e_wttr"
+   },
+   "expected_l2": "HIGH 66\u00b0F \u00b7 LOW 44\u00b0F \u00b7 RAIN 40% \u00b7 SUNRISE 07:14 AM \u00b7 SUNSET 05:26 PM \u00b7 RAIN \u00b7 WTTR.IN",
+   "pass": true,
+   "mock_counts": {
+    "om": 1,
+    "nwsPoints": 1,
+    "nwsForecast": 0,
+    "met": 1,
+    "seven": 1,
+    "wttr": 1
+   },
+   "cache": {
+    "cache": {
+     "fetchedAt": 1796612490304,
+     "ageMs": 2304,
+     "lat": 32.94,
+     "lon": -97.13,
+     "sources": [
+      "wttr"
+     ]
+    },
+    "nwsPoints": null
+   },
+   "exceptions": []
+  },
+  "f_allfail": {
+   "desc": "all five 500 -> WEATHER UNAVAILABLE",
+   "eval": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "WEATHER UNAVAILABLE",
+    "l1lines": 2,
+    "l2lines": 1,
+    "l1h": 52,
+    "l2h": 17.5,
+    "roH": 80.5,
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "f_allfail"
+   },
+   "expected_l2": "WEATHER UNAVAILABLE",
+   "pass": true,
+   "mock_counts": {
+    "om": 1,
+    "nwsPoints": 1,
+    "nwsForecast": 0,
+    "met": 1,
+    "seven": 1,
+    "wttr": 1
+   },
+   "cache": {
+    "cache": null,
+    "nwsPoints": null
+   },
+   "exceptions": []
+  },
+  "g_30days": {
+   "desc": "date 30 days out, all succeed, none cover -> NO FORECAST FOR THIS DATE",
+   "eval": {
+    "present": true,
+    "l1": "WEDNESDAY, JANUARY 6, 2027",
+    "l2": "NO FORECAST FOR THIS DATE",
+    "l1lines": 2,
+    "l2lines": 1,
+    "l1h": 52,
+    "l2h": 17.5,
+    "roH": 80.5,
+    "stored": "2027-01-06",
+    "selText": null,
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "g_30days"
+   },
+   "expected_l2": "NO FORECAST FOR THIS DATE",
+   "pass": true,
+   "mock_counts": {
+    "om": 1,
+    "nwsPoints": 1,
+    "nwsForecast": 1,
+    "met": 1,
+    "seven": 1,
+    "wttr": 1
+   },
+   "cache": {
+    "cache": {
+     "fetchedAt": 1796612505350,
+     "ageMs": 3467,
+     "lat": 32.94,
+     "lon": -97.13,
+     "sources": [
+      "open-meteo",
+      "nws",
+      "metno",
+      "7timer",
+      "wttr"
+     ]
+    },
+    "nwsPoints": {
+     "fetchedAt": 1796612505312,
+     "ageMs": 3505,
+     "url": "http://localhost:8911/nws/forecast/grid"
+    }
+   },
+   "exceptions": []
+  },
+  "g2_past": {
+   "desc": "past date, all succeed, none cover -> NO FORECAST FOR THIS DATE",
+   "eval": {
+    "present": true,
+    "l1": "MONDAY, NOVEMBER 30, 2026",
+    "l2": "NO FORECAST FOR THIS DATE",
+    "l1lines": 1,
+    "l2lines": 1,
+    "l1h": 26,
+    "l2h": 17.5,
+    "roH": 54.5,
+    "stored": "2026-11-30",
+    "selText": null,
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "g2_past"
+   },
+   "expected_l2": "NO FORECAST FOR THIS DATE",
+   "pass": true,
+   "mock_counts": {
+    "om": 1,
+    "nwsPoints": 1,
+    "nwsForecast": 1,
+    "met": 1,
+    "seven": 1,
+    "wttr": 1
+   },
+   "cache": {
+    "cache": {
+     "fetchedAt": 1796612513692,
+     "ageMs": 3130,
+     "lat": 32.94,
+     "lon": -97.13,
+     "sources": [
+      "open-meteo",
+      "nws",
+      "metno",
+      "7timer",
+      "wttr"
+     ]
+    },
+    "nwsPoints": {
+     "fetchedAt": 1796612513539,
+     "ageMs": 3283,
+     "url": "http://localhost:8911/nws/forecast/grid"
+    }
+   },
+   "exceptions": []
+  },
+  "live_blocked": {
+   "desc": "NO wxmock: real hosts blocked by VM proxy -> WEATHER UNAVAILABLE, mock counts all 0",
+   "eval": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "WEATHER UNAVAILABLE",
+    "l1lines": 2,
+    "l2lines": 1,
+    "l1h": 52,
+    "l2h": 17.5,
+    "roH": 80.5,
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "live_blocked"
+   },
+   "expected_l2": "WEATHER UNAVAILABLE",
+   "pass": true,
+   "mock_counts": {
+    "om": 0,
+    "nwsPoints": 0,
+    "nwsForecast": 0,
+    "met": 0,
+    "seven": 0,
+    "wttr": 0
+   },
+   "cache": {
+    "cache": null,
+    "nwsPoints": null
+   },
+   "exceptions": []
+  },
+  "endpoints_obj": {
+   "desc": "window.__hudWxEndpoints override (no wxmock param) -> OM serves",
+   "eval": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+    "l1lines": 2,
+    "l2lines": 3,
+    "l1h": 52,
+    "l2h": 50.5,
+    "roH": 113.5,
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "endpoints_obj"
+   },
+   "expected_l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+   "pass": true,
+   "mock_counts": {
+    "om": 1,
+    "nwsPoints": 0,
+    "nwsForecast": 0,
+    "met": 0,
+    "seven": 0,
+    "wttr": 0
+   },
+   "cache": {
+    "cache": {
+     "fetchedAt": 1796612531402,
+     "ageMs": 2532,
+     "lat": 32.94,
+     "lon": -97.13,
+     "sources": [
+      "open-meteo"
+     ]
+    },
+    "nwsPoints": null
+   },
+   "exceptions": []
+  }
+ },
+ "loading_and_cache": {
+  "mount_poll": [
+   [
+    0,
+    null
+   ],
+   [
+    273,
+    "LOADING\u2026"
+   ],
+   [
+    556,
+    "LOADING\u2026"
+   ],
+   [
+    790,
+    "LOADING\u2026"
+   ],
+   [
+    952,
+    "LOADING\u2026"
+   ],
+   [
+    1152,
+    "LOADING\u2026"
+   ],
+   [
+    1304,
+    "LOADING\u2026"
+   ],
+   [
+    1462,
+    "LOADING\u2026"
+   ],
+   [
+    1683,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    1833,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    1984,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    2151,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    2352,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    2502,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    2657,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    2808,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    3064,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    3251,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    3457,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    3652,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ],
+   [
+    3851,
+    "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO"
+   ]
+  ],
+  "mount_loading_samples_ms": [
+   273,
+   556,
+   790,
+   952,
+   1152,
+   1304,
+   1462
+  ],
+  "mount_loading_seen": true,
+  "mount_final_l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+  "counts_after_mount": {
+   "om": 1,
+   "nwsPoints": 0,
+   "nwsForecast": 0,
+   "met": 0,
+   "seven": 0,
+   "wttr": 0
+  },
+  "click_dec10_l2": "HIGH 60\u00b0F \u00b7 LOW 40\u00b0F \u00b7 RAIN 0% \u00b7 SUNRISE 7:13 AM \u00b7 SUNSET 5:28 PM \u00b7 MAINLY CLEAR \u00b7 OPEN-METEO",
+  "click_dec10_expected": "HIGH 60\u00b0F \u00b7 LOW 40\u00b0F \u00b7 RAIN 0% \u00b7 SUNRISE 7:13 AM \u00b7 SUNSET 5:28 PM \u00b7 MAINLY CLEAR \u00b7 OPEN-METEO",
+  "click_dec10_pass": true,
+  "counts_after_click_dec10": {
+   "om": 1,
+   "nwsPoints": 0,
+   "nwsForecast": 0,
+   "met": 0,
+   "seven": 0,
+   "wttr": 0
+  },
+  "cache_reuse_click": "ZERO new fetches on the Dec 10 click (om still 1)",
+  "reload_l2": "HIGH 60\u00b0F \u00b7 LOW 40\u00b0F \u00b7 RAIN 0% \u00b7 SUNRISE 7:13 AM \u00b7 SUNSET 5:28 PM \u00b7 MAINLY CLEAR \u00b7 OPEN-METEO",
+  "counts_after_reload": {
+   "om": 1,
+   "nwsPoints": 0,
+   "nwsForecast": 0,
+   "met": 0,
+   "seven": 0,
+   "wttr": 0
+  },
+  "cache_reuse_reload": "reload reuses cache (om still 1) \u2014 no re-fetch",
+  "click_poll_loading_samples_ms": [
+   0,
+   175,
+   325,
+   476,
+   630,
+   780,
+   931,
+   1085
+  ],
+  "click_loading_seen": true,
+  "click_dec16_l2": "HIGH 60\u00b0F \u00b7 LOW 40\u00b0F \u00b7 RAIN 0% \u00b7 SUNRISE 7:13 AM \u00b7 SUNSET 5:28 PM \u00b7 MAINLY CLEAR \u00b7 OPEN-METEO",
+  "click_dec16_expected": "HIGH 60\u00b0F \u00b7 LOW 40\u00b0F \u00b7 RAIN 0% \u00b7 SUNRISE 7:13 AM \u00b7 SUNSET 5:28 PM \u00b7 MAINLY CLEAR \u00b7 OPEN-METEO",
+  "click_dec16_pass": true,
+  "counts_end": {
+   "om": 2,
+   "nwsPoints": 0,
+   "nwsForecast": 0,
+   "met": 0,
+   "seven": 0,
+   "wttr": 0
+  },
+  "cache_end": {
+   "cache": {
+    "fetchedAt": 1796612571023,
+    "ageMs": 2396,
+    "lat": 32.94,
+    "lon": -97.13,
+    "sources": [
+     "open-meteo"
+    ]
+   },
+   "nwsPoints": null
+  },
+  "note": "After clearing ONLY the forecast cache, the Dec 16 click cost exactly one new OM fetch (om 1 -> 2); the Dec 10 click and the reload cost zero. Loading was observed mid-flight in both the mount poll (7 samples) and the click poll (8 samples); no stale value from another date ever appeared."
+ },
+ "nws_points_cache": {
+  "dec10": {
+   "present": true,
+   "l1": "THURSDAY, DECEMBER 10, 2026",
+   "l2": "HIGH 64\u00b0F \u00b7 LOW 45\u00b0F \u00b7 RAIN 30% \u00b7 CLOUDY \u00b7 NWS",
+   "l1lines": 2,
+   "l2lines": 2,
+   "l1h": 52,
+   "l2h": 34,
+   "roH": 97,
+   "stored": "2026-12-10",
+   "selText": "10",
+   "todayText": "07",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "readout"
+  },
+  "counts_after_dec10": {
+   "om": 1,
+   "nwsPoints": 1,
+   "nwsForecast": 1,
+   "met": 0,
+   "seven": 0,
+   "wttr": 0
+  },
+  "dec11": {
+   "present": true,
+   "l1": "FRIDAY, DECEMBER 11, 2026",
+   "l2": "HIGH 60\u00b0F \u00b7 LOW 42\u00b0F \u00b7 RAIN 0% \u00b7 CLEAR \u00b7 NWS",
+   "l1lines": 1,
+   "l2lines": 1,
+   "l1h": 26,
+   "l2h": 17.5,
+   "roH": 54.5,
+   "stored": "2026-12-11",
+   "selText": "11",
+   "todayText": "07",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "readout"
+  },
+  "dec11_expected_l2": "HIGH 60\u00b0F \u00b7 LOW 42\u00b0F \u00b7 RAIN 0% \u00b7 CLEAR \u00b7 NWS",
+  "dec11_pass": true,
+  "counts_after_dec11": {
+   "om": 2,
+   "nwsPoints": 1,
+   "nwsForecast": 2,
+   "met": 0,
+   "seven": 0,
+   "wttr": 0
+  },
+  "pass": true,
+  "note": "Forecast cache cleared, points cache kept: the Dec 11 click re-fetched OM (1->2, still failing) and the NWS forecast (1->2) but SKIPPED /points entirely (stays 1) \u2014 the 24h points cache works."
+ },
+ "layout": {
+  "s1_1440x900": {
+   "fit": null,
+   "readout": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+    "l1lines": 2,
+    "l2lines": 3,
+    "l1h": 52,
+    "l2h": 50.5,
+    "roH": 113.5,
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "dec15"
+   }
+  },
+  "s2_1142x576": {
+   "fit0": {
+    "cal": [
+     812,
+     243.4,
+     1118,
+     546.9,
+     306,
+     303.5
+    ],
+    "grid": [
+     828,
+     293.4,
+     1102,
+     409.4,
+     274,
+     116
+    ],
+    "ro": [
+     828,
+     419.4,
+     1102,
+     532.9,
+     274,
+     113.5
+    ],
+    "rows": [
+     [
+      307.4,
+      325.4,
+      18
+     ],
+     [
+      328.4,
+      346.4,
+      18
+     ],
+     [
+      349.4,
+      367.4,
+      18
+     ],
+     [
+      370.4,
+      388.4,
+      18
+     ],
+     [
+      391.4,
+      409.4,
+      18
+     ]
+    ],
+    "roInside": true,
+    "overlap": false,
+    "rowsInsideGrid": true,
+    "l2scroll": [
+     274,
+     274
+    ],
+    "docW": 1142,
+    "winW": 1142,
+    "docH": 705,
+    "winH": 576,
+    "daysVisible": true,
+    "tasks": 0
+   },
+   "readout0": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+    "l1lines": 2,
+    "l2lines": 3,
+    "l1h": 52,
+    "l2h": 50.5,
+    "roH": 113.5,
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "readout"
+   },
+   "fit5": {
+    "cal": [
+     812,
+     243.4,
+     1118,
+     546.9,
+     306,
+     303.5
+    ],
+    "grid": [
+     828,
+     293.4,
+     1102,
+     409.4,
+     274,
+     116
+    ],
+    "ro": [
+     828,
+     419.4,
+     1102,
+     532.9,
+     274,
+     113.5
+    ],
+    "rows": [
+     [
+      307.4,
+      325.4,
+      18
+     ],
+     [
+      328.4,
+      346.4,
+      18
+     ],
+     [
+      349.4,
+      367.4,
+      18
+     ],
+     [
+      370.4,
+      388.4,
+      18
+     ],
+     [
+      391.4,
+      409.4,
+      18
+     ]
+    ],
+    "roInside": true,
+    "overlap": false,
+    "rowsInsideGrid": true,
+    "l2scroll": [
+     274,
+     274
+    ],
+    "docW": 1142,
+    "winW": 1142,
+    "docH": 839,
+    "winH": 576,
+    "daysVisible": true,
+    "tasks": 5
+   },
+   "readout5": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+    "l1lines": 2,
+    "l2lines": 3,
+    "l1h": 52,
+    "l2h": 50.5,
+    "roH": 113.5,
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "readout"
+   },
+   "note": "Calendar card 303.5px tall (v18: 287px, +16.5px = exactly one extra facts line: the full 7-field OM string wraps to 3 lines vs v18's 2). No grid/readout overlap, readout inside card, 0 and 5 tasks."
+  },
+  "s3_1440x700": {
+   "fit": {
+    "cal": [
+     1110,
+     243.4,
+     1416,
+     546.9,
+     306,
+     303.5
+    ],
+    "grid": [
+     1126,
+     293.4,
+     1400,
+     409.4,
+     274,
+     116
+    ],
+    "ro": [
+     1126,
+     419.4,
+     1400,
+     532.9,
+     274,
+     113.5
+    ],
+    "rows": [
+     [
+      307.4,
+      325.4,
+      18
+     ],
+     [
+      328.4,
+      346.4,
+      18
+     ],
+     [
+      349.4,
+      367.4,
+      18
+     ],
+     [
+      370.4,
+      388.4,
+      18
+     ],
+     [
+      391.4,
+      409.4,
+      18
+     ]
+    ],
+    "roInside": true,
+    "overlap": false,
+    "rowsInsideGrid": true,
+    "l2scroll": [
+     274,
+     274
+    ],
+    "docW": 1440,
+    "winW": 1440,
+    "docH": 742,
+    "winH": 700,
+    "daysVisible": true,
+    "tasks": 2
+   },
+   "readout": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+    "l1lines": 2,
+    "l2lines": 3,
+    "l1h": 52,
+    "l2h": 50.5,
+    "roH": 113.5,
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "readout"
+   }
+  },
+  "s4_390x844": {
+   "fit390": {
+    "railTTdisplay": "none",
+    "rowHeights": [
+     40,
+     40,
+     40,
+     40,
+     40,
+     40,
+     40
+    ],
+    "tile": [
+     40,
+     40
+    ],
+    "linkTitle": "Google",
+    "chipRows": [
+     2,
+     1
+    ],
+    "chipOverflow": [
+     {
+      "value": "4 CORES",
+      "overflow": 0,
+      "chipW": 167,
+      "minW": "92px"
+     },
+     {
+      "value": "~8 GB RAM",
+      "overflow": 0,
+      "chipW": 167,
+      "minW": "92px"
+     },
+     {
+      "value": "4G \u00b7 1.4 MBPS",
+      "overflow": 0,
+      "chipW": 338,
+      "minW": "92px"
+     }
+    ],
+    "probe13ch": 91.3,
+    "probe14ch": 105.3,
+    "docW": 390,
+    "winW": 390,
+    "hOverflow": 0,
+    "envContentW": 338,
+    "order": [
+     "col-left",
+     "col-center",
+     "col-right"
+    ]
+   },
+   "fitCal": {
+    "cal": [
+     10,
+     1219.7,
+     380,
+     1520.7,
+     370,
+     301
+    ],
+    "grid": [
+     26,
+     1269.7,
+     364,
+     1425.7,
+     338,
+     156
+    ],
+    "ro": [
+     26,
+     1435.7,
+     364,
+     1506.7,
+     338,
+     71
+    ],
+    "rows": [
+     [
+      1283.7,
+      1309.7,
+      26
+     ],
+     [
+      1312.7,
+      1338.7,
+      26
+     ],
+     [
+      1341.7,
+      1367.7,
+      26
+     ],
+     [
+      1370.7,
+      1396.7,
+      26
+     ],
+     [
+      1399.7,
+      1425.7,
+      26
+     ]
+    ],
+    "roInside": true,
+    "overlap": false,
+    "rowsInsideGrid": true,
+    "l2scroll": [
+     338,
+     338
+    ],
+    "docW": 390,
+    "winW": 390,
+    "docH": 1702,
+    "winH": 844,
+    "daysVisible": true,
+    "tasks": 2
+   },
+   "readout": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "HIGH 68\u00b0F \u00b7 LOW 41\u00b0F \u00b7 RAIN 20% \u00b7 SUNRISE 7:12 AM \u00b7 SUNSET 5:28 PM \u00b7 PARTLY CLOUDY \u00b7 OPEN-METEO",
+    "l1lines": 1,
+    "l2lines": 2,
+    "l1h": 26,
+    "l2h": 34,
+    "roH": 71,
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "07",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "readout"
+   },
+   "note": "Icon-only rail, chips 2+1, hOverflow 0, chip overflow 0; readout inside card, no overlap. At 390px the OM string wraps to 2 lines (l1 1 line)."
+  },
+  "readout_presentation": {
+   "headline": "20px Share Tech Mono, unchanged from v18 (l1font 20px in every readout eval)",
+   "facts": "11px Share Tech Mono, rgba(234,244,240,0.6), '\u00b7' separators (l2font 11px, 60% in every readout eval)",
+   "facts_wrap": "full 7-field Open-Meteo string wraps to 3 lines at 274px card width (95 chars); shorter source strings wrap to 1-2 lines (NWS 41 chars = 1 line at 1440, MET 4-field = 2 lines). Never shrunk below 11px, card never widened.",
+   "dropped": "v17/v18 date facts DROPPED: IN x DAYS, DAY x OF 365, WEEK xx, moon phase + illumination \u2014 no longer rendered anywhere.",
+   "reads_as_data": "Yes \u2014 read the 1440x900 proof: the readout is numeric weather data (HIGH/LOW/RAIN/SUNRISE/SUNSET/CONDITION + SOURCE tag), not a subtitle block. The SOURCE tag makes the fallback chain visible on the face of the card."
+  }
+ },
+ "non_regressions": {
+  "digits": [
+   {
+    "t": "2",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": ":",
+    "sw": 25,
+    "cw": 25,
+    "sh": 79,
+    "ch": 77,
+    "clipped": true
+   },
+   {
+    "t": "5",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": "9",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   }
+  ],
+  "digit_clip_audit": "digits 0-9 clean (clipped false); the ':' cell shows scrollHeight 79 vs clientHeight 77 (clipped true) \u2014 IDENTICAL to v18's report, pre-existing, not a v19 change.",
+  "ring": [
+   480,
+   480
+  ],
+  "ring_pass_480": true,
+  "pulse": {
+   "fitLate": {
+    "cx": 682.490824022918,
+    "cy": 419.4822624804758,
+    "r": 407.68372967162725,
+    "n": 3244,
+    "nInliers": 3244,
+    "rms": 0.4845109084411757
+   },
+   "clockCenter": [
+    683,
+    420
+   ],
+   "offsetPx": 0.7261627329741447,
+   "pass": true
+  },
+  "chips_overflow": [
+   0,
+   0,
+   0
+  ],
+  "chips_pass": true,
+  "lanes": 28,
+  "lanes_alive": true,
+  "tasks": {
+   "seeded": {
+    "dom": [
+     "v19 task 1",
+     "v19 task 2"
+    ],
+    "stored": [
+     "v19 task 1",
+     "v19 task 2"
+    ],
+    "done": [
+     false,
+     false
+    ]
+   },
+   "added": {
+    "dom": [
+     "v19 task 1",
+     "v19 task 2",
+     "v19 add-plus"
+    ],
+    "stored": [
+     "v19 task 1",
+     "v19 task 2",
+     "v19 add-plus"
+    ],
+    "done": [
+     false,
+     false,
+     false
+    ]
+   },
+   "deleted": {
+    "dom": [
+     "v19 task 1",
+     "v19 add-plus"
+    ],
+    "stored": [
+     "v19 task 1",
+     "v19 add-plus"
+    ],
+    "done": [
+     false,
+     false
+    ]
+   },
+   "toggled": {
+    "dom": [
+     "v19 task 1",
+     "v19 add-plus"
+    ],
+    "stored": [
+     "v19 task 1",
+     "v19 add-plus"
+    ],
+    "done": [
+     true,
+     false
+    ]
+   },
+   "pass": true
+  },
+  "fonts": {
+   "raj16": true,
+   "stm11": true,
+   "stm20": true,
+   "raj13": true,
+   "stm13": true,
+   "loaded": [
+    "Orbitron Variable 400 900 loaded",
+    "Share Tech Mono 400 loaded",
+    "Rajdhani 400 unloaded",
+    "Rajdhani 400 unloaded",
+    "Rajdhani 400 loaded",
+    "Rajdhani 500 unloaded",
+    "Rajdhani 500 unloaded",
+    "Rajdhani 500 unloaded",
+    "Rajdhani 600 unloaded",
+    "Rajdhani 600 unloaded",
+    "Rajdhani 600 loaded",
+    "Rajdhani 700 unloaded",
+    "Rajdhani 700 unloaded",
+    "Rajdhani 700 loaded"
+   ]
+  },
+  "hover": {
+   "barH": "62px",
+   "barW": "2px",
+   "barBg": "rgb(0, 255, 194)",
+   "chipBorder": "rgba(0, 255, 194, 0.9)",
+   "rowBg": "rgba(0, 0, 0, 0)"
+  },
+  "reduced_motion": {
+   "a": {
+    "w": 1440,
+    "h": 900,
+    "bright": 0
+   },
+   "b": {
+    "diffPx": 0,
+    "diffPct": 0,
+    "bright": 0
+   },
+   "pass": true
+  },
+  "errors": {
+   "s1": {
+    "exceptions": [],
+    "consoleErrors": [
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico"
+    ],
+    "consoleAll": [
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/warning: Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+    ]
+   },
+   "s2": {
+    "exceptions": [],
+    "consoleErrors": [
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico"
+    ],
+    "consoleAll": [
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+    ]
+   },
+   "s3": {
+    "exceptions": [],
+    "consoleErrors": [
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+    ],
+    "consoleAll": [
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+    ]
+   },
+   "s4": {
+    "exceptions": [],
+    "consoleErrors": [
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+    ],
+    "consoleAll": [
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+    ]
+   },
+   "s5": {
+    "exceptions": [],
+    "consoleErrors": [
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+    ],
+    "consoleAll": [
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/warning: Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+    ]
+   },
+   "s6": {
+    "exceptions": [],
+    "consoleErrors": [
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+     "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+    ],
+    "consoleAll": [
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+     "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+    ]
+   }
+  },
+  "errors_note": "0 JS exceptions in every session. consoleErrors are blocked-network resource loads only (favicons + the StatusCard's existing Open-Meteo current-weather fetch via the VM proxy) \u2014 the same noise as v18; the mock weather fetches themselves produced no exceptions. S8b additionally shows the expected mock 500 log lines for the deliberately-failed OM calls.",
+  "hardened_boot": {
+   "booted": true,
+   "root": 2,
+   "time": "3:03AM",
+   "title": "Obsidian HUD \u2014 New Tab Instrument Panel"
+  }
+ },
+ "mappings": {
+  "open_meteo_wmo": "0 CLEAR, 1 MAINLY CLEAR, 2 PARTLY CLOUDY, 3 OVERCAST, 45/48 FOG, 51/53/55 DRIZZLE, 56/57 DRIZZLE, 61/63/65 RAIN, 66/67 RAIN, 71/73/75 SNOW, 77 SNOW, 80/81/82 RAIN, 85/86 SNOW, 95/96/99 STORM; unlisted code -> field omitted",
+  "nws_and_wttr_words": "contains rain->RAIN, snow->SNOW, thunder->STORM, cloud->CLOUDY, clear/sunny->CLEAR, fog->FOG, shower->SHOWERS, else PARTLY CLOUDY (checked in that order)",
+  "metno_symbol": "strip _day/_night; clearsky/fair->CLEAR, partlycloudy->PARTLY CLOUDY, cloudy->CLOUDY, fog->FOG, lightrain/rain/heavyrain/rainandthunder->RAIN, lightsnow/snow/heavysnow/sleet->SNOW, thunder->STORM; unlisted codes fall back to a substring read in the same vocabulary, else omitted",
+  "seven_timer_weather": "strip day/night; clear->CLEAR, pcloudy->PARTLY CLOUDY, mcloudy/cloudy->CLOUDY, lightrain/rain->RAIN, ishower/oshower->SHOWERS, lightsnow/snow->SNOW, rainsnow->RAIN, ts/tsrain->STORM, fog->FOG, humid->CLOUDY; unlisted -> omitted",
+  "field_order": "HIGH \u00b7 LOW \u00b7 RAIN \u00b7 SUNRISE \u00b7 SUNSET \u00b7 CONDITION \u00b7 SOURCE, each omitted when the serving source does not provide it",
+  "sunrise_sunset": "Open-Meteo: local ISO datetime, HH:MM part parsed to 12-hour (never re-timezoned). wttr.in: astronomy strings used as-is, including the leading zero (07:14 AM). NWS/MET/7Timer provide none \u2014 omitted.",
+  "c_to_f": "F = C*9/5+32, rounded whole (MET Norway + 7Timer)"
+ },
+ "cache_behaviour": {
+  "forecast_cache": "localStorage hud_forecast_cache.v1 {lat, lon, fetchedAt, payloads} \u2014 per rounded (2dp) location, ~1h TTL. Stores the RAW payload of every source that returned data in a chain run, merged over previous payloads for the same location.",
+  "reuse": "Reload reuses the cache while fresh (S8: reload, om still 1). Selecting another date reuses the cache (S8: Dec 10 click, om still 1; S1: 5 selections, 1 fetch total). Re-fetch only on TTL expiry or location change (S8: after clearing the cache, the Dec 16 click re-fetched once).",
+  "fresh_cache_no_coverage": "While the cache is fresh and no cached payload covers the date, the answer is NO FORECAST with no re-fetch (S1 Dec 23: 0 new fetches). Sound because Open-Meteo's 16-day window is the longest \u2014 a date outside every cached window is outside every source's window.",
+  "nws_points_cache": "localStorage hud_nws_points.v1 {lat, lon, fetchedAt, forecastUrl}, 24h TTL per rounded location (S8b: /points skipped on the second NWS lookup, forecast re-fetched).",
+  "all_fail_caches_nothing": "When every source fails, nothing is cached (S7 f_allfail: cache null) \u2014 a later retry re-runs the full chain."
+ },
+ "caveats": [
+  "MOCK-ONLY VERIFICATION: every source was verified against local mock servers serving canned JSON in each source's documented shape (proof/v19_mock.mjs). The VM's egress proxy BLOCKS the real weather APIs (api.open-meteo.com, api.weather.gov, api.met.no, 7timer.info, wttr.in) exactly as it blocks Open-Meteo today \u2014 LIVE verification on a real network is Julian's eyes only. The S7 live_blocked run proves the honest failure path on the real network (WEATHER UNAVAILABLE, mock counts all 0).",
+  "7Timer CORS UNVERIFIED: the mock serves Access-Control-Allow-Origin: *; whether the real 7timer.info sends CORS headers is unverified. If the browser blocks the real response, the fetch rejects and the chain falls through to wttr.in \u2014 the mock proves the parse logic only.",
+  "NWS / MET User-Agent: both ask for an identifying User-Agent; a browser fetch sends the browser's own UA (fetch cannot override User-Agent). If NWS 403s in a real browser, the chain falls through to MET Norway; that is what the chain is for. Noted in code (lib/forecast.ts) and here.",
+  "PAST DATES show NO FORECAST FOR THIS DATE (S7 g2_past: Nov 30). All five sources are forecast-only, no history \u2014 that is the honest outcome, not a bug. Do not fake past weather.",
+  "Out-month clicks are still no-ops; month-nav + reload persistence still work (S8 reload reuses cache); today fill still wins over the selection border.",
+  "The StatusCard's current-weather row is UNTOUCHED (its own existing Open-Meteo current= fetch, still hidden on failure in this VM). The center column, glyph field, rail, fonts, elevations and octagons are untouched.",
+  "wttr.in sunrise/sunset keep their leading zero ('07:14 AM') because the spec says to use the astronomy strings as-is."
+ ]
+}

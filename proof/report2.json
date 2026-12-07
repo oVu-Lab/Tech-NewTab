@@ -1,0 +1,123 @@
+{
+  "layout1440": {
+    "ring": {
+      "w": 480,
+      "h": 480,
+      "cx": 683,
+      "cy": 420
+    },
+    "rightW": 306,
+    "doc": [
+      1440,
+      900
+    ]
+  },
+  "digits1440": [
+    {
+      "clipped": false
+    },
+    {
+      "clipped": false
+    },
+    {
+      "clipped": false
+    },
+    {
+      "clipped": false
+    }
+  ],
+  "dots1440": [
+    {
+      "count": 67,
+      "sizes": [
+        31,
+        25,
+        25,
+        25,
+        24,
+        24,
+        23,
+        23
+      ]
+    },
+    {
+      "count": 65,
+      "sizes": [
+        43,
+        42,
+        25,
+        25,
+        24,
+        24,
+        24,
+        23
+      ]
+    },
+    {
+      "count": 64,
+      "sizes": [
+        30,
+        27,
+        24,
+        24,
+        24,
+        23,
+        23,
+        23
+      ]
+    },
+    {
+      "count": 68,
+      "sizes": [
+        26,
+        25,
+        25,
+        24,
+        24,
+        23,
+        23,
+        23
+      ]
+    },
+    {
+      "count": 67,
+      "sizes": [
+        29,
+        26,
+        26,
+        25,
+        24,
+        24,
+        23,
+        22
+      ]
+    }
+  ],
+  "pulse1440b": {
+    "n": 4956,
+    "pulse": "14",
+    "color": "0,255,194",
+    "cx": 683,
+    "cy": 420
+  },
+  "pulse1142b": {
+    "n": 2653,
+    "pulse": "1",
+    "color": "0,255,194",
+    "cx": 534,
+    "cy": 336.9
+  },
+  "pulse1142bScrolled": {
+    "n": 2689,
+    "cx": 534,
+    "cy": 236.9
+  },
+  "calendar": {
+    "day15sel": true,
+    "selText": "15",
+    "stored": "2026-12-15",
+    "todayHasSel": false,
+    "selAfterTodayClick": false
+  },
+  "errors": []
+}

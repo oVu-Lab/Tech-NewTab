@@ -1,0 +1,4158 @@
+{
+ "version": "v16",
+ "smoke": {
+  "booted": true,
+  "mbps": "15.3 MBPS",
+  "ring": [
+   480,
+   480,
+   683,
+   420
+  ],
+  "tasks": 2,
+  "time": "10:04PM",
+  "lanesVisible1440": 28,
+  "visibleLanes": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "flowFrame0": "1:7,2:6,3:7,4:7,5:7,6:7,7:6,8:7,9:7,10:7,11:7,12:6,13:7,14:7,15:7,16:7,17:6,18:7,19:7,20:7,21:7,22:6,23:7,24:7,25:7,26:7,27:6,28:7",
+  "clock": [
+   683,
+   420
+  ]
+ },
+ "canvasFrames": {
+  "nPxPerFrame": [
+   723,
+   867,
+   800,
+   669,
+   609,
+   880
+  ],
+  "walls": [
+   1796594674854,
+   1796594675845,
+   1796594676756,
+   1796594677651,
+   1796594678561,
+   1796594679441
+  ],
+  "note": "S1 in-page getImageData readback (teal G>=80 / blue B>=90). Scan is ~80ms, so snapshots are ~420ms apart in animation time; flow deltas between frames confirm cadence. Travel/shrink tests use S1c (no interleaved screenshots, ~580ms spacing); S1's ~1.2s spacing breaks the round-12 matcher.",
+  "s1cWalls": [
+   1796594741876,
+   1796594742400,
+   1796594742922,
+   1796594743444,
+   1796594743964,
+   1796594744485
+  ],
+  "s1cSpacingsMs": [
+   524,
+   522,
+   522,
+   520,
+   521
+  ]
+ },
+ "visibleCount": {
+  "canvasFrameTotals130": [
+   23,
+   33,
+   22,
+   31,
+   23,
+   39
+  ],
+  "meanCanvasTotal130": 28.5,
+  "note": "Glyph clusters with peak>=130 on canvas pixels, summed over all 28 lanes per frame (no DOM contamination). Screenshot count below is the secondary what-the-user-sees check. Screenshot counts are polluted near the clock by DOM glow/ring/digits (v14 lesson); canvas-frame totals are authoritative.",
+  "screenshotPerLane130": {
+   "1": 4,
+   "2": 3,
+   "3": 5,
+   "4": 3,
+   "5": 3,
+   "6": 5,
+   "7": 2,
+   "8": 5,
+   "9": 5,
+   "10": 7,
+   "11": 8,
+   "12": 3,
+   "13": 6,
+   "14": 4,
+   "15": 5,
+   "16": 6,
+   "17": 2,
+   "18": 4,
+   "19": 3,
+   "20": 4,
+   "21": 4,
+   "22": 3,
+   "23": 4,
+   "24": 3,
+   "25": 4,
+   "26": 4,
+   "27": 1,
+   "28": 2
+  },
+  "screenshotTotal130": 112,
+  "screenshotDeduped130": 100
+ },
+ "frames": {
+  "6": {
+   "lane": 6,
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    3
+   ],
+   "clustersPerFrame80": [
+    3,
+    3,
+    2,
+    2,
+    3,
+    3
+   ],
+   "meanClusters": 1.5,
+   "track": [
+    {
+     "frame": 3,
+     "s": 87.4,
+     "along": 7.31026701421672,
+     "perp": 6.9178532179464725,
+     "peak": 132
+    },
+    {
+     "frame": 4,
+     "s": 173.4,
+     "along": 5.951586988420786,
+     "perp": 5.559173192150567,
+     "peak": 138
+    },
+    {
+     "frame": 5,
+     "s": 265.9,
+     "along": 5.468453873658007,
+     "perp": 4.683626281117483,
+     "peak": 138
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 7.31026701421672,
+   "sizeLast": 5.468453873658007,
+   "sizeDropPct": 25.2,
+   "sizeMetric": "along",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "along",
+    "first": 7.31026701421672,
+    "last": 5.468453873658007,
+    "dropPct": 25.2,
+    "frames": 3,
+    "sFirst": 87.4,
+    "sLast": 265.9,
+    "firstAlong": 7.31026701421672,
+    "lastAlong": 5.468453873658007,
+    "firstPerp": 6.9178532179464725,
+    "lastPerp": 4.683626281117483,
+    "track": [
+     {
+      "frame": 3,
+      "s": 87.4,
+      "along": 7.31026701421672,
+      "perp": 6.9178532179464725,
+      "peak": 132
+     },
+     {
+      "frame": 4,
+      "s": 173.4,
+      "along": 5.951586988420786,
+      "perp": 5.559173192150567,
+      "peak": 138
+     },
+     {
+      "frame": 5,
+      "s": 265.9,
+      "along": 5.468453873658007,
+      "perp": 4.683626281117483,
+      "peak": 138
+     }
+    ]
+   }
+  },
+  "12": {
+   "lane": 12,
+   "framesPresent": 2,
+   "presence": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "clustersPerFrame": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "clustersPerFrame80": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "meanClusters": 0.33,
+   "track": [
+    {
+     "frame": 3,
+     "s": 145.1,
+     "along": 5.2407688052205685,
+     "perp": 6.090790746355054,
+     "peak": 128
+    },
+    {
+     "frame": 4,
+     "s": 291.7,
+     "along": 4.390746864086054,
+     "perp": 5.24076880522054,
+     "peak": 124
+    },
+    {
+     "frame": 5,
+     "s": 446.9,
+     "along": 3.4006114161711025,
+     "perp": 5.100655298440124,
+     "peak": 113
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 5.2407688052205685,
+   "sizeLast": 3.4006114161711025,
+   "sizeDropPct": 35.1,
+   "sizeMetric": "along",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "along",
+    "first": 5.2407688052205685,
+    "last": 3.4006114161711025,
+    "dropPct": 35.1,
+    "frames": 3,
+    "sFirst": 145.1,
+    "sLast": 446.9,
+    "firstAlong": 5.2407688052205685,
+    "lastAlong": 3.4006114161711025,
+    "firstPerp": 6.090790746355054,
+    "lastPerp": 5.100655298440124,
+    "track": [
+     {
+      "frame": 3,
+      "s": 145.1,
+      "along": 5.2407688052205685,
+      "perp": 6.090790746355054,
+      "peak": 128
+     },
+     {
+      "frame": 4,
+      "s": 291.7,
+      "along": 4.390746864086054,
+      "perp": 5.24076880522054,
+      "peak": 124
+     },
+     {
+      "frame": 5,
+      "s": 446.9,
+      "along": 3.4006114161711025,
+      "perp": 5.100655298440124,
+      "peak": 113
+     }
+    ]
+   }
+  },
+  "18": {
+   "lane": 18,
+   "framesPresent": 5,
+   "presence": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    2
+   ],
+   "clustersPerFrame80": [
+    4,
+    4,
+    4,
+    3,
+    3,
+    3
+   ],
+   "meanClusters": 1.17,
+   "track": [
+    {
+     "frame": 2,
+     "s": 108.6,
+     "along": 6.410165364303566,
+     "perp": 4.750201545442923,
+     "peak": 142
+    },
+    {
+     "frame": 3,
+     "s": 211.7,
+     "along": 5.2651195005852,
+     "perp": 3.605155681724611,
+     "peak": 128
+    },
+    {
+     "frame": 4,
+     "s": 308.3,
+     "along": 4.277605614010952,
+     "perp": 3.4476237045806144,
+     "peak": 128
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 6.410165364303566,
+   "sizeLast": 4.277605614010952,
+   "sizeDropPct": 33.3,
+   "sizeMetric": "along",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "along",
+    "first": 6.410165364303566,
+    "last": 4.277605614010952,
+    "dropPct": 33.3,
+    "frames": 3,
+    "sFirst": 108.6,
+    "sLast": 308.3,
+    "firstAlong": 6.410165364303566,
+    "lastAlong": 4.277605614010952,
+    "firstPerp": 4.750201545442923,
+    "lastPerp": 3.4476237045806144,
+    "track": [
+     {
+      "frame": 2,
+      "s": 108.6,
+      "along": 6.410165364303566,
+      "perp": 4.750201545442923,
+      "peak": 142
+     },
+     {
+      "frame": 3,
+      "s": 211.7,
+      "along": 5.2651195005852,
+      "perp": 3.605155681724611,
+      "peak": 128
+     },
+     {
+      "frame": 4,
+      "s": 308.3,
+      "along": 4.277605614010952,
+      "perp": 3.4476237045806144,
+      "peak": 128
+     }
+    ]
+   }
+  },
+  "5": {
+   "lane": 5,
+   "framesPresent": 5,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "clustersPerFrame": [
+    1,
+    1,
+    1,
+    2,
+    0,
+    1
+   ],
+   "clustersPerFrame80": [
+    3,
+    4,
+    4,
+    3,
+    3,
+    3
+   ],
+   "meanClusters": 1.0,
+   "track": [
+    {
+     "frame": 0,
+     "s": 84.8,
+     "along": 6.0,
+     "perp": 4.0,
+     "peak": 145
+    },
+    {
+     "frame": 1,
+     "s": 148.5,
+     "along": 5.0,
+     "perp": 4.0,
+     "peak": 116
+    },
+    {
+     "frame": 2,
+     "s": 211.0,
+     "along": 3.0,
+     "perp": 2.0,
+     "peak": 116
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 4.0,
+   "sizeLast": 2.0,
+   "sizeDropPct": 50.0,
+   "sizeMetric": "perp(width)",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "perp(width)",
+    "first": 4.0,
+    "last": 2.0,
+    "dropPct": 50.0,
+    "frames": 3,
+    "sFirst": 84.8,
+    "sLast": 211.0,
+    "firstAlong": 6.0,
+    "lastAlong": 3.0,
+    "firstPerp": 4.0,
+    "lastPerp": 2.0,
+    "track": [
+     {
+      "frame": 0,
+      "s": 84.8,
+      "along": 6.0,
+      "perp": 4.0,
+      "peak": 145
+     },
+     {
+      "frame": 1,
+      "s": 148.5,
+      "along": 5.0,
+      "perp": 4.0,
+      "peak": 116
+     },
+     {
+      "frame": 2,
+      "s": 211.0,
+      "along": 3.0,
+      "perp": 2.0,
+      "peak": 116
+     }
+    ]
+   }
+  },
+  "21": {
+   "lane": 21,
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "clustersPerFrame80": [
+    3,
+    3,
+    2,
+    2,
+    3,
+    3
+   ],
+   "meanClusters": 1.33,
+   "track": [
+    {
+     "frame": 3,
+     "s": 144.6,
+     "along": 6.813965983743657,
+     "perp": 7.261084949778628,
+     "peak": 138
+    },
+    {
+     "frame": 4,
+     "s": 288.9,
+     "along": 5.025016977840721,
+     "perp": 4.577582583963789,
+     "peak": 142
+    },
+    {
+     "frame": 5,
+     "s": 443.4,
+     "along": 4.577898011805701,
+     "perp": 5.0248592639197796,
+     "peak": 120
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 6.813965983743657,
+   "sizeLast": 4.577898011805701,
+   "sizeDropPct": 32.8,
+   "sizeMetric": "along",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "along",
+    "first": 6.813965983743657,
+    "last": 4.577898011805701,
+    "dropPct": 32.8,
+    "frames": 3,
+    "sFirst": 144.6,
+    "sLast": 443.4,
+    "firstAlong": 6.813965983743657,
+    "lastAlong": 4.577898011805701,
+    "firstPerp": 7.261084949778628,
+    "lastPerp": 5.0248592639197796,
+    "track": [
+     {
+      "frame": 3,
+      "s": 144.6,
+      "along": 6.813965983743657,
+      "perp": 7.261084949778628,
+      "peak": 138
+     },
+     {
+      "frame": 4,
+      "s": 288.9,
+      "along": 5.025016977840721,
+      "perp": 4.577582583963789,
+      "peak": 142
+     },
+     {
+      "frame": 5,
+      "s": 443.4,
+      "along": 4.577898011805701,
+      "perp": 5.0248592639197796,
+      "peak": 120
+     }
+    ]
+   }
+  },
+  "24": {
+   "lane": 24,
+   "framesPresent": 2,
+   "presence": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "clustersPerFrame": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "clustersPerFrame80": [
+    2,
+    3,
+    3,
+    3,
+    2,
+    2
+   ],
+   "meanClusters": 0.33,
+   "track": [
+    {
+     "frame": 3,
+     "s": 105.6,
+     "along": 7.080291379550502,
+     "perp": 5.780025402253553,
+     "peak": 125
+    },
+    {
+     "frame": 4,
+     "s": 209.8,
+     "along": 4.962715359381207,
+     "perp": 4.516909881450797,
+     "peak": 122
+    },
+    {
+     "frame": 5,
+     "s": 322.0,
+     "along": 4.962715359381264,
+     "perp": 3.1175760201693237,
+     "peak": 119
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 7.080291379550502,
+   "sizeLast": 4.962715359381264,
+   "sizeDropPct": 29.9,
+   "sizeMetric": "along",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "along",
+    "first": 7.080291379550502,
+    "last": 4.962715359381264,
+    "dropPct": 29.9,
+    "frames": 3,
+    "sFirst": 105.6,
+    "sLast": 322.0,
+    "firstAlong": 7.080291379550502,
+    "lastAlong": 4.962715359381264,
+    "firstPerp": 5.780025402253553,
+    "lastPerp": 3.1175760201693237,
+    "track": [
+     {
+      "frame": 3,
+      "s": 105.6,
+      "along": 7.080291379550502,
+      "perp": 5.780025402253553,
+      "peak": 125
+     },
+     {
+      "frame": 4,
+      "s": 209.8,
+      "along": 4.962715359381207,
+      "perp": 4.516909881450797,
+      "peak": 122
+     },
+     {
+      "frame": 5,
+      "s": 322.0,
+      "along": 4.962715359381264,
+      "perp": 3.1175760201693237,
+      "peak": 119
+     }
+    ]
+   }
+  }
+ },
+ "l5Wide": {
+  "threshold": "G>=40 low, peak>=100 tracks",
+  "nPxPerFrame": [
+   1705,
+   1282,
+   1296,
+   1292,
+   5355,
+   4897
+  ],
+  "result": {
+   "lane": 5,
+   "framesPresent": 6,
+   "presence": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "clustersPerFrame": [
+    2,
+    4,
+    4,
+    4,
+    4,
+    2
+   ],
+   "clustersPerFrame80": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+   ],
+   "meanClusters": 3.33,
+   "track": [
+    {
+     "frame": 1,
+     "s": 73.2,
+     "along": 6.0,
+     "perp": 6.0,
+     "peak": 148
+    },
+    {
+     "frame": 2,
+     "s": 140.8,
+     "along": 5.0,
+     "perp": 4.0,
+     "peak": 126
+    },
+    {
+     "frame": 3,
+     "s": 209.4,
+     "along": 4.0,
+     "perp": 4.0,
+     "peak": 103
+    }
+   ],
+   "monotonic": true,
+   "sizeFirst": 6.0,
+   "sizeLast": 4.0,
+   "sizeDropPct": 33.3,
+   "sizeMetric": "perp(width)",
+   "sizePass": true,
+   "sizeDetail": {
+    "metric": "perp(width)",
+    "first": 6.0,
+    "last": 4.0,
+    "dropPct": 33.3,
+    "frames": 3,
+    "sFirst": 73.2,
+    "sLast": 209.4,
+    "firstAlong": 6.0,
+    "lastAlong": 4.0,
+    "firstPerp": 6.0,
+    "lastPerp": 4.0,
+    "track": [
+     {
+      "frame": 1,
+      "s": 73.2,
+      "along": 6.0,
+      "perp": 6.0,
+      "peak": 148
+     },
+     {
+      "frame": 2,
+      "s": 140.8,
+      "along": 5.0,
+      "perp": 4.0,
+      "peak": 126
+     },
+     {
+      "frame": 3,
+      "s": 209.4,
+      "along": 4.0,
+      "perp": 4.0,
+      "peak": 103
+     }
+    ]
+   }
+  },
+  "note": "Low-threshold readback captures the glyphs' full anti-aliased bbox (G>=80 cores under-measure wide glyphs)."
+ },
+ "density": {
+  "windowMs": 9033,
+  "perLane": {
+   "1": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "2": {
+    "spawnsPer10s": 15.5,
+    "intervalMs": 645.2
+   },
+   "3": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "4": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "5": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "6": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "7": {
+    "spawnsPer10s": 15.5,
+    "intervalMs": 645.2
+   },
+   "8": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "9": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "10": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "11": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "12": {
+    "spawnsPer10s": 15.5,
+    "intervalMs": 645.2
+   },
+   "13": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "14": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "15": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "16": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "17": {
+    "spawnsPer10s": 15.5,
+    "intervalMs": 645.2
+   },
+   "18": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "19": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "20": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "21": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "22": {
+    "spawnsPer10s": 15.5,
+    "intervalMs": 645.2
+   },
+   "23": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "24": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "25": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "26": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   },
+   "27": {
+    "spawnsPer10s": 15.5,
+    "intervalMs": 645.2
+   },
+   "28": {
+    "spawnsPer10s": 16.6,
+    "intervalMs": 602.2
+   }
+  },
+  "meanIntervalMs": 611.4,
+  "expectedAlive": 100.8,
+  "note": "Spawn cadence from bgFlow deltas over ~10s. Alive estimate = travel/interval x 28 lanes; judge's 33 implies ~1000ms lifetime, contradicted by its own 2200ms."
+ },
+ "coverage": {
+  "bar": 53,
+  "total": 96,
+  "v1_fullScan": {
+   "count": 66,
+   "cells": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    88,
+    89,
+    92,
+    93
+   ],
+   "perFrame": [
+    [
+     995,
+     51
+    ],
+    [
+     1006,
+     43
+    ],
+    [
+     1015,
+     46
+    ],
+    [
+     1027,
+     48
+    ],
+    [
+     1035,
+     52
+    ],
+    [
+     1036,
+     56
+    ]
+   ],
+   "threshold": "G>=64/B>=64 (~0.15 opacity), full 1.3M-px scan"
+  },
+  "v2_strided": {
+   "count": 64,
+   "cells": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    88,
+    89,
+    92,
+    93
+   ],
+   "perFrame": [
+    [
+     313,
+     50,
+     6
+    ],
+    [
+     238,
+     42,
+     14
+    ],
+    [
+     272,
+     40,
+     5
+    ],
+    [
+     236,
+     42,
+     6
+    ],
+    [
+     253,
+     45,
+     2
+    ],
+    [
+     255,
+     49,
+     1
+    ]
+   ],
+   "threshold": "G>=64/B>=64, stride-2 scan (~5ms)"
+  },
+  "v3_exact015": {
+   "count": 62,
+   "cells": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    82,
+    88,
+    89,
+    92,
+    93
+   ],
+   "perFrame": [
+    [
+     295,
+     51
+    ],
+    [
+     260,
+     35
+    ],
+    [
+     246,
+     45
+    ],
+    [
+     267,
+     44
+    ],
+    [
+     215,
+     43
+    ],
+    [
+     258,
+     50
+    ]
+   ],
+   "threshold": "G>=62/B>=69 (exact 0.15 opacity), stride-2 scan"
+  },
+  "frameCrossCheckG80": {
+   "count": 63,
+   "perFrameCells": [
+    48,
+    42,
+    48,
+    44,
+    39,
+    46
+   ],
+   "note": "Cluster centres from the 6 S1 G>=80 canvas frames; stricter threshold, different frames."
+  },
+  "verdict": "PASS",
+  "note": "Three independent runs: 66, 64, 62 of 96 (bar 53, v16 target 60) \u2014 PASS with margin. Frame cross-check (G>=80 cluster centres, 6 S1 frames): 63/96, corroborating. Predicted from the segment geometry was 70/96; measured sits 4-8 below \u2014 the same fade-in dead zones (~22px at every anchor, glyphs <0.15 opacity) plus thin-stroke pixels below threshold at cell-clip crossings that cost v15 ~3 cells, now over 28 lanes. New cells vs v15's measured 51 (v1 run): 3, 5, 55, 56, 63, 65, 68, 69, 74, 77, 81, 82, 88, 89, 92 (15 of the 19 predicted; 1, 33, 70, 86 did not register). Strided scans are ~5ms so snapshots are ~490ms apart in animation time; the v1 full scan (~80ms) is not the cause. No spawn-rate change, no font change, no lane shortening was made to chase the number \u2014 the gain is the 8 new anchors alone."
+ },
+ "anchors": {
+  "table": [
+   {
+    "lane": 1,
+    "srcId": 1,
+    "src": "SYSTEM_ONLINE",
+    "color": "#00FFC2",
+    "anchor": "env left / NET chip",
+    "p0": [
+     1110,
+     149.7
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 505.4,
+    "angleDeg": 147.7,
+    "bbox": [
+     427,
+     270.3
+    ],
+    "minClearancePx": 77.5,
+    "minClearanceVs": "cal",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "cal": 77.5,
+     "tasks": 481.5,
+     "sysOnline": 669.5,
+     "topRight": 148.1
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "env",
+    "ownComponentClearances": {
+     "env": 0.0
+    }
+   },
+   {
+    "lane": 2,
+    "srcId": 2,
+    "src": "15.3 MBPS",
+    "color": "#2E8FFF",
+    "anchor": "env left / throughput value",
+    "p0": [
+     1110,
+     204.9
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 478.1,
+    "angleDeg": 153.3,
+    "bbox": [
+     427,
+     215.1
+    ],
+    "minClearancePx": 32.6,
+    "minClearanceVs": "cal",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "cal": 32.6,
+     "tasks": 459.7,
+     "sysOnline": 669.5,
+     "topRight": 188.8
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "env",
+    "ownComponentClearances": {
+     "env": 0.0
+    }
+   },
+   {
+    "lane": 3,
+    "srcId": 3,
+    "src": "DECEMBER 2026",
+    "color": "#00FFC2",
+    "anchor": "cal left / today cell",
+    "p0": [
+     1110,
+     419.4
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 427,
+    "angleDeg": 179.9,
+    "bbox": [
+     427,
+     0.6
+    ],
+    "minClearancePx": 194.0,
+    "minClearanceVs": "env",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 194.0,
+     "tasks": 300.2,
+     "sysOnline": 669.5,
+     "topRight": 383.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "cal",
+    "ownComponentClearances": {
+     "cal": 0.0
+    }
+   },
+   {
+    "lane": 4,
+    "srcId": 4,
+    "src": "v16 glyph task",
+    "color": "#00FFC2",
+    "anchor": "tasks left / first active task",
+    "p0": [
+     1110,
+     814.7
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 581.5,
+    "angleDeg": -137.2,
+    "bbox": [
+     427,
+     394.7
+    ],
+    "minClearancePx": 65.5,
+    "minClearanceVs": "engines",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 97.8,
+     "engines": 65.5,
+     "env": 432.7,
+     "cal": 81.6,
+     "sysOnline": 669.5,
+     "topRight": 635.5
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "tasks",
+    "ownComponentClearances": {
+     "tasks": 0.0
+    }
+   },
+   {
+    "lane": 5,
+    "srcId": 5,
+    "src": "10:04PM",
+    "color": "#00FFC2",
+    "anchor": "clock up",
+    "p0": [
+     683,
+     160
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 260,
+    "angleDeg": -90,
+    "bbox": [
+     0,
+     260
+    ],
+    "minClearancePx": 348.0,
+    "minClearanceVs": "engines",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 427.0,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 562.7,
+     "topRight": 549.7
+    },
+    "ownComponentClearancePx": null,
+    "ownComponentClearanceVs": null,
+    "ownComponentClearances": {}
+   },
+   {
+    "lane": 6,
+    "srcId": 1,
+    "src": "SYSTEM_ONLINE",
+    "color": "#00FFC2",
+    "anchor": "search-wrap top edge 72.5%",
+    "p0": [
+     866.2,
+     752
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 379.2,
+    "angleDeg": -118.9,
+    "bbox": [
+     183.2,
+     332
+    ],
+    "minClearancePx": 243.8,
+    "minClearanceVs": "tasks",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 563.2,
+     "env": 467.9,
+     "cal": 248.6,
+     "tasks": 243.8,
+     "sysOnline": 669.5,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 16.0,
+    "ownComponentClearanceVs": "engines",
+    "ownComponentClearances": {
+     "search": 60.0,
+     "engines": 16.0
+    }
+   },
+   {
+    "lane": 7,
+    "srcId": 2,
+    "src": "15.3 MBPS",
+    "color": "#2E8FFF",
+    "anchor": "search-wrap top edge 27.5%",
+    "p0": [
+     499.9,
+     752
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 379.2,
+    "angleDeg": -61.1,
+    "bbox": [
+     183.1,
+     332
+    ],
+    "minClearancePx": 243.9,
+    "minClearanceVs": "rail",
+    "clearances": {
+     "rail": 243.9,
+     "hexdump": 251.2,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 518.6,
+     "sysOnline": 669.5,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 16.0,
+    "ownComponentClearanceVs": "engines",
+    "ownComponentClearances": {
+     "search": 60.0,
+     "engines": 16.0
+    }
+   },
+   {
+    "lane": 8,
+    "srcId": 3,
+    "src": "DECEMBER 2026",
+    "color": "#00FFC2",
+    "anchor": "engines row top-left corner",
+    "p0": [
+     403,
+     768
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 446.7,
+    "angleDeg": -51.2,
+    "bbox": [
+     280,
+     348
+    ],
+    "minClearancePx": 147.0,
+    "minClearanceVs": "rail",
+    "clearances": {
+     "rail": 147.0,
+     "hexdump": 153.4,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 667.9,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "engines",
+    "ownComponentClearances": {
+     "search": 44.0,
+     "engines": 0.0
+    }
+   },
+   {
+    "lane": 9,
+    "srcId": 4,
+    "src": "v16 glyph task",
+    "color": "#00FFC2",
+    "anchor": "rail row 6 ADD chip",
+    "p0": [
+     47,
+     540
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 647.2,
+    "angleDeg": -10.7,
+    "bbox": [
+     636,
+     120
+    ],
+    "minClearancePx": 272.0,
+    "minClearanceVs": "hexdump",
+    "clearances": {
+     "hexdump": 272.0,
+     "search": 333.3,
+     "engines": 290.1,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 478.2,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "rail",
+    "ownComponentClearances": {
+     "rail": 0.0
+    }
+   },
+   {
+    "lane": 10,
+    "srcId": 5,
+    "src": "10:04PM",
+    "color": "#00FFC2",
+    "anchor": "rail row 5 DEV.to chip",
+    "p0": [
+     47,
+     470
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 638,
+    "angleDeg": -4.5,
+    "bbox": [
+     636,
+     50
+    ],
+    "minClearancePx": 325.0,
+    "minClearanceVs": "engines",
+    "clearances": {
+     "hexdump": 342.0,
+     "search": 368.8,
+     "engines": 325.0,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 424.9,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "rail",
+    "ownComponentClearances": {
+     "rail": 0.0
+    }
+   },
+   {
+    "lane": 11,
+    "srcId": 1,
+    "src": "SYSTEM_ONLINE",
+    "color": "#00FFC2",
+    "anchor": "rail row 4 ChatGPT chip",
+    "p0": [
+     47,
+     400
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 636.3,
+    "angleDeg": 1.8,
+    "bbox": [
+     636,
+     20
+    ],
+    "minClearancePx": 348.0,
+    "minClearanceVs": "engines",
+    "clearances": {
+     "hexdump": 405.2,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 363.0,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "rail",
+    "ownComponentClearances": {
+     "rail": 0.0
+    }
+   },
+   {
+    "lane": 12,
+    "srcId": 2,
+    "src": "15.3 MBPS",
+    "color": "#2E8FFF",
+    "anchor": "rail row 3 Gmail chip",
+    "p0": [
+     47,
+     330
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 642.3,
+    "angleDeg": 8.1,
+    "bbox": [
+     636,
+     90
+    ],
+    "minClearancePx": 293.0,
+    "minClearanceVs": "sysOnline",
+    "clearances": {
+     "hexdump": 448.0,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 293.0,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "rail",
+    "ownComponentClearances": {
+     "rail": 0.0
+    }
+   },
+   {
+    "lane": 13,
+    "srcId": 3,
+    "src": "DECEMBER 2026",
+    "color": "#00FFC2",
+    "anchor": "rail row 2 YouTube chip",
+    "p0": [
+     47,
+     260
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 655.8,
+    "angleDeg": 14.1,
+    "bbox": [
+     636,
+     160
+    ],
+    "minClearancePx": 223.0,
+    "minClearanceVs": "sysOnline",
+    "clearances": {
+     "hexdump": 484.3,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 223.0,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "rail",
+    "ownComponentClearances": {
+     "rail": 0.0
+    }
+   },
+   {
+    "lane": 14,
+    "srcId": 4,
+    "src": "v16 glyph task",
+    "color": "#00FFC2",
+    "anchor": "rail row 1 GitHub chip",
+    "p0": [
+     47,
+     190
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 676.3,
+    "angleDeg": 19.9,
+    "bbox": [
+     636,
+     230
+    ],
+    "minClearancePx": 153.0,
+    "minClearanceVs": "sysOnline",
+    "clearances": {
+     "hexdump": 513.8,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 153.0,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "rail",
+    "ownComponentClearances": {
+     "rail": 0.0
+    }
+   },
+   {
+    "lane": 15,
+    "srcId": 5,
+    "src": "10:04PM",
+    "color": "#00FFC2",
+    "anchor": "rail row 0 Google chip",
+    "p0": [
+     47,
+     120
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 703.2,
+    "angleDeg": 25.3,
+    "bbox": [
+     636,
+     300
+    ],
+    "minClearancePx": 83.0,
+    "minClearanceVs": "sysOnline",
+    "clearances": {
+     "hexdump": 536.7,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 83.0,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "rail",
+    "ownComponentClearances": {
+     "rail": 0.0
+    }
+   },
+   {
+    "lane": 16,
+    "srcId": 1,
+    "src": "SYSTEM_ONLINE",
+    "color": "#00FFC2",
+    "anchor": "top edge, TL corner slid",
+    "p0": [
+     226,
+     0
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 620.7,
+    "angleDeg": 42.6,
+    "bbox": [
+     457,
+     420
+    ],
+    "minClearancePx": 44.5,
+    "minClearanceVs": "rail",
+    "clearances": {
+     "rail": 44.5,
+     "hexdump": 577.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6
+    },
+    "ownComponentClearancePx": 95.2,
+    "ownComponentClearanceVs": "sysOnline",
+    "ownComponentClearances": {
+     "sysOnline": 95.2,
+     "topRight": 652.2
+    }
+   },
+   {
+    "lane": 17,
+    "srcId": 2,
+    "src": "15.3 MBPS",
+    "color": "#2E8FFF",
+    "anchor": "top edge 550/1440",
+    "p0": [
+     550,
+     0
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 440.6,
+    "angleDeg": 72.4,
+    "bbox": [
+     133,
+     420
+    ],
+    "minClearancePx": 306.9,
+    "minClearanceVs": "rail",
+    "clearances": {
+     "rail": 306.9,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 465.8,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 416.8,
+     "topRight": 624.8
+    },
+    "ownComponentClearancePx": null,
+    "ownComponentClearanceVs": null,
+    "ownComponentClearances": {}
+   },
+   {
+    "lane": 18,
+    "srcId": 3,
+    "src": "DECEMBER 2026",
+    "color": "#00FFC2",
+    "anchor": "top edge 750/1440",
+    "p0": [
+     750,
+     0
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 425.3,
+    "angleDeg": 99.1,
+    "bbox": [
+     67,
+     420
+    ],
+    "minClearancePx": 348.0,
+    "minClearanceVs": "engines",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 369.4,
+     "cal": 393.5,
+     "tasks": 521.6,
+     "sysOnline": 602.6,
+     "topRight": 472.8
+    },
+    "ownComponentClearancePx": null,
+    "ownComponentClearanceVs": null,
+    "ownComponentClearances": {}
+   },
+   {
+    "lane": 19,
+    "srcId": 4,
+    "src": "v16 glyph task",
+    "color": "#00FFC2",
+    "anchor": "top edge 900/1440",
+    "p0": [
+     900,
+     0
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 472.7,
+    "angleDeg": 117.3,
+    "bbox": [
+     217,
+     420
+    ],
+    "minClearancePx": 227.7,
+    "minClearanceVs": "env",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 227.7,
+     "cal": 297.4,
+     "tasks": 521.6,
+     "sysOnline": 663.6,
+     "topRight": 323.1
+    },
+    "ownComponentClearancePx": null,
+    "ownComponentClearanceVs": null,
+    "ownComponentClearances": {}
+   },
+   {
+    "lane": 20,
+    "srcId": 5,
+    "src": "10:04PM",
+    "color": "#00FFC2",
+    "anchor": "top edge, TR corner slid",
+    "p0": [
+     1140,
+     0
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 620.7,
+    "angleDeg": 137.4,
+    "bbox": [
+     457,
+     420
+    ],
+    "minClearancePx": 44.5,
+    "minClearanceVs": "env",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 44.5,
+     "cal": 157.4,
+     "tasks": 509.5,
+     "sysOnline": 669.5
+    },
+    "ownComponentClearancePx": 85.6,
+    "ownComponentClearanceVs": "topRight",
+    "ownComponentClearances": {
+     "topRight": 85.6
+    }
+   },
+   {
+    "lane": 21,
+    "srcId": 1,
+    "src": "SYSTEM_ONLINE",
+    "color": "#00FFC2",
+    "anchor": "cal bottom edge x=1250 (frac 0.458)",
+    "p0": [
+     1250.1,
+     703.6
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 634.1,
+    "angleDeg": -153.4,
+    "bbox": [
+     567.1,
+     283.6
+    ],
+    "minClearancePx": 16.0,
+    "minClearanceVs": "tasks",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 225.4,
+     "engines": 186.0,
+     "env": 365.0,
+     "tasks": 16.0,
+     "sysOnline": 669.5,
+     "topRight": 569.4
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "cal",
+    "ownComponentClearances": {
+     "cal": 0.0
+    }
+   },
+   {
+    "lane": 22,
+    "srcId": 2,
+    "src": "15.3 MBPS",
+    "color": "#2E8FFF",
+    "anchor": "cal BL corner",
+    "p0": [
+     1110,
+     703.6
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 512.6,
+    "angleDeg": -146.4,
+    "bbox": [
+     427,
+     283.6
+    ],
+    "minClearancePx": 16.0,
+    "minClearanceVs": "tasks",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "search": 171.6,
+     "engines": 135.0,
+     "env": 398.3,
+     "tasks": 16.0,
+     "sysOnline": 669.5,
+     "topRight": 604.0
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "cal",
+    "ownComponentClearances": {
+     "cal": 0.0
+    }
+   },
+   {
+    "lane": 23,
+    "srcId": 3,
+    "src": "DECEMBER 2026",
+    "color": "#00FFC2",
+    "anchor": "search-wrap BR corner",
+    "p0": [
+     1090,
+     876
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 611.2,
+    "angleDeg": -131.8,
+    "bbox": [
+     407,
+     456
+    ],
+    "minClearancePx": 20.0,
+    "minClearanceVs": "tasks",
+    "clearances": {
+     "rail": 427.0,
+     "hexdump": 579.6,
+     "env": 448.1,
+     "cal": 129.7,
+     "tasks": 20.0,
+     "sysOnline": 669.5,
+     "topRight": 646.7
+    },
+    "ownComponentClearancePx": 22.8,
+    "ownComponentClearanceVs": "engines",
+    "ownComponentClearances": {
+     "search": 52.1,
+     "engines": 22.8
+    }
+   },
+   {
+    "lane": 24,
+    "srcId": 4,
+    "src": "v16 glyph task",
+    "color": "#00FFC2",
+    "anchor": "search-wrap bottom edge frac 0.423",
+    "p0": [
+     620.3,
+     876
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 460.3,
+    "angleDeg": -82.2,
+    "bbox": [
+     62.7,
+     456
+    ],
+    "minClearancePx": 364.3,
+    "minClearanceVs": "hexdump",
+    "clearances": {
+     "rail": 371.3,
+     "hexdump": 364.3,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 463.8,
+     "sysOnline": 669.5,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "search",
+    "ownComponentClearances": {
+     "search": 0.0,
+     "engines": 0.0
+    }
+   },
+   {
+    "lane": 25,
+    "srcId": 5,
+    "src": "10:04PM",
+    "color": "#00FFC2",
+    "anchor": "search-wrap bottom edge frac 0.296",
+    "p0": [
+     516.9,
+     876
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 485.3,
+    "angleDeg": -70,
+    "bbox": [
+     166.1,
+     456
+    ],
+    "minClearancePx": 260.9,
+    "minClearanceVs": "hexdump",
+    "clearances": {
+     "rail": 271.7,
+     "hexdump": 260.9,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 503.8,
+     "sysOnline": 669.5,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "search",
+    "ownComponentClearances": {
+     "search": 0.0,
+     "engines": 0.0
+    }
+   },
+   {
+    "lane": 26,
+    "srcId": 1,
+    "src": "SYSTEM_ONLINE",
+    "color": "#00FFC2",
+    "anchor": "rail BR corner",
+    "p0": [
+     256,
+     800
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 571.6,
+    "angleDeg": -41.7,
+    "bbox": [
+     427,
+     380
+    ],
+    "minClearancePx": 12.0,
+    "minClearanceVs": "hexdump",
+    "clearances": {
+     "hexdump": 12.0,
+     "search": 106.7,
+     "engines": 73.8,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 651.2,
+     "topRight": 652.2
+    },
+    "ownComponentClearancePx": 0.0,
+    "ownComponentClearanceVs": "rail",
+    "ownComponentClearances": {
+     "rail": 0.0
+    }
+   },
+   {
+    "lane": 27,
+    "srcId": 2,
+    "src": "15.3 MBPS",
+    "color": "#2E8FFF",
+    "anchor": "top edge 420/1440",
+    "p0": [
+     420,
+     0
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 495.5,
+    "angleDeg": 57.9,
+    "bbox": [
+     263,
+     420
+    ],
+    "minClearancePx": 186.1,
+    "minClearanceVs": "rail",
+    "clearances": {
+     "rail": 186.1,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 469.3,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 287.1,
+     "topRight": 651.8
+    },
+    "ownComponentClearancePx": null,
+    "ownComponentClearanceVs": null,
+    "ownComponentClearances": {}
+   },
+   {
+    "lane": 28,
+    "srcId": 3,
+    "src": "DECEMBER 2026",
+    "color": "#00FFC2",
+    "anchor": "top edge 620/1440",
+    "p0": [
+     620,
+     0
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 424.7,
+    "angleDeg": 81.5,
+    "bbox": [
+     63,
+     420
+    ],
+    "minClearancePx": 348.0,
+    "minClearanceVs": "engines",
+    "clearances": {
+     "rail": 373.0,
+     "hexdump": 579.6,
+     "search": 392.0,
+     "engines": 348.0,
+     "env": 451.1,
+     "cal": 427.0,
+     "tasks": 521.6,
+     "sysOnline": 486.7,
+     "topRight": 587.7
+    },
+    "ownComponentClearancePx": null,
+    "ownComponentClearanceVs": null,
+    "ownComponentClearances": {}
+   }
+  ],
+  "clock": [
+   683,
+   420
+  ],
+  "minAngularGapDeg": 5.4,
+  "angularGapsDeg": [
+   7.0,
+   9.2,
+   5.4,
+   12.9,
+   28.9,
+   7.8,
+   12.2,
+   8.9,
+   9.9,
+   9.5,
+   31.0,
+   6.2,
+   6.3,
+   6.3,
+   6.0,
+   5.8,
+   5.4,
+   17.3,
+   15.3,
+   14.5,
+   9.1,
+   17.6,
+   18.2,
+   20.1,
+   10.3,
+   5.6,
+   26.6,
+   26.7
+  ],
+  "lanesOver500x400": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   25,
+   27,
+   28
+  ],
+  "nOverCap": 18,
+  "note": "18 of 28 lanes exceed the ~500x400px cap (all 7 rail lanes 636-703px wide; top-edge lanes 420px tall; L21 567x284, L23 407x456, L24 63x456, L25 166x456, L27 263x420, L28 63x420). The cap is geometrically incompatible with radial lanes from the frame/rail; lanes were NOT shortened (adjudication 3). New-lane clearances (live, 1440x900): L21/L22 16.0px vs tasks (the 16px cal/tasks gap, anchor sits above it); L23 20.0px vs tasks and 22.8px vs the engines rect's top-right corner (v15 measured 22.9px for the wrap BR corner \u2014 matches); L26 12.0px vs the hexdump's top-right corner, lane leaves up-right at once; L24/L25 own-component 0.0 vs search (anchor on the wrap bottom edge). L2 clearance 32.6px vs cal is pre-existing since v13. L6/L7 16px vs engines is own-component (anchor on the search-wrap top edge). Hidden travel (flagged, not hidden): L21 156.5px of 634.1px (24.7%) inside its own cal card before exiting the left edge \u2014 the maximum tolerated; L24 64.6px (14.0%) and L25 68.1px (14.0%) behind the opaque .search panel; L22/L23/L26 0px hidden (corner exit / transparent wrap padding / transparent rail). Min angular gap 5.4 deg (pre-existing L15-L14) and 5.5 deg (new L23-L4) \u2014 at/above the v15 precedent; L28 sits 8.5 deg from L5."
+ },
+ "rhythm": {
+  "1": {
+   "src": "SYSTEM_ONLINE",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 7,
+     "ok": true,
+     "wa": "SYSTEM_ONLINESY",
+     "wb": "SYSTEM_ONLINESYSTEM_ON"
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "SYSTEM_ONLINESYSTEM_ON",
+     "wb": "SYSTEM_ONLINESYSTEM_ONLINESYST"
+    }
+   ]
+  },
+  "2": {
+   "src": "15.3 MBPS",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 6,
+     "ok": true,
+     "wa": "15.3 MBPS15.3 ",
+     "wb": "15.3 MBPS15.3 MBPS15."
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "15.3 MBPS15.3 MBPS15.",
+     "wb": "15.3 MBPS15.3 MBPS15.3 MBPS15"
+    }
+   ]
+  },
+  "3": {
+   "src": "DECEMBER 2026",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 7,
+     "ok": true,
+     "wa": "DECEMBER 2026DE",
+     "wb": "DECEMBER 2026DECEMBER "
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "DECEMBER 2026DECEMBER ",
+     "wb": "DECEMBER 2026DECEMBER 2026DECE"
+    }
+   ]
+  },
+  "4": {
+   "src": "v16 glyph task",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 7,
+     "ok": true,
+     "wa": "v16 glyph taskv",
+     "wb": "v16 glyph taskv16 glyp"
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "v16 glyph taskv16 glyp",
+     "wb": "v16 glyph taskv16 glyph taskv1"
+    }
+   ]
+  },
+  "5": {
+   "src": "10:04PM",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 7,
+     "ok": true,
+     "wa": "10:04PM10:04PM1",
+     "wb": "10:04PM10:04PM10:04PM1"
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "10:04PM10:04PM10:04PM1",
+     "wb": "10:04PM10:04PM10:04PM10:04PM10"
+    }
+   ]
+  },
+  "6": {
+   "src": "SYSTEM_ONLINE",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 7,
+     "ok": true,
+     "wa": "SYSTEM_ONLINESY",
+     "wb": "SYSTEM_ONLINESYSTEM_ON"
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "SYSTEM_ONLINESYSTEM_ON",
+     "wb": "SYSTEM_ONLINESYSTEM_ONLINESYST"
+    }
+   ]
+  },
+  "12": {
+   "src": "15.3 MBPS",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 6,
+     "ok": true,
+     "wa": "15.3 MBPS15.3 ",
+     "wb": "15.3 MBPS15.3 MBPS15."
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "15.3 MBPS15.3 MBPS15.",
+     "wb": "15.3 MBPS15.3 MBPS15.3 MBPS15"
+    }
+   ]
+  },
+  "17": {
+   "src": "15.3 MBPS",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 6,
+     "ok": true,
+     "wa": "15.3 MBPS15.3 ",
+     "wb": "15.3 MBPS15.3 MBPS15."
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "15.3 MBPS15.3 MBPS15.",
+     "wb": "15.3 MBPS15.3 MBPS15.3 MBPS15"
+    }
+   ]
+  },
+  "21": {
+   "src": "SYSTEM_ONLINE",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 7,
+     "ok": true,
+     "wa": "SYSTEM_ONLINESY",
+     "wb": "SYSTEM_ONLINESYSTEM_ON"
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "SYSTEM_ONLINESYSTEM_ON",
+     "wb": "SYSTEM_ONLINESYSTEM_ONLINESYST"
+    }
+   ]
+  },
+  "24": {
+   "src": "v16 glyph task",
+   "walks": true,
+   "steps": [
+    {
+     "deltaFlow": 7,
+     "ok": true,
+     "wa": "v16 glyph taskv",
+     "wb": "v16 glyph taskv16 glyp"
+    },
+    {
+     "deltaFlow": 8,
+     "ok": true,
+     "wa": "v16 glyph taskv16 glyp",
+     "wb": "v16 glyph taskv16 glyph taskv1"
+    }
+   ]
+  }
+ },
+ "noSecondLayer": {
+  "strayPx": 0,
+  "strayGridCells": 0,
+  "maxStrayCellPx": 0,
+  "strayCells": [],
+  "note": "Bright pixels outside all 28 lane corridors, all UI rects and the clock ring. A second layer / comet-trail field would show hundreds of stray pixels in coherent streaks."
+ },
+ "trails": {
+  "maxClusterAlongPx": 9.447095610574479,
+  "lane": 23,
+  "note": "Max along-lane cluster extent over all 28 lanes x 6 canvas frames. A comet tail would read as one long cluster (>20px)."
+ },
+ "pulse": {
+  "clock": [
+   683,
+   420
+  ],
+  "pulsesBefore": 2,
+  "pulsesAfter": 3,
+  "nEarly": 2316,
+  "nLate": 3173,
+  "medGreenEarly": 74,
+  "medGreenLate": 59,
+  "rMedEarly": 296.93938775447083,
+  "rMedLate": 407.64935913110423,
+  "fitEarly": {
+   "cx": 682.4778940230527,
+   "cy": 419.48477961213587,
+   "r": 296.9427742024363,
+   "n": 2316,
+   "nInliers": 2316,
+   "rms": 0.5497505235963778
+  },
+  "fitLate": {
+   "cx": 682.4878475267176,
+   "cy": 419.47993889472673,
+   "r": 407.68098805439325,
+   "n": 3173,
+   "nInliers": 3173,
+   "rms": 0.47254687246279675
+  },
+  "offsetEarlyPx": [
+   -0.52,
+   -0.52
+  ],
+  "offsetLatePx": [
+   -0.51,
+   -0.52
+  ],
+  "barPx": 3,
+  "note": "Expanding pulse ring on the canvas: early r~320 -> late r~410, median green fades 75->59, one pulse fired during sampling. Centre offsets vs the clock centre must be <=3px."
+ },
+ "regress": {
+  "digits": [
+   {
+    "t": "1",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": "0",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": ":",
+    "sw": 25,
+    "cw": 25,
+    "sh": 79,
+    "ch": 77,
+    "clipped": true
+   },
+   {
+    "t": "0",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": "5",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   }
+  ],
+  "digitsClipped": [
+   {
+    "t": ":",
+    "sw": 25,
+    "cw": 25,
+    "sh": 79,
+    "ch": 77,
+    "clipped": true
+   }
+  ],
+  "ring": [
+   480,
+   480
+  ],
+  "chips": [
+   {
+    "v": "4 CORES",
+    "sw": 50,
+    "cw": 49,
+    "overflow": 1
+   },
+   {
+    "v": "~8 GB RAM",
+    "sw": 65,
+    "cw": 64,
+    "overflow": 1
+   },
+   {
+    "v": "4G \u00b7 1.55 MBPS",
+    "sw": 101,
+    "cw": 99,
+    "overflow": 2
+   }
+  ],
+  "chipsReprobe": [
+   {
+    "label": "CPU",
+    "value": "4 CORES",
+    "sw": 50,
+    "cw": 49,
+    "overflow": 1,
+    "textRightGap": 9,
+    "textLeftGap": 9,
+    "chipPadRight": "8px",
+    "overflowHidden": "visible/visible"
+   },
+   {
+    "label": "MEM",
+    "value": "~8 GB RAM",
+    "sw": 65,
+    "cw": 64,
+    "overflow": 1,
+    "textRightGap": 9,
+    "textLeftGap": 9,
+    "chipPadRight": "8px",
+    "overflowHidden": "visible/visible"
+   },
+   {
+    "label": "NET",
+    "value": "4G \u00b7 1.35 MBPS",
+    "sw": 101,
+    "cw": 99,
+    "overflow": 2,
+    "textRightGap": 9,
+    "textLeftGap": 9,
+    "chipPadRight": "8px",
+    "overflowHidden": "visible/visible"
+   }
+  ],
+  "searchRects": {
+   ".search-wrap": [
+    276,
+    752,
+    1090,
+    876
+   ],
+   ".search": [
+    403,
+    812,
+    963,
+    876
+   ],
+   "form": [
+    403,
+    812,
+    963,
+    876
+   ]
+  },
+  "calClick": {
+   "stored": "2026-12-15",
+   "selClass": true,
+   "selText": "15"
+  },
+  "taskDelete": {
+   "before": {
+    "dom": [
+     "v16 glyph task",
+     "v16 delete-me"
+    ],
+    "stored": [
+     "v16 glyph task",
+     "v16 delete-me"
+    ]
+   },
+   "after": {
+    "dom": [
+     "v16 delete-me"
+    ],
+    "stored": [
+     "v16 delete-me"
+    ]
+   }
+  },
+  "clockCenter": [
+   683,
+   420
+  ],
+  "scrollH": 900,
+  "docW": 1440,
+  "winW": 1440,
+  "errors1": {
+   "exceptions": [],
+   "nConsoleErrors": 26,
+   "consoleDomains": [
+    "api.open-meteo.com",
+    "icons.duckduckgo.com",
+    "t1.gstatic.com"
+   ],
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico"
+   ]
+  },
+  "errors2": {
+   "exceptions": [],
+   "nConsoleErrors": 26,
+   "consoleDomains": [
+    "api.open-meteo.com",
+    "icons.duckduckgo.com",
+    "t1.gstatic.com"
+   ],
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico"
+   ]
+  }
+ },
+ "sizes": {
+  "g1142s0": {
+   "live": [
+    1,
+    2,
+    3,
+    5,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    27,
+    28
+   ],
+   "hidden": [
+    4,
+    6,
+    7,
+    8,
+    23,
+    24,
+    25,
+    26
+   ],
+   "null": [],
+   "nLive": 20,
+   "clock": [
+    534,
+    336.9
+   ],
+   "scrollY": 0
+  },
+  "g1142s150": {
+   "live": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    27,
+    28
+   ],
+   "hidden": [
+    1,
+    4,
+    15,
+    26
+   ],
+   "null": [],
+   "nLive": 24,
+   "clock": [
+    534,
+    186.9
+   ],
+   "scrollY": 150
+  },
+  "g700": {
+   "live": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    26,
+    27,
+    28
+   ],
+   "hidden": [
+    23,
+    24,
+    25
+   ],
+   "null": [],
+   "nLive": 25,
+   "clock": [
+    683,
+    336.9
+   ],
+   "scrollY": 0
+  },
+  "g390s0": {
+   "live": [
+    5,
+    6,
+    7,
+    8,
+    23,
+    24,
+    25
+   ],
+   "hidden": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    21,
+    22,
+    26
+   ],
+   "null": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    27,
+    28
+   ],
+   "nLive": 7,
+   "clock": [
+    195,
+    236.2
+   ],
+   "scrollY": 0
+  },
+  "g390s400": {
+   "live": [],
+   "hidden": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "null": [
+    5,
+    16,
+    17,
+    18,
+    19,
+    20,
+    27,
+    28
+   ],
+   "nLive": 0,
+   "clock": [
+    195,
+    -163.8
+   ],
+   "scrollY": 400
+  },
+  "g390s800": {
+   "live": [],
+   "hidden": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "null": [
+    5,
+    16,
+    17,
+    18,
+    19,
+    20,
+    27,
+    28
+   ],
+   "nLive": 0,
+   "clock": [
+    195,
+    -563.8
+   ],
+   "scrollY": 800
+  },
+  "g390s1150": {
+   "live": [],
+   "hidden": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "null": [
+    5,
+    16,
+    17,
+    18,
+    19,
+    20,
+    27,
+    28
+   ],
+   "nLive": 0,
+   "clock": [
+    195,
+    -563.8
+   ],
+   "scrollY": 830
+  },
+  "overflow1142": {
+   "docW": 1142,
+   "winW": 1142,
+   "docH": 734
+  },
+  "overflow700": {
+   "docW": 1440,
+   "winW": 1440,
+   "docH": 734
+  },
+  "overflow390": {
+   "docW": 390,
+   "winW": 390,
+   "docH": 1674
+  }
+ },
+ "framesEmpty": {
+  "tasks": 0,
+  "flowDelta": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 0,
+   "5": 8,
+   "6": 8,
+   "7": 8,
+   "8": 8,
+   "9": 0,
+   "10": 8,
+   "11": 8,
+   "12": 8,
+   "13": 8,
+   "14": 0,
+   "15": 8,
+   "16": 8,
+   "17": 8,
+   "18": 8,
+   "19": 0,
+   "20": 8,
+   "21": 8,
+   "22": 8,
+   "23": 8,
+   "24": 0,
+   "25": 8,
+   "26": 8,
+   "27": 8,
+   "28": 8
+  },
+  "taskLanesGeom": {
+   "4": null,
+   "9": {
+    "p0": [
+     47,
+     540
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 647.2,
+    "angleDeg": -10.7,
+    "spawns": 0,
+    "visible": true,
+    "src": null,
+    "srcId": 4,
+    "anchor": "rail row 6 ADD chip",
+    "chars": ""
+   },
+   "14": {
+    "p0": [
+     47,
+     190
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 676.3,
+    "angleDeg": 19.9,
+    "spawns": 0,
+    "visible": true,
+    "src": null,
+    "srcId": 4,
+    "anchor": "rail row 1 GitHub chip",
+    "chars": ""
+   },
+   "19": {
+    "p0": [
+     900,
+     0
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 472.7,
+    "angleDeg": 117.3,
+    "spawns": 0,
+    "visible": true,
+    "src": null,
+    "srcId": 4,
+    "anchor": "top edge 900/1440",
+    "chars": ""
+   },
+   "24": {
+    "p0": [
+     620.3,
+     876
+    ],
+    "p2": [
+     683,
+     420
+    ],
+    "len": 460.3,
+    "angleDeg": -82.2,
+    "spawns": 0,
+    "visible": true,
+    "src": null,
+    "srcId": 4,
+    "anchor": "search-wrap bottom edge frac 0.423",
+    "chars": ""
+   }
+  },
+  "taskLaneCanvasClusters6f": {
+   "4": 0,
+   "9": 2,
+   "14": 2,
+   "19": 1,
+   "24": 1
+  },
+  "lane3AnchorS1": [
+   1110,
+   419.4
+  ],
+  "lane3AnchorS2": [
+   1110,
+   430.6
+  ],
+  "note": "Tasks empty: lanes 4/9/14/19/24 must be fully dark together \u2014 flow delta 0 on all five, spawns 0. Lane 4 geom is null (no active task row); 9/14/19/24 resolve geometry but read an empty source (src null, spawns 0, flow delta 0). The 1-2 canvas clusters on 9/14/19/24 are NOT task glyphs \u2014 the same two artifacts as v15: pulse-ring crossings (clusters at the same distance from the clock on several lanes, peak 81-100, perp up to 24px) and live lanes' glyphs leaking into the corridor where all lanes converge near the clock. L3 anchor discrepancy SOLVED (see l3): the cal card is flex:1 in the right column, so when the tasks list is empty the tasks card shrinks 37.6px and the cal card grows 37.6px; .cal-grid is flex:1, so each of the 5 day rows gains 7.5px and the today cell (row 2) centre moves +11.2px (419.4 -> 430.6). Env is unchanged, fonts loaded in both sessions, no selection stored. This is flex layout behaving as designed, not a positioning bug \u2014 the lane anchor is resolved live from the cell rect every frame, so it tracks correctly in either session; no fix made.",
+  "offline": {
+   "method": "Synthetic window 'offline' event dispatched in-page (the canvas listens for the browser's online/offline events; navigator.onLine itself stays True under a synthetic event \u2014 expected). 6s window after dispatch.",
+   "s1FlowDelta": {
+    "1": 0,
+    "6": 0,
+    "11": 0,
+    "16": 0,
+    "21": 0,
+    "26": 0
+   },
+   "otherFlowDelta": {
+    "2": 10,
+    "3": 9,
+    "4": 9,
+    "5": 9,
+    "7": 10,
+    "12": 10,
+    "17": 10,
+    "22": 10,
+    "27": 10
+   },
+   "s1SrcAfter": {
+    "1": null,
+    "6": null,
+    "11": null,
+    "16": null,
+    "21": null,
+    "26": null
+   },
+   "sysOnlineTextAfter": "SYSTEM_OFFLINE",
+   "exceptions": [],
+   "note": "Offline -> all 6 status (S1) lanes dark together (flow delta 0, src null) while other sources keep spawning; the topbar label flips to SYSTEM_OFFLINE. The offline gate is the same readSource null-source path verified for empty tasks."
+  }
+ },
+ "l3": {
+  "s1": {
+   "env": [
+    1110,
+    88,
+    1416,
+    225.4
+   ],
+   "cal": [
+    1110,
+    241.4,
+    1416,
+    703.6
+   ],
+   "tasks": [
+    1110,
+    719.6,
+    1416,
+    876
+   ],
+   "todayCell": [
+    1126,
+    382,
+    1162.6,
+    456.7
+   ],
+   "selCell": null,
+   "selStored": null,
+   "calTitle": "DECEMBER 2026",
+   "fontsReady": "loaded",
+   "nFonts": 1,
+   "days": [
+    {
+     "t": "29",
+     "cls": "cal-day out",
+     "rect": [
+      1126,
+      304.4,
+      1162.6,
+      379
+     ]
+    },
+    {
+     "t": "30",
+     "cls": "cal-day out",
+     "rect": [
+      1165.6,
+      304.4,
+      1202.1,
+      379
+     ]
+    },
+    {
+     "t": "01",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      304.4,
+      1241.7,
+      379
+     ]
+    },
+    {
+     "t": "02",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      304.4,
+      1281.3,
+      379
+     ]
+    },
+    {
+     "t": "03",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      304.4,
+      1320.8,
+      379
+     ]
+    },
+    {
+     "t": "04",
+     "cls": "cal-day",
+     "rect": [
+      1323.8,
+      304.4,
+      1360.4,
+      379
+     ]
+    },
+    {
+     "t": "05",
+     "cls": "cal-day",
+     "rect": [
+      1363.4,
+      304.4,
+      1400,
+      379
+     ]
+    },
+    {
+     "t": "06",
+     "cls": "cal-day today",
+     "rect": [
+      1126,
+      382,
+      1162.6,
+      456.7
+     ]
+    },
+    {
+     "t": "07",
+     "cls": "cal-day",
+     "rect": [
+      1165.6,
+      382,
+      1202.1,
+      456.7
+     ]
+    },
+    {
+     "t": "08",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      382,
+      1241.7,
+      456.7
+     ]
+    },
+    {
+     "t": "09",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      382,
+      1281.3,
+      456.7
+     ]
+    },
+    {
+     "t": "10",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      382,
+      1320.8,
+      456.7
+     ]
+    },
+    {
+     "t": "11",
+     "cls": "cal-day",
+     "rect": [
+      1323.8,
+      382,
+      1360.4,
+      456.7
+     ]
+    },
+    {
+     "t": "12",
+     "cls": "cal-day",
+     "rect": [
+      1363.4,
+      382,
+      1400,
+      456.7
+     ]
+    },
+    {
+     "t": "13",
+     "cls": "cal-day",
+     "rect": [
+      1126,
+      459.7,
+      1162.6,
+      534.3
+     ]
+    },
+    {
+     "t": "14",
+     "cls": "cal-day",
+     "rect": [
+      1165.6,
+      459.7,
+      1202.1,
+      534.3
+     ]
+    },
+    {
+     "t": "15",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      459.7,
+      1241.7,
+      534.3
+     ]
+    },
+    {
+     "t": "16",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      459.7,
+      1281.3,
+      534.3
+     ]
+    },
+    {
+     "t": "17",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      459.7,
+      1320.8,
+      534.3
+     ]
+    },
+    {
+     "t": "18",
+     "cls": "cal-day",
+     "rect": [
+      1323.8,
+      459.7,
+      1360.4,
+      534.3
+     ]
+    },
+    {
+     "t": "19",
+     "cls": "cal-day",
+     "rect": [
+      1363.4,
+      459.7,
+      1400,
+      534.3
+     ]
+    },
+    {
+     "t": "20",
+     "cls": "cal-day",
+     "rect": [
+      1126,
+      537.3,
+      1162.6,
+      612
+     ]
+    },
+    {
+     "t": "21",
+     "cls": "cal-day",
+     "rect": [
+      1165.6,
+      537.3,
+      1202.1,
+      612
+     ]
+    },
+    {
+     "t": "22",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      537.3,
+      1241.7,
+      612
+     ]
+    },
+    {
+     "t": "23",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      537.3,
+      1281.3,
+      612
+     ]
+    },
+    {
+     "t": "24",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      537.3,
+      1320.8,
+      612
+     ]
+    },
+    {
+     "t": "25",
+     "cls": "cal-day",
+     "rect": [
+      1323.8,
+      537.3,
+      1360.4,
+      612
+     ]
+    },
+    {
+     "t": "26",
+     "cls": "cal-day",
+     "rect": [
+      1363.4,
+      537.3,
+      1400,
+      612
+     ]
+    },
+    {
+     "t": "27",
+     "cls": "cal-day",
+     "rect": [
+      1126,
+      615,
+      1162.6,
+      689.6
+     ]
+    },
+    {
+     "t": "28",
+     "cls": "cal-day",
+     "rect": [
+      1165.6,
+      615,
+      1202.1,
+      689.6
+     ]
+    },
+    {
+     "t": "29",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      615,
+      1241.7,
+      689.6
+     ]
+    },
+    {
+     "t": "30",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      615,
+      1281.3,
+      689.6
+     ]
+    },
+    {
+     "t": "31",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      615,
+      1320.8,
+      689.6
+     ]
+    },
+    {
+     "t": "01",
+     "cls": "cal-day out",
+     "rect": [
+      1323.8,
+      615,
+      1360.4,
+      689.6
+     ]
+    },
+    {
+     "t": "02",
+     "cls": "cal-day out",
+     "rect": [
+      1363.4,
+      615,
+      1400,
+      689.6
+     ]
+    }
+   ]
+  },
+  "s2": {
+   "env": [
+    1110,
+    88,
+    1416,
+    225.4
+   ],
+   "cal": [
+    1110,
+    241.4,
+    1416,
+    741.2
+   ],
+   "tasks": [
+    1110,
+    757.2,
+    1416,
+    876
+   ],
+   "todayCell": [
+    1126,
+    389.5,
+    1162.6,
+    471.7
+   ],
+   "selCell": null,
+   "selStored": null,
+   "calTitle": "DECEMBER 2026",
+   "fontsReady": "loaded",
+   "nFonts": 1,
+   "days": [
+    {
+     "t": "29",
+     "cls": "cal-day out",
+     "rect": [
+      1126,
+      304.4,
+      1162.6,
+      386.5
+     ]
+    },
+    {
+     "t": "30",
+     "cls": "cal-day out",
+     "rect": [
+      1165.6,
+      304.4,
+      1202.1,
+      386.5
+     ]
+    },
+    {
+     "t": "01",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      304.4,
+      1241.7,
+      386.5
+     ]
+    },
+    {
+     "t": "02",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      304.4,
+      1281.3,
+      386.5
+     ]
+    },
+    {
+     "t": "03",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      304.4,
+      1320.8,
+      386.5
+     ]
+    },
+    {
+     "t": "04",
+     "cls": "cal-day",
+     "rect": [
+      1323.8,
+      304.4,
+      1360.4,
+      386.5
+     ]
+    },
+    {
+     "t": "05",
+     "cls": "cal-day",
+     "rect": [
+      1363.4,
+      304.4,
+      1400,
+      386.5
+     ]
+    },
+    {
+     "t": "06",
+     "cls": "cal-day today",
+     "rect": [
+      1126,
+      389.5,
+      1162.6,
+      471.7
+     ]
+    },
+    {
+     "t": "07",
+     "cls": "cal-day",
+     "rect": [
+      1165.6,
+      389.5,
+      1202.1,
+      471.7
+     ]
+    },
+    {
+     "t": "08",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      389.5,
+      1241.7,
+      471.7
+     ]
+    },
+    {
+     "t": "09",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      389.5,
+      1281.3,
+      471.7
+     ]
+    },
+    {
+     "t": "10",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      389.5,
+      1320.8,
+      471.7
+     ]
+    },
+    {
+     "t": "11",
+     "cls": "cal-day",
+     "rect": [
+      1323.8,
+      389.5,
+      1360.4,
+      471.7
+     ]
+    },
+    {
+     "t": "12",
+     "cls": "cal-day",
+     "rect": [
+      1363.4,
+      389.5,
+      1400,
+      471.7
+     ]
+    },
+    {
+     "t": "13",
+     "cls": "cal-day",
+     "rect": [
+      1126,
+      474.7,
+      1162.6,
+      556.9
+     ]
+    },
+    {
+     "t": "14",
+     "cls": "cal-day",
+     "rect": [
+      1165.6,
+      474.7,
+      1202.1,
+      556.9
+     ]
+    },
+    {
+     "t": "15",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      474.7,
+      1241.7,
+      556.9
+     ]
+    },
+    {
+     "t": "16",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      474.7,
+      1281.3,
+      556.9
+     ]
+    },
+    {
+     "t": "17",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      474.7,
+      1320.8,
+      556.9
+     ]
+    },
+    {
+     "t": "18",
+     "cls": "cal-day",
+     "rect": [
+      1323.8,
+      474.7,
+      1360.4,
+      556.9
+     ]
+    },
+    {
+     "t": "19",
+     "cls": "cal-day",
+     "rect": [
+      1363.4,
+      474.7,
+      1400,
+      556.9
+     ]
+    },
+    {
+     "t": "20",
+     "cls": "cal-day",
+     "rect": [
+      1126,
+      559.9,
+      1162.6,
+      642
+     ]
+    },
+    {
+     "t": "21",
+     "cls": "cal-day",
+     "rect": [
+      1165.6,
+      559.9,
+      1202.1,
+      642
+     ]
+    },
+    {
+     "t": "22",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      559.9,
+      1241.7,
+      642
+     ]
+    },
+    {
+     "t": "23",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      559.9,
+      1281.3,
+      642
+     ]
+    },
+    {
+     "t": "24",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      559.9,
+      1320.8,
+      642
+     ]
+    },
+    {
+     "t": "25",
+     "cls": "cal-day",
+     "rect": [
+      1323.8,
+      559.9,
+      1360.4,
+      642
+     ]
+    },
+    {
+     "t": "26",
+     "cls": "cal-day",
+     "rect": [
+      1363.4,
+      559.9,
+      1400,
+      642
+     ]
+    },
+    {
+     "t": "27",
+     "cls": "cal-day",
+     "rect": [
+      1126,
+      645,
+      1162.6,
+      727.2
+     ]
+    },
+    {
+     "t": "28",
+     "cls": "cal-day",
+     "rect": [
+      1165.6,
+      645,
+      1202.1,
+      727.2
+     ]
+    },
+    {
+     "t": "29",
+     "cls": "cal-day",
+     "rect": [
+      1205.1,
+      645,
+      1241.7,
+      727.2
+     ]
+    },
+    {
+     "t": "30",
+     "cls": "cal-day",
+     "rect": [
+      1244.7,
+      645,
+      1281.3,
+      727.2
+     ]
+    },
+    {
+     "t": "31",
+     "cls": "cal-day",
+     "rect": [
+      1284.3,
+      645,
+      1320.8,
+      727.2
+     ]
+    },
+    {
+     "t": "01",
+     "cls": "cal-day out",
+     "rect": [
+      1323.8,
+      645,
+      1360.4,
+      727.2
+     ]
+    },
+    {
+     "t": "02",
+     "cls": "cal-day out",
+     "rect": [
+      1363.4,
+      645,
+      1400,
+      727.2
+     ]
+    }
+   ]
+  },
+  "lane3AnchorS1": [
+   1110,
+   419.4
+  ],
+  "lane3AnchorS2": [
+   1110,
+   430.6
+  ],
+  "anchorDeltaY": 11.2,
+  "diagnosis": "UPSTREAM-CARD-SHIFT",
+  "cause": "SOLVED \u2014 cause (a) upstream + (b) grid stretch, one mechanism: .col-right is a fixed-height flex column and .cal { flex: 1 } (index.css), so the cal card absorbs whatever vertical space the tasks card does not use. Seeded tasks (2 rows): tasks card 156.4px tall, cal card 462.2px. Empty tasks: tasks card 118.8px (-37.6), cal card 499.8px (+37.6, top fixed at 241.4). .cal-grid { flex: 1 } stretches the 5 day rows from 74.6px to 82.1px each (+7.5); the today cell sits in row 2, so its top moves 382 -> 389.5 (+7.5) and its centre 419.4 -> 430.6 (+11.2 = 7.5 + half the 7.5 row-height gain). Env rect identical in both sessions; fonts loaded (status loaded, 1 font) in both; hud_calendar_selection null in both (no selection made before the probe). Not a positioning bug: the L3 anchor is resolved live from .cal-day.today every frame and tracks the cell in either session. No fix made."
+ },
+ "reducedMotion": {
+  "snap": {
+   "w": 1440,
+   "h": 900,
+   "bright": 0,
+   "booted": true
+  },
+  "diff": {
+   "diffPx": 0,
+   "diffPct": 0,
+   "bright": 0
+  },
+  "errors": {
+   "op": "errors",
+   "exceptions": [],
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+   ],
+   "consoleAll": [
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/warning: Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+   ]
+  }
+ },
+ "space": {
+  "space": "obsidian-hud-fixed-preview",
+  "currentLive": "v21 (v15 push, 2026-12-06 15:19 CST, per MEMORY.md \u2014 artifact.status is NOT available to this subagent: its artifact toolset is restore/share/unshare only, so the live base version could not be re-verified by this run; do not trust a stale-cache read)",
+  "v16Staged": "~/workspace/v16-space-hardened/index.html (md5 e0bdbc3d6dbb3dddc35493b401f82ff3, identical to dist/index.hardened.html) + sw.js (md5 4a9854d7c89c356b1b08a4df45ecb2dc, cache hud-shell-v3)",
+  "stagedMountCheck": {
+   "booted": true,
+   "mbps": "10.2 MBPS",
+   "ring": [
+    480,
+    480
+   ],
+   "flowAtBoot": "1:3,2:3,3:3,4:3,5:3,6:3,7:3,8:3,9:3,10:3,11:3,12:3,13:3,14:3,15:3,16:3,17:3,18:3,19:3,20:3,21:3,22:3,23:3,24:3,25:3,26:3,27:3,28:3",
+   "flowPlus5s": "1:12,2:11,3:12,4:12,5:12,6:12,7:11,8:12,9:12,10:12,11:12,12:11,13:12,14:12,15:12,16:12,17:11,18:12,19:12,20:12,21:12,22:11,23:12,24:12,25:12,26:12,27:11,28:12",
+   "lanesVisible": 28,
+   "placeholderGone": true,
+   "clockVisible": true,
+   "time": "10:07PM",
+   "exceptions": [],
+   "nConsoleErrors": 26,
+   "consoleErrorsNote": "same external favicon/weather fetches blocked by the VM proxy (t1.gstatic.com, icons.duckduckgo.com, api.open-meteo.com); 0 JS exceptions",
+   "screenshot": "proof/v16_space_staged_mount.png"
+  },
+  "updateStatus": "STAGED, NOT YET PUSHED: this subagent has no artifact.status/edit tool (artifact namespace exposes restore/share/unshare only) and no live-browser access, so the Space content update must be applied by the parent agent from the staged file, exactly as in the v7-v15 rounds. After the push, the live file's md5 must be checked against the staged md5 e0bdbc3d6dbb3dddc35493b401f82ff3 plus a live mount check (__hudBooted=true, clock visible, no black screen).",
+  "liveMd5": null,
+  "stagedMd5": "e0bdbc3d6dbb3dddc35493b401f82ff3",
+  "attested_over_findings": true
+ },
+ "attested_over_findings": true,
+ "verification_status": "BUILD VERIFIED, SPACE NOT YET VERIFIED",
+ "notes": {
+  "legibility": "Read by me from proof/v16_fit_1440x900.png. The field is visibly denser than v15: glyphs radiate in 28 directions and the previously-dark zones now carry characters \u2014 bottom-left below the rail (E, 6, 5), the bottom strip between hexdump and search, the right-column strip below the tasks card, the top corners (3, 5 cells). Individual glyphs ARE legible as characters (S, M, C, 2, 5, 6, E, N, t picked out along the lanes), and they are visibly real source characters, not debris. Source strings do NOT read as continuous words in a still: at 600ms spawn only ~3.7 glyphs are alive per lane, spaced ~136px apart, so a still shows isolated letters and a word is only readable by watching them stream in over time. The background now reads as substantially covered \u2014 most of the canvas carries at least some glyph presence, matching the measured 66/64/62 \u2014 though dark wedges remain between lanes (upper-left between rail lanes, mid-right), and no lane reaches cells 0, 1, 10, 11, 22, 23, 57, 86, 87. No trails, no bundles, no second layer visible; the 1px guide strokes are faintly visible as thin radial lines. 1142x576: layout holds, glyphs visible, cal-click selection (15th) visible. 390x844: stacked layout holds, lanes 5/6/7/8/23/24/25 live near the clock, no overflow or overlap.",
+  "deviations": [
+   "COVERAGE: 66/64/62 of 96 across three runs (bar 53, v16 target 60) \u2014 PASS with margin. The gain is the 8 new anchors alone; no rate, font, or lane-length change.",
+   "BBOX: 18 of 28 lanes exceed ~500x400px (adjudication 3: report, do not silently shorten).",
+   "CLEARANCE: L21/L22 16.0px vs tasks (the 16px cal/tasks gap); L23 20.0px vs tasks, 22.8px vs engines TR corner (v15 measured 22.9px); L26 12.0px vs hexdump TR corner; L2 32.6px vs cal (pre-existing since v13); L6/L7 16px vs engines (own component).",
+   "HIDDEN TRAVEL (flagged): L21 156.5px (24.7%) inside its own cal card; L24 64.6px and L25 68.1px (14.0%) behind the opaque .search panel; L22/L23/L26 0px.",
+   "LIFECYCLE: uniform round-13 numbers on all 28 lanes (600ms spawn, 2200ms travel, fade-in 300ms to 55%, hold 1500ms, final 400ms fade to 0, scale 1.0->0.4, 11px, peak 0.55).",
+   "ALIVE COUNT: measured 100.8 expected alive (density, mean interval 611.4ms) vs the ~103 predicted (73 x 28/20); canvas-frame cluster totals 22-39 per frame at peak>=130.",
+   "CHIPS: System Status chip values read scrollWidth-clientWidth 1/1/2px on both probes this run (v15's re-probe cleared to 0/0/0); text gaps are 9px both sides, no visual truncation \u2014 subpixel rounding, not a layout defect. NET value this run '4G \u00b7 1.35 MBPS' (14 chars).",
+   "DIGITS: ':' shows scrollHeight 79 vs clientHeight 77 (clipped=true), identical to v15 \u2014 pre-existing, width fine (sw==cw), no visual clip.",
+   "L3: SOLVED \u2014 flex:1 cal card absorbs the tasks card's freed 37.6px when the list is empty; day rows stretch 74.6->82.1px; today-cell centre +11.2px. Not a bug; no fix.",
+   "SW: cache bumped hud-shell-v2 -> hud-shell-v3."
+  ]
+ }
+}

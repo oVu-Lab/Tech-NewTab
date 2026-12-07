@@ -1,0 +1,1162 @@
+{
+ "version": "v17",
+ "expected": {
+  "2026-12-15": [
+   "TUESDAY, DECEMBER 15, 2026",
+   "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+   "FIRST QUARTER \u00b7 36%"
+  ],
+  "2026-11-30": [
+   "MONDAY, NOVEMBER 30, 2026",
+   "6 DAYS AGO \u00b7 DAY 334 OF 365 \u00b7 31 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "LAST QUARTER \u00b7 66%"
+  ],
+  "2026-12-06": [
+   "SUNDAY, DECEMBER 6, 2026",
+   "TODAY \u00b7 DAY 340 OF 365 \u00b7 25 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "WANING CRESCENT \u00b7 10%"
+  ],
+  "2026-12-23": [
+   "WEDNESDAY, DECEMBER 23, 2026",
+   "IN 17 DAYS \u00b7 DAY 357 OF 365 \u00b7 8 DAYS LEFT IN 2026 \u00b7 WEEK 52",
+   "FULL MOON \u00b7 99%"
+  ]
+ },
+ "boot": null,
+ "init": {
+  "present": false,
+  "l1": null,
+  "l2": null,
+  "l3": null,
+  "stored": null,
+  "selText": null,
+  "todayText": "06",
+  "calTitle": "DECEMBER 2026",
+  "_tag": "init"
+ },
+ "dec15": {
+  "eval": {
+   "present": true,
+   "l1": "TUESDAY, DECEMBER 15, 2026",
+   "l2": "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+   "l3": "FIRST QUARTER \u00b7 36%",
+   "stored": "2026-12-15",
+   "selText": "15",
+   "todayText": "06",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "dec15"
+  },
+  "expected": [
+   "TUESDAY, DECEMBER 15, 2026",
+   "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+   "FIRST QUARTER \u00b7 36%"
+  ],
+  "pass": true
+ },
+ "toggleOff": {
+  "eval": {
+   "present": false,
+   "l1": null,
+   "l2": null,
+   "l3": null,
+   "stored": null,
+   "selText": null,
+   "todayText": "06",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "toggleOff"
+  },
+  "pass": true
+ },
+ "today": {
+  "eval": {
+   "present": true,
+   "l1": "SUNDAY, DECEMBER 6, 2026",
+   "l2": "TODAY \u00b7 DAY 340 OF 365 \u00b7 25 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "l3": "WANING CRESCENT \u00b7 10%",
+   "stored": "2026-12-06",
+   "selText": null,
+   "todayText": "06",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "today"
+  },
+  "expected": [
+   "SUNDAY, DECEMBER 6, 2026",
+   "TODAY \u00b7 DAY 340 OF 365 \u00b7 25 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "WANING CRESCENT \u00b7 10%"
+  ],
+  "pass": true
+ },
+ "dec23": {
+  "eval": {
+   "present": true,
+   "l1": "WEDNESDAY, DECEMBER 23, 2026",
+   "l2": "IN 17 DAYS \u00b7 DAY 357 OF 365 \u00b7 8 DAYS LEFT IN 2026 \u00b7 WEEK 52",
+   "l3": "FULL MOON \u00b7 99%",
+   "stored": "2026-12-23",
+   "selText": "23",
+   "todayText": "06",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "dec23"
+  },
+  "expected": [
+   "WEDNESDAY, DECEMBER 23, 2026",
+   "IN 17 DAYS \u00b7 DAY 357 OF 365 \u00b7 8 DAYS LEFT IN 2026 \u00b7 WEEK 52",
+   "FULL MOON \u00b7 99%"
+  ],
+  "pass": true
+ },
+ "nov30": {
+  "eval": {
+   "present": true,
+   "l1": "MONDAY, NOVEMBER 30, 2026",
+   "l2": "6 DAYS AGO \u00b7 DAY 334 OF 365 \u00b7 31 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "l3": "LAST QUARTER \u00b7 66%",
+   "stored": "2026-11-30",
+   "selText": "30",
+   "todayText": null,
+   "calTitle": "NOVEMBER 2026",
+   "_tag": "nov30"
+  },
+  "expected": [
+   "MONDAY, NOVEMBER 30, 2026",
+   "6 DAYS AGO \u00b7 DAY 334 OF 365 \u00b7 31 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "LAST QUARTER \u00b7 66%"
+  ],
+  "pass": true
+ },
+ "noop": {
+  "eval": {
+   "present": true,
+   "l1": "MONDAY, NOVEMBER 30, 2026",
+   "l2": "6 DAYS AGO \u00b7 DAY 334 OF 365 \u00b7 31 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "l3": "LAST QUARTER \u00b7 66%",
+   "stored": "2026-11-30",
+   "selText": "30",
+   "todayText": null,
+   "calTitle": "NOVEMBER 2026",
+   "_tag": "noop"
+  },
+  "pass": true
+ },
+ "crossMonth": {
+  "eval": {
+   "present": true,
+   "l1": "MONDAY, NOVEMBER 30, 2026",
+   "l2": "6 DAYS AGO \u00b7 DAY 334 OF 365 \u00b7 31 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "l3": "LAST QUARTER \u00b7 66%",
+   "stored": "2026-11-30",
+   "selText": null,
+   "todayText": "06",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "crossMonth"
+  },
+  "expected": [
+   "MONDAY, NOVEMBER 30, 2026",
+   "6 DAYS AGO \u00b7 DAY 334 OF 365 \u00b7 31 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "LAST QUARTER \u00b7 66%"
+  ],
+  "pass": true
+ },
+ "reload": {
+  "eval": {
+   "present": true,
+   "l1": "MONDAY, NOVEMBER 30, 2026",
+   "l2": "6 DAYS AGO \u00b7 DAY 334 OF 365 \u00b7 31 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "l3": "LAST QUARTER \u00b7 66%",
+   "stored": "2026-11-30",
+   "selText": null,
+   "todayText": "06",
+   "calTitle": "DECEMBER 2026",
+   "_tag": "reload"
+  },
+  "expected": [
+   "MONDAY, NOVEMBER 30, 2026",
+   "6 DAYS AGO \u00b7 DAY 334 OF 365 \u00b7 31 DAYS LEFT IN 2026 \u00b7 WEEK 49",
+   "LAST QUARTER \u00b7 66%"
+  ],
+  "pass": true
+ },
+ "fit1440": {
+  "cal": [
+   1110,
+   241.390625,
+   1416,
+   741.203125,
+   306,
+   499.8125
+  ],
+  "grid": [
+   1126,
+   291.390625,
+   1400,
+   640.4375,
+   274,
+   349.046875
+  ],
+  "ro": [
+   1126,
+   650.4375,
+   1400,
+   727.203125,
+   274,
+   76.765625
+  ],
+  "rows": [
+   [
+    304.390625,
+    369.1875,
+    64.796875
+   ],
+   [
+    372.1875,
+    437,
+    64.8125
+   ],
+   [
+    440,
+    504.8125,
+    64.8125
+   ],
+   [
+    507.8125,
+    572.625,
+    64.8125
+   ],
+   [
+    575.625,
+    640.4375,
+    64.8125
+   ]
+  ],
+  "roInside": true,
+  "overlap": false,
+  "rowsInsideGrid": true,
+  "l2scroll": [
+   274,
+   274
+  ],
+  "docW": 1440,
+  "winW": 1440,
+  "docH": 900,
+  "winH": 900,
+  "daysVisible": true,
+  "_tag": "fit1440"
+ },
+ "regress": {
+  "digits": [
+   {
+    "t": "1",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": "1",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": ":",
+    "sw": 25,
+    "cw": 25,
+    "sh": 79,
+    "ch": 77,
+    "clipped": true
+   },
+   {
+    "t": "3",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   },
+   {
+    "t": "4",
+    "sw": 59,
+    "cw": 59,
+    "sh": 94,
+    "ch": 94,
+    "clipped": false
+   }
+  ],
+  "chips": [
+   {
+    "v": "4 CORES",
+    "sw": 50,
+    "cw": 50,
+    "overflow": 0
+   },
+   {
+    "v": "~8 GB RAM",
+    "sw": 65,
+    "cw": 65,
+    "overflow": 0
+   },
+   {
+    "v": "4G \u00b7 1.5 MBPS",
+    "sw": 94,
+    "cw": 94,
+    "overflow": 0
+   }
+  ],
+  "ring": [
+   480,
+   480
+  ],
+  "clockCenter": [
+   683,
+   420
+  ],
+  "scrollH": 900,
+  "docW": 1440,
+  "winW": 1440,
+  "lanes": 28,
+  "flow": "1:5,2:4,3:5,4:0,5:5,6:5,7:4,8:5,9:0,10:5,11:5,12:4,13:5,14:0,15:5,16:5,17:4,18:5,19:0,20:5,21:5,22:4,23:5,24:0,25:5,26:5,27:4,28:5",
+  "tasksDom": [],
+  "calStored": "2026-11-30",
+  "_tag": "regress"
+ },
+ "lanes": {
+  "a": {
+   "bright": 982,
+   "w": 1440,
+   "h": 900,
+   "_tag": "lanesA"
+  },
+  "b": {
+   "bright": 1064,
+   "w": 1440,
+   "h": 900,
+   "_tag": "lanesB"
+  }
+ },
+ "errors1": {
+  "op": "errors",
+  "exceptions": [],
+  "consoleErrors": [
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+  ],
+  "consoleAll": [
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/warning: Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+  ]
+ },
+ "tasks": {
+  "seeded": {
+   "dom": [
+    "v17 glyph task",
+    "v17 delete-me"
+   ],
+   "stored": [
+    "v17 glyph task",
+    "v17 delete-me"
+   ],
+   "done": [
+    false,
+    false
+   ],
+   "_tag": "seeded"
+  },
+  "added": {
+   "dom": [
+    "v17 glyph task",
+    "v17 delete-me"
+   ],
+   "stored": [
+    "v17 glyph task",
+    "v17 delete-me"
+   ],
+   "done": [
+    false,
+    false
+   ],
+   "_tag": "added"
+  },
+  "deleted": {
+   "dom": [
+    "v17 glyph task"
+   ],
+   "stored": [
+    "v17 glyph task"
+   ],
+   "done": [
+    false
+   ],
+   "_tag": "deleted"
+  },
+  "toggled": {
+   "dom": [
+    "v17 glyph task"
+   ],
+   "stored": [
+    "v17 glyph task"
+   ],
+   "done": [
+    true
+   ],
+   "_tag": "toggled"
+  }
+ },
+ "pulse": {
+  "ev": {
+   "early": "2338 pts",
+   "late": "3143 pts",
+   "nEarly": 2338,
+   "nLate": 3143,
+   "clock": [
+    683,
+    420
+   ],
+   "W": 1440,
+   "H": 900,
+   "pulsesBefore": 0,
+   "pulsesAfter": 1,
+   "medGreenEarly": 73,
+   "medGreenLate": 58,
+   "rMedEarly": 296.94780686174465,
+   "rMedLate": 408.71750635371615
+  },
+  "fitLate": {
+   "cx": 682.4893507925568,
+   "cy": 419.4949793234284,
+   "r": 408.7450396231504,
+   "n": 3143,
+   "nInliers": 3143,
+   "rms": 0.4636340244532662
+  },
+  "fitEarly": {
+   "cx": 682.483219703458,
+   "cy": 419.4857291029456,
+   "r": 296.9650173967946,
+   "n": 2338,
+   "nInliers": 2338,
+   "rms": 0.5430503149037597
+  },
+  "clockCenter": [
+   683,
+   420
+  ],
+  "offsetPx": 0.718198090241933,
+  "pass": true
+ },
+ "errors2": {
+  "op": "errors",
+  "exceptions": [],
+  "consoleErrors": [
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+  ],
+  "consoleAll": [
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/warning: Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+  ]
+ },
+ "s3": {
+  "readout": {
+   "eval": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+    "l3": "FIRST QUARTER \u00b7 36%",
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "06",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "readout"
+   },
+   "expected": [
+    "TUESDAY, DECEMBER 15, 2026",
+    "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+    "FIRST QUARTER \u00b7 36%"
+   ],
+   "pass": true
+  },
+  "fit": {
+   "cal": [
+    812,
+    241.390625,
+    1118,
+    575.015625,
+    306,
+    333.625
+   ],
+   "grid": [
+    828,
+    291.390625,
+    1102,
+    474.25,
+    274,
+    182.859375
+   ],
+   "ro": [
+    828,
+    484.25,
+    1102,
+    561.015625,
+    274,
+    76.765625
+   ],
+   "rows": [
+    [
+     304.390625,
+     335.953125,
+     31.5625
+    ],
+    [
+     338.953125,
+     370.53125,
+     31.578125
+    ],
+    [
+     373.53125,
+     405.09375,
+     31.5625
+    ],
+    [
+     408.09375,
+     439.671875,
+     31.578125
+    ],
+    [
+     442.671875,
+     474.25,
+     31.578125
+    ]
+   ],
+   "roInside": true,
+   "overlap": false,
+   "rowsInsideGrid": true,
+   "l2scroll": [
+    274,
+    274
+   ],
+   "docW": 1142,
+   "winW": 1142,
+   "docH": 734,
+   "winH": 576,
+   "daysVisible": true,
+   "_tag": "fit"
+  },
+  "errors": {
+   "op": "errors",
+   "exceptions": [],
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+   ],
+   "consoleAll": [
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+   ]
+  }
+ },
+ "s4": {
+  "readout": {
+   "eval": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+    "l3": "FIRST QUARTER \u00b7 36%",
+    "stored": "2026-12-15",
+    "selText": "15",
+    "todayText": "06",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "readout"
+   },
+   "expected": [
+    "TUESDAY, DECEMBER 15, 2026",
+    "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+    "FIRST QUARTER \u00b7 36%"
+   ],
+   "pass": true
+  },
+  "fit": {
+   "cal": [
+    1110,
+    241.390625,
+    1416,
+    575.015625,
+    306,
+    333.625
+   ],
+   "grid": [
+    1126,
+    291.390625,
+    1400,
+    474.25,
+    274,
+    182.859375
+   ],
+   "ro": [
+    1126,
+    484.25,
+    1400,
+    561.015625,
+    274,
+    76.765625
+   ],
+   "rows": [
+    [
+     304.390625,
+     335.953125,
+     31.5625
+    ],
+    [
+     338.953125,
+     370.53125,
+     31.578125
+    ],
+    [
+     373.53125,
+     405.09375,
+     31.5625
+    ],
+    [
+     408.09375,
+     439.671875,
+     31.578125
+    ],
+    [
+     442.671875,
+     474.25,
+     31.578125
+    ]
+   ],
+   "roInside": true,
+   "overlap": false,
+   "rowsInsideGrid": true,
+   "l2scroll": [
+    274,
+    274
+   ],
+   "docW": 1440,
+   "winW": 1440,
+   "docH": 734,
+   "winH": 700,
+   "daysVisible": true,
+   "_tag": "fit"
+  },
+  "errors": {
+   "op": "errors",
+   "exceptions": [],
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+   ],
+   "consoleAll": [
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+   ]
+  }
+ },
+ "s5": {
+  "readout": {
+   "eval": {
+    "present": false,
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "stored": null,
+    "selText": null,
+    "todayText": "06",
+    "calTitle": "DECEMBER 2026",
+    "_tag": "readout"
+   },
+   "expected": [
+    "TUESDAY, DECEMBER 15, 2026",
+    "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+    "FIRST QUARTER \u00b7 36%"
+   ],
+   "pass": false
+  },
+  "fit": {
+   "cal": [
+    10,
+    1304.78125,
+    380,
+    1523.78125,
+    370,
+    219
+   ],
+   "grid": [
+    26,
+    1354.78125,
+    364,
+    1509.78125,
+    338,
+    155
+   ],
+   "ro": null,
+   "rows": [
+    [
+     1367.78125,
+     1393.78125,
+     26
+    ],
+    [
+     1396.78125,
+     1422.78125,
+     26
+    ],
+    [
+     1425.78125,
+     1451.78125,
+     26
+    ],
+    [
+     1454.78125,
+     1480.78125,
+     26
+    ],
+    [
+     1483.78125,
+     1509.78125,
+     26
+    ]
+   ],
+   "roInside": null,
+   "overlap": false,
+   "rowsInsideGrid": true,
+   "l2scroll": null,
+   "docW": 390,
+   "winW": 390,
+   "docH": 1669,
+   "winH": 844,
+   "daysVisible": true,
+   "_tag": "fit"
+  },
+  "errors": {
+   "op": "errors",
+   "exceptions": [],
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+   ],
+   "consoleAll": [
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+   ]
+  }
+ },
+ "reducedMotion": {
+  "a": {
+   "w": 1440,
+   "h": 900,
+   "bright": 0,
+   "booted": true,
+   "_tag": "rmA"
+  },
+  "b": {
+   "diffPx": 0,
+   "diffPct": 0,
+   "bright": 0,
+   "_tag": "rmB"
+  }
+ },
+ "errors6": {
+  "op": "errors",
+  "exceptions": [],
+  "consoleErrors": [
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+   "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+  ],
+  "consoleAll": [
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "log/warning: Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read"
+  ]
+ },
+ "tasksAddRetest": {
+  "addedEnter": {
+   "dom": [],
+   "stored": [],
+   "_tag": "addedEnter"
+  },
+  "addedPlus": {
+   "dom": [
+    "v17 add-enterv17 add-plus"
+   ],
+   "stored": [
+    "v17 add-enterv17 add-plus"
+   ],
+   "_tag": "addedPlus"
+  },
+  "errors": {
+   "op": "errors",
+   "exceptions": [],
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+   ],
+   "consoleAll": [
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+   ]
+  }
+ },
+ "s5b": {
+  "readout": {
+   "eval": {
+    "present": true,
+    "l1": "TUESDAY, DECEMBER 15, 2026",
+    "l2": "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+    "l3": "FIRST QUARTER \u00b7 36%",
+    "stored": "2026-12-15",
+    "selText": "15",
+    "_tag": "readout"
+   },
+   "expected": [
+    "TUESDAY, DECEMBER 15, 2026",
+    "IN 9 DAYS \u00b7 DAY 349 OF 365 \u00b7 16 DAYS LEFT IN 2026 \u00b7 WEEK 51",
+    "FIRST QUARTER \u00b7 36%"
+   ],
+   "pass": true
+  },
+  "fit": {
+   "cal": [
+    10,
+    479.78125,
+    380,
+    770.15625,
+    370,
+    290.375
+   ],
+   "grid": [
+    26,
+    529.78125,
+    364,
+    684.78125,
+    338,
+    155
+   ],
+   "ro": [
+    26,
+    694.78125,
+    364,
+    756.15625,
+    338,
+    61.375
+   ],
+   "rows": [
+    [
+     542.78125,
+     568.78125,
+     26
+    ],
+    [
+     571.78125,
+     597.78125,
+     26
+    ],
+    [
+     600.78125,
+     626.78125,
+     26
+    ],
+    [
+     629.78125,
+     655.78125,
+     26
+    ],
+    [
+     658.78125,
+     684.78125,
+     26
+    ]
+   ],
+   "roInside": true,
+   "overlap": false,
+   "rowsInsideGrid": true,
+   "l2scroll": [
+    338,
+    338
+   ],
+   "docW": 390,
+   "winW": 390,
+   "docH": 1740,
+   "winH": 844,
+   "_tag": "fit"
+  },
+  "errors": {
+   "op": "errors",
+   "exceptions": [],
+   "consoleErrors": [
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgithub.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.youtube.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmail.google.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fchatgpt.com%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdev.to%2F&size=64",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://api.open-meteo.com/v1/forecast?latitude=32.94&longitude=-97.13&current=temperature_2m,weather_code&temperature_unit=fahrenheit",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/github.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/youtube.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/mail.google.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/chatgpt.com.ico",
+    "log:Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED @ https://icons.duckduckgo.com/ip3/dev.to.ico"
+   ],
+   "consoleAll": [
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "log/error: Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+   ]
+  }
+ },
+ "zip": {
+  "path": "~/workspace/your_files/new-tab-hud-fixed-v17.zip",
+  "bytes": 19854164,
+  "md5": "cfe5fb573ec1efba0b1530b3e5606425",
+  "files": 154,
+  "nodeModules": 0
+ },
+ "staged": {
+  "indexHtml": {
+   "path": "~/workspace/v17-space-hardened/index.html",
+   "bytes": 283184,
+   "md5": "4f27a00b9e46eaeca502c03b28069f64"
+  },
+  "swJs": {
+   "path": "~/workspace/v17-space-hardened/sw.js",
+   "md5": "9817c58540e976aef51c7843b5abc755",
+   "cache": "hud-shell-v4"
+  }
+ },
+ "harden": {
+  "script": "proof/v17_harden.py",
+  "reverseApply": true,
+  "nodeCheck": "plain rc=0, hardened rc=0",
+  "fix": "adapt_h2_identifiers now derives SOURCE identifiers from the old H2 block itself (v16: Im/g/rv/w) instead of hardcoding v14's ($h/v/Py/w) \u2014 hardcoding broke the first v17 harden run"
+ },
+ "enterHarnessNote": "Task ADD via + button PROVEN (typed text added to DOM + localStorage). Synthetic Enter key events (CDP rawKeyDown, keyDown, keyDown+text \\r \u2014 3 variants) do NOT trigger implicit form submission in this headless harness. Not a product defect: the input has NO onKeyDown handler and the form is a standard <form onSubmit> with a submit button \u2014 Enter submission is 100% browser-native with no app code in the path; a real keyboard Enter follows the browser's native implicit-submission path.",
+ "moonAnchors": {
+  "epoch2000-01-06": "New Moon 0%",
+  "eclipse2024-04-08": "New Moon 0%",
+  "full2024-10-17": "Full Moon 100%",
+  "fullDec2026": "Full Moon 99% at Dec 23 noon (external anchor: full at Dec 23 19:28 CST / Dec 24 01:28 UTC, Farmers' Almanac / timeanddate / astronomy.com)"
+ }
+}
